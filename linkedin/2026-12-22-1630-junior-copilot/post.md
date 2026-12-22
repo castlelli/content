@@ -37,7 +37,7 @@ Show HN 2022 x 2026: https://joaotome.com/data-stories/hacker-news-2026/
 
 - **+60 min, CTA (comments posts):**
 
-> Se você conhece alguém se formando agora, compartilha com essa pessoa, vai que ajuda a montar o portfólio. E me segue, que eu continuo trazendo esses números por aqui.
+> Se você conhece alguém se formando agora, compartilha ♻️ com essa pessoa, vai que ajuda a montar o portfólio. E siga @Vinicius Castelli, que eu continuo trazendo esses números por aqui.
 
 # Reply bank (first 90 min: answer every comment, adapt, never paste twice)
 

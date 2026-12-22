@@ -35,7 +35,7 @@ O que a 1Password contou sobre a invasão, resumido pelo Cyber Security News: ht
 
 - **+60 min, CTA (comments posts):**
 
-> Conhece alguém caçando estágio em tech? Manda esse post pra pessoa antes que ela rode o próximo teste técnico. E se quiser mais coisa assim, de segurança e carreira, me segue aqui.
+> Conhece alguém caçando estágio em tech? Compartilha ♻️ com essa pessoa antes que ela rode o próximo teste técnico. E siga @Vinicius Castelli pra mais coisa assim, de segurança e carreira.
 
 # Reply bank (first 90 min: answer every comment, adapt, never paste twice)
 
