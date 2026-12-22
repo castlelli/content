@@ -33,6 +33,10 @@ O que a 1Password contou sobre a invasão, resumido pelo Cyber Security News: ht
 
 > O mais irônico é que a empresa vende cofre de senha. O cofre ficou intacto, quem abriu a porta foi o processo seletivo.
 
+- **+60 min, CTA (comments posts):**
+
+> Conhece alguém caçando estágio em tech? Manda esse post pra pessoa antes que ela rode o próximo teste técnico. E se quiser mais coisa assim, de segurança e carreira, me segue aqui.
+
 # Reply bank (first 90 min: answer every comment, adapt, never paste twice)
 
 - "Isso é paranoia": Paranoia barata, né? Um container sobe em cinco minutos. A 1Password tá pagando bem mais caro.

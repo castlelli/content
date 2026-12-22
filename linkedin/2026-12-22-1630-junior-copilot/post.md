@@ -35,6 +35,10 @@ Show HN 2022 x 2026: https://joaotome.com/data-stories/hacker-news-2026/
 
 > Pra quem tá na faculdade: um projeto que alguém usa de verdade vale mais que um currículo com 14 tecnologias que você usou uma vez num tutorial.
 
+- **+60 min, CTA (comments posts):**
+
+> Se você conhece alguém se formando agora, compartilha com essa pessoa, vai que ajuda a montar o portfólio. E me segue, que eu continuo trazendo esses números por aqui.
+
 # Reply bank (first 90 min: answer every comment, adapt, never paste twice)
 
 - "É culpa dos juros, não da IA": Em parte, sim. Os próprios autores dizem que o Copilot explica só um pedaço, junto com juros e o fim da farra da pandemia. O dado não separa quanto é de cada um.
