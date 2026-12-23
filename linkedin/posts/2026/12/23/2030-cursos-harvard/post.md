@@ -1,4 +1,4 @@
-Harvard dá certificado de graça em 11 cursos de programação, IA e dados.
+Um ano em Harvard custa US$ 91.634. Estes 11 cursos de lá, com certificado, custam zero.
 
 São os cursos do CS50, a disciplina de computação mais famosa da universidade. Tudo aberto, no seu ritmo. O certificado do CS50 não custa nada: sai quando você tira pelo menos 70% em cada exercício obrigatório.
 

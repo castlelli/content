@@ -1,6 +1,6 @@
 # Post
 
-Ainda dá tempo: quatro programas de estágio e trainee com inscrição aberta até janeiro.
+Ainda dá pra garantir um estágio em 2026. São quatro programas de estágio e trainee com inscrição aberta até janeiro.
 
 PagBank, trainee em IA
 Pra quem se formou entre dezembro de 2019 e dezembro de 2024, de preferência em exatas, com Python e SQL. CLT, híbrido em São Paulo, começa em abril. O projeto de destaque pode ganhar uma semana no MIT. Até 5 de janeiro.
