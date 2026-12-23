@@ -3,7 +3,7 @@
 | Hora (BRT) | Post | Objetivo | Status |
 | --- | --- | --- | --- |
 | 08:00 | [Interface com cara de IA](0800-interface-ia/) | comentários | publicado 10:08 ([link](https://www.linkedin.com/feed/update/urn:li:share:7541490038371459072/)) |
-| 12:30 | [IA achou um furo na criptografia](1230-ia-criptografia/) | reações | agendado |
+| 12:30 | [IA achou um furo na criptografia](1230-ia-criptografia/) | reações | no ar ([link](https://www.linkedin.com/feed/update/urn:li:share:7541525539665211392/)) |
 | 15:30 | [US$ 9 mi apostados na melhor IA](1530-aposta-melhor-ia/) | comentários | agendado |
 | 17:00 | [Releitura: cancelaram tudo, menos o Claude](1700-releitura-claude/) | comentários | agendado |
 | 18:30 | [Inscrições de estágio e trainee até janeiro](1830-inscricoes-janeiro/) | reações | agendado |
