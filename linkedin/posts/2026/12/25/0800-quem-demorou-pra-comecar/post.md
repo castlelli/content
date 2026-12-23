@@ -31,31 +31,18 @@ Reposte ♻️ pra mais gente ver isso no feed.
 Manda pro amigo que sempre pergunta onde você acha essas coisas.
 Siga @Vinicius Castelli: todo dia um post de tecnologia, carreira e ciência que vale o seu tempo.
 
-# Source comment (+0 min)
+# Source comment
 
 As fontes:
 O estudo, contado pela MIT Press Reader: https://thereader.mitpress.mit.edu/the-1960s-art-school-experiment-that-redefined-creativity/
 O texto da Rachel Thomas na fast.ai: https://www.fast.ai/posts/2026-12-09-problem-finding/
 O livro com o estudo completo: Getzels e Csikszentmihalyi, The Creative Vision (1976).
 
-# Comment kit
-
-**+20 min (bônus)**
-O detalhe que eu mais gosto: os 27 objetos eram coisas aleatórias tipo cacho de uva, câmbio de carro, livro antigo e um prisma de vidro. Ninguém dizia o que desenhar. Escolher o problema já era metade da prova.
-
-**+45 min (novo ângulo)**
-Pra quem é dev: quantas vezes você já viu um ticket resolvido perfeitamente que não era o que o cliente queria? Me conta o pior caso que você já viu.
-
-**+60 min (CTA)**
-Manda ♻️ pra aquele amigo que abre o ChatGPT antes de terminar de ler o enunciado. E siga @Vinicius Castelli pra mais coisa assim no feed.
-
 # Reply bank (adaptar sempre ao que a pessoa escreveu)
 
-- Pra quem contar um caso de problema errado: reagir ao caso dela, perguntar quanto tempo levou até perceber.
-- "Mas no trabalho não dá tempo de explorar": o estudo tinha 1 hora no total. Os 50 minutos saíram da mesma hora, ninguém ganhou tempo extra.
-- "Isso é só um estudo com 31 pessoas": verdade, é pequeno. Mas o padrão aparece de novo em estudos com designers e cientistas que a Rachel cita no texto, links no primeiro comentário.
-- "Uso IA justamente pra explorar": perfeito, é o uso que ela defende. Perguntar como a pessoa faz.
-- Piada leve possível: "Eu levei 50 minutos pra escolher o título desse post. Pelo estudo, tô bem."
+- "No trabalho não dá tempo de explorar": o estudo tinha 1 hora no total pra todo mundo. Os 50 minutos saíram da mesma hora.
+- "É só um estudo com 31 pessoas": é pequeno mesmo. A Rachel cita outros com designers e cientistas que mostram o mesmo padrão, tá no primeiro comentário.
+- Quem contar um caso de problema errado: reagir ao caso e perguntar quanto tempo levou pra perceber.
 
 # Art
 
