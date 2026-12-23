@@ -1,6 +1,6 @@
-1 ano de Harvard custa R$ 520 mil. Mas 11 cursos de lá estão de graça, com certificado.
+1 ano de Harvard custa R$ 520 mil. Mas está de graça.
 
-São os cursos do CS50, a disciplina de computação mais famosa da universidade. Tudo aberto, no seu ritmo. O certificado do CS50 não custa nada: sai quando você tira pelo menos 70% em cada exercício obrigatório.
+São 11 cursos do CS50, a disciplina de computação mais famosa da universidade, com certificado. Tudo aberto, no seu ritmo. O certificado do CS50 não custa nada: sai quando você tira pelo menos 70% em cada exercício obrigatório.
 
 Separei por onde começar.
 
