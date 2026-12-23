@@ -7,6 +7,6 @@
 | 15:30 | [US$ 9 mi apostados na melhor IA](1530-aposta-melhor-ia/) | comentários | no ar ([link](https://www.linkedin.com/feed/update/urn:li:share:7541570835464142848/)) |
 | 17:00 | [Releitura: cancelaram tudo, menos o Claude](1700-releitura-claude/) | comentários | no ar ([link](https://www.linkedin.com/feed/update/urn:li:share:7541593486299394048/)) |
 | 18:30 | [Inscrições de estágio e trainee até janeiro](1830-inscricoes-janeiro/) | reações | no ar ([link](https://www.linkedin.com/feed/update/urn:li:share:7541616131648946176/)) |
-| 20:30 | [Harvard: 11 cursos com certificado grátis](2030-cursos-harvard/) | reações | agendado |
+| 20:30 | [Harvard: 11 cursos com certificado grátis](2030-cursos-harvard/) | reações | no ar ([link](https://www.linkedin.com/feed/update/urn:li:share:7541646338359439360/)) |
 
 Trocados no dia (em `descartados/2026/12/23/`): GitHub Sponsors e fim da 6x1 (pedido de posts mais virais), depois os dois de Natal (Castelli não gostou).
