@@ -1,5 +1,7 @@
 # Brief: 28/12 20:30 — Cursos grátis da NVIDIA
 
+> 23/12: a NVIDIA não tem hoje curso grátis com certificado (ver post.md). O post virou AWS Educate, a reserva deste brief.
+
 - **Slot:** segunda 28/12, 20:30 BRT (23:30Z)
 - **Goal:** `reactions`
 - **Regra principal:** `brand/channels/COURSE-POST.md`.
