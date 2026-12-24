@@ -9,7 +9,7 @@ language: pt
 goal: comments
 pillar: trend
 format: X coisas sobre (números)
-hook: "As demissões caíram. As \"por IA\" dispararam."
+hook: "A IA virou a desculpa perfeita pra demitir."
 canvas: https://claude.ai/artifact/7FDjKEJHtrwP6jFhhhJYqE
 image: image.png
 shoutrr_id:
@@ -18,7 +18,7 @@ tags: [post, ia-e-trabalho]
 
 # Post
 
-As demissões caíram. As "por IA" dispararam.
+A IA virou a desculpa perfeita pra demitir.
 
 De janeiro a novembro, empresas dos EUA anunciaram 692 mil cortes. No mesmo período de 2025 foram 1,17 milhão, uma queda de 41%.
 
@@ -80,7 +80,7 @@ Se você conhece alguém que tá procurando o primeiro emprego e achando que a c
 
 # Visual
 
-Canvas: https://claude.ai/artifact/7FDjKEJHtrwP6jFhhhJYqE (board "15:30 · Demitido pela IA ou pela desculpa? (PT)"). Headline "Demitido pela IA ou pela *desculpa?*" Hero: dois pares de barras com os números da Challenger (jan a nov), cada par na própria escala: demissões nos EUA 1,17 mi (2025) para 693 mil (2026); "Por causa da IA" 55 mil para 142 mil, rótulo em marca-texto. 2025 em #D9D5C9, 2026 em coomassie. Rodapé só com a assinatura.
+Canvas: https://claude.ai/artifact/7FDjKEJHtrwP6jFhhhJYqE (board "15:30 · Demitido pela IA ou pela desculpa? (PT)"). Headline "Demitido pela IA ou pela *desculpa?*" Hero: dois blocos de barras com os números da Challenger (jan a nov), cada um na própria escala e com o próprio título em cima: "Todas as demissões −41%" (1,17 mi em 2025, 693 mil em 2026) e "As demissões “por IA” +160%" (55 mil para 142 mil, rótulo em marca-texto). v2 (24/12): títulos dos blocos movidos pra cima de cada par, que antes pareciam um título só partido em dois. 2025 em #D9D5C9, 2026 em coomassie. Rodapé só com a assinatura.
 
 # Facts and sources
 
@@ -91,5 +91,5 @@ Conferidos em 2026-12-23:
 
 # Checks
 
-- Lint: post PASS (1.219 chars), +20 PASS, +45 PASS, CTA só acusa o ♻️ (permitido pela regra do CTA)
+- Lint: post PASS (1.218 chars), +20 PASS, +45 PASS, CTA só acusa o ♻️ (permitido pela regra do CTA)
 - Image looked at (exported PNG via export-dc.mjs, exit 0): sim, 2026-12-23
