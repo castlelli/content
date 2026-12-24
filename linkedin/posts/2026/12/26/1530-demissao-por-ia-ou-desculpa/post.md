@@ -1,6 +1,6 @@
 ---
 type: post
-stage: review
+stage: scheduled
 channel: linkedin
 date: 2026-12-26
 slot: "15:30"
@@ -12,7 +12,7 @@ format: X coisas sobre (números)
 hook: "A IA virou a desculpa perfeita pra demitir."
 canvas: https://claude.ai/artifact/7FDjKEJHtrwP6jFhhhJYqE
 image: image.png
-shoutrr_id:
+shoutrr_id: 01a2a9fa-f8df-7635-af24-4cab3f2ae9ac
 tags: [post, ia-e-trabalho]
 ---
 
