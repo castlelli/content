@@ -2,7 +2,7 @@
 slot: 2026-12-25 08:00 BRT (11:00Z)
 goal: comments
 format: processo (lição)
-status: v2 aguardando revisão (v1 recusada em 24/12)
+status: aprovado 24/12, agendado no Shoutrr pra 2026-12-25T11:00Z como vídeo (post 01a2a9f0-d62f-7ae1-8e55-e36b2adf9777)
 ---
 
 # Post
