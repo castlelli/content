@@ -1,6 +1,6 @@
 ---
 type: post
-stage: review
+stage: scheduled
 channel: linkedin
 date: 2026-12-27
 slot: "15:30"
@@ -13,7 +13,7 @@ format: How-to (ferramenta por tarefa)
 hook: "Você usa a mesma IA pra tudo. Esse é o erro."
 canvas: castlelli/castellismind brand/posts/2026-12-27/Ferramentas-v2.dc.html (branch claude/project-thread-jbnyh1)
 image: image.png
-shoutrr_id:
+shoutrr_id: 01a2aa58-df15-7a3d-98a0-8e22baee9c35
 source: releitura de post viral do Ruben Hassid (pedido do Castelli, 2026-12-23)
 remake_of: "Ruben Hassid: You're using the wrong AI for 80% of your tasks."
 impressions_2d:
@@ -72,7 +72,7 @@ Ideia original: Ruben Hassid ("You're using the wrong AI for 80% of your tasks."
 
 # Visual
 
-Headline "Você usa a mesma IA *pra tudo?*" (itálico em marca-texto). Fundo tinta, "1" gigante em coomassie atrás de 4 cartas em leque com os logos reais (NotebookLM, Perplexity, ChatGPT, Claude) e a tarefa de cada uma.
+Headline "Você usa a mesma IA *pra tudo?*" (itálico em marca-texto). Fundo azul coomassie, "1" gigante em coomassie atrás de 4 cartas em leque com os logos reais (NotebookLM, Perplexity, ChatGPT, Claude) e a tarefa de cada uma.
 
 # Facts and sources
 
