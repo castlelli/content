@@ -2,15 +2,13 @@
 
 Computação já tem mais desemprego que história da arte.
 
-Nos EUA, 7% dos recém-formados em ciência da computação estão sem emprego. Em história da arte, 6,7%. Os dados são do Fed de Nova York, os mais recentes. Engenharia de computação está pior, com 7,8%.
+Nos EUA, 7% dos recém-formados em ciência da computação estão sem emprego. Em história da arte, 6,7%. Os dados são do Fed de Nova York, os mais recentes por curso. Engenharia de computação está pior, com 7,8%.
 
 E tem mais. A matrícula em computação caiu 8,4% no primeiro semestre de 2026. Um estudo do Census americano viu que, nos 10% de cursos mais expostos à IA, a chance de estar empregado logo depois de formar caiu 5 pontos e o primeiro salário caiu 13%.
 
-No Brasil a conta parece o contrário. A Brasscom estima mais de 500 mil vagas de tecnologia sem gente pra preencher entre 2021 e 2025. Só que menos de 15% das vagas abertas são pra júnior.
+Os números dão munição pros dois lados. Quem acha que acabou aponta o desemprego e a matrícula caindo. Quem acha que não acabou lembra que, na mesma tabela do Fed, o salário inicial de computação é quase o dobro do de história da arte, US$ 87 mil contra US$ 45 mil. E que no Brasil a Brasscom ainda fala em mais de 500 mil vagas de tecnologia sem gente, mesmo com menos de 15% das vagas abertas pra júnior.
 
-Então não, a carreira não morreu. A porta de entrada é que ficou estreita.
-
-O que mudou é o que pedem pra passar por ela. Diploma e um curso de React não bastam mais. Quem entra hoje mostra projeto rodando com usuário de verdade, entende de outra área, de saúde a finanças, e sabe revisar o código que a IA escreveu. Escrever ela já escreve.
+O que os dois lados não discutem é que a porta de entrada ficou mais estreita. Diploma e um curso de React já não bastam pra passar por ela.
 
 Pra quem contrata em tech, o que um recém-formado precisa mostrar hoje pra você chamar?
 
@@ -27,6 +25,7 @@ Matrícula em computação caindo 8,4%, Fortune, 17/9/2026: fortune.com/2026/09/
 Estudo do Census, Graduating into Disruption, CES-WP-26-56, set/2026: census.gov/library/working-papers/2026/adrm/CES-WP-26-56.html
 Brasscom, déficit de 532 mil profissionais de tecnologia entre 2021 e 2025, via Bem Paraná, 9/7/2026.
 Menos de 15% das vagas pra júnior, pesquisa da Escola da Nuvem, via Monitor Mercantil, 26/12/2025.
+Salário inicial (US$ 87 mil computação, US$ 45 mil história da arte): mesma tabela do Fed de Nova York.
 
 # Comment kit
 
@@ -49,8 +48,8 @@ Se você conhece alguém pensando em prestar computação em 2027, manda esse po
 
 # Art
 
-image.png, 1080x1350. Canvas: https://claude.ai/artifact/N217tVqW7uTdffFLVn635Q
-Barras com os números do Fed de Nova York (desemprego de recém-formados por curso, 22 a 27 anos, dados de 2024): história da arte 6,7%, ciência da computação 7,0%, engenharia de computação 7,8%.
+image.png, 1080x1350, estilo novo (fundo tinta, documentos reais). Canvas: https://claude.ai/artifact/N217tVqW7uTdffFLVn635Q
+Elementos reais: print da tabela "Outcomes by Major" do Fed de Nova York ordenada por desemprego (dados de 2024, publicados em 4/2/2026), com ciência da computação 7,0% e história da arte 6,7% em marca-texto; print da matéria da Fortune de 17/9/2026. "7%" gigante em coomassie ao fundo. Manchete: "Mais desemprego que história da arte. Computação acabou?"
 
 # Scheduling
 
