@@ -12,7 +12,7 @@ format: How-to (passo a passo cronometrado)
 hook: "Clona você na sua IA. Leva 30 minutos."
 canvas: https://claude.ai/artifact/TFnkdUTDw4eAHtjG95M4fP
 image: image.png
-alt: "Clona você na sua IA. Em 30 minutos. Fundo escuro com um 30 gigante e três páginas de ajuda reais em leque: Instruções personalizadas do ChatGPT (OpenAI), busca de chat e memória do Claude e o que o Gemini lembra sobre você. Embaixo: Instruções, projetos e memória. ChatGPT, Claude e Gemini."
+alt: "Clona você na sua IA. Em 30 minutos. Fundo azul com um 30 gigante e três páginas de ajuda reais em leque: Instruções personalizadas do ChatGPT (OpenAI), busca de chat e memória do Claude e o que o Gemini lembra sobre você. Embaixo: Instruções, projetos e memória. ChatGPT, Claude e Gemini."
 shoutrr_id:
 remake_of: "Ruben Hassid: How to duplicate yourself into Claude in a weekend."
 ---
