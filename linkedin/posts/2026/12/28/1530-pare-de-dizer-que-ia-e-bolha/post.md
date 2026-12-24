@@ -5,16 +5,16 @@ formato: X coisas sobre (três perguntas)
 origem: releitura de post do Ruben Hassid ("Stop saying AI is a bubble.")
 status: aguardando revisão
 canvas: https://claude.ai/artifact/WYxsVG6A8XUuu3yRd6XNg8
-alt: "Manchete: Pare de dizer que IA é bolha. Embaixo, três perguntas com resposta: Alguém usa? Sim. Já dá resultado? Ainda não. O dinheiro volta? Aí é que tá, ao lado do logo da OpenAI."
+alt: "Manchete: IA é bolha? Depende da pergunta. Três perguntas numeradas: Alguém usa? Sim. Já dá resultado? Ainda não. O dinheiro volta? Aí é que tá. Embaixo, os recortes reais da Fortune (CEOs dizem que a IA não mudou emprego nem produtividade, grifado) e do Seoul Economic Daily (receita anualizada da OpenAI 20% abaixo da meta, grifado), sobre fundo azul com um 45 bi gigante ao fundo."
 ---
 
 # Post
 
-Pare de dizer que IA é bolha.
+IA é bolha? Depende da pergunta.
 
-Você tá misturando três perguntas.
+Tem três perguntas misturadas nessa discussão.
 
-Primeira: alguém usa? Usa. Um estudo do NBER publicado em fevereiro ouviu 6 mil executivos nos EUA, Reino Unido, Alemanha e Austrália. Dois terços usam IA no trabalho, em média uma hora e meia por semana.
+Primeira: alguém usa? Um estudo do NBER publicado em fevereiro ouviu 6 mil executivos nos EUA, Reino Unido, Alemanha e Austrália. Dois terços usam IA no trabalho, em média uma hora e meia por semana.
 
 Segunda: já dá resultado? Na média, ainda não. No mesmo estudo, quase 90% das empresas disseram que a IA não mudou nem a produtividade nem o emprego nos últimos três anos.
 
@@ -71,4 +71,4 @@ Manda pro amigo que todo almoço solta um "isso aí é bolha" ♻️ Agora ele t
 
 # Arte
 
-`image.png`: manchete "Pare de dizer que IA é *bolha*." e, como herói, as três perguntas com resposta grande (Sim. / Ainda não. / Aí é que tá., com marca-texto), logo real da OpenAI na terceira. Feita no Claude Design (canvas acima), exportada com export-dc.mjs (exit 0). Lint do post (1.065 caracteres) e dos comentários: PASS (o ♻️ do CTA é a exceção aprovada).
+`image.png` (v2, estilo novo, 24/12): fundo coomassie, manchete em papel "IA é bolha?" com a linha em itálico marca-texto "Depende da pergunta.", as três perguntas numeradas com a resposta em negrito e, como elementos físicos, os recortes reais das duas fontes inclinados e sobrepostos: a manchete da Fortune com "had no impact on employment or productivity" grifado e a do Seoul Economic Daily com "OpenAI Annualized Revenue Falls 20% Short of Target" grifado (capturas com Playwright em 24/12/2026, grifo aplicado por cima). "45 bi" gigante em coomassie_claro 16% ao fundo (a queima de caixa citada no post). Feita no Claude Design (canvas acima), exportada com export-dc.mjs (exit 0). Lint do post e dos comentários: PASS (o ♻️ do CTA é a exceção aprovada).
