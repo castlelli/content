@@ -53,4 +53,4 @@ Foto: Mihaly Csikszentmihalyi, Wikimedia Commons, CC BY-SA 4.0.
 
 # Art
 
-image.png, 1080x1350. Manchete "Pare de abrir o ChatGPT tão rápido." com a foto real do Csikszentmihalyi e a etiqueta "criador do flow" em marca-texto. Canvas: https://claude.ai/artifact/DvdrhDbMVdcAUUHt4PKm7r (artboard v2).
+image.png, 1080x1350 (v3). Fundo coomassie, manchete em papel com "tão rápido." em itálico marca-texto, "50 minutos explorando antes do primeiro traço / Chicago, 1964" à esquerda, foto real do Csikszentmihalyi com etiqueta "criador do flow" e uma barra de chat com "me dá a resposta logo". Canvas: https://claude.ai/artifact/DvdrhDbMVdcAUUHt4PKm7r (artboard v3).
