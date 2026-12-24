@@ -1,6 +1,6 @@
-O curso de IA do Google custa US$ 49 por mês. Mas tem de graça.
+O curso de IA do Google custa R$ 280 por mês. Mas tem de graça.
 
-O AI Essentials e o certificado profissional de IA do Google ficam no Coursera, a US$ 49 por mês nos EUA. Só que o próprio Google ensina a base de graça em duas plataformas, e você sai com prova no perfil.
+O AI Essentials e o certificado profissional de IA do Google ficam no Coursera, a US$ 49 por mês nos EUA (uns R$ 280). Só que o próprio Google ensina a base de graça em duas plataformas, e você sai com prova no perfil.
 
 Separei por onde começar.
 
@@ -70,6 +70,8 @@ Pra quem é de RH ou gestão: o Introduction to Generative AI tem 45 minutos. D�
 - AI Essentials / AI Professional Certificate a US$ 49/mês no Coursera (EUA e Canadá): https://onlinecerthub.com/google-free-courses/ , https://spectrumailab.com/blog/google-skills-13-ai-courses-ranked-2026
 
 # Checks
+
+- Câmbio (24/12, open.er-api.com): US$ 1 = R$ 5,65, então US$ 49 ≈ R$ 277, arredondado pra R$ 280 (pedido do Castelli: preço em reais).
 
 - O brief usava o post do blog de 02/12/2025. Conferido hoje: o caminho do Google AI Essentials no Google Skills (paths/2336) e vários cursos daquela lista (1399, 1166) agora redirecionam pra home, então saíram. O AI Essentials hoje é pago (Coursera). O post não promete certificado grátis do Google: diz "selo" no Google Skills e "certificado" só no Kaggle.
 - Exame Generative AI Leader (US$ 99) e os Google Cloud Certificates (US$ 29/mês) ficaram de fora: são pagos.
