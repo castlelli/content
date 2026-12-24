@@ -61,4 +61,4 @@ Headline: "Deram internet pra IA. Ela fez uma filha." Hero: white card with the 
 
 - Lint post: PASS (0 severe, 0 mild, 1.389 chars). Comments: PASS.
 - Image looked at: exported PNG checked at full size.
-- Status: aguardando aprovação do Castelli. Agendar 24/12 11:00Z (08:00 BRT) depois do sim.
+- Status: aprovado por Castelli em 24/12. Agendado no Shoutrr (post 01a2a9ba-a75b-7712-bc77-f0c4ac443a6d) pra 25/12 10:00 BRT (13:00Z), slot extra, porque o horário de 24/12 passou. Imagem pinada no commit 4b73e12.
