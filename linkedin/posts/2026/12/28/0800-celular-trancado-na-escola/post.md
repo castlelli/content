@@ -1,6 +1,6 @@
 # Post
 
-Trancar o celular vale 2 semanas de aula por ano.
+Tranca o celular, ganha 2 semanas de aula.
 
 É o que mediu o maior estudo feito até agora sobre celular na escola. Tom Kane, de Harvard, com a NWEA e o Douglas Staiger, de Dartmouth, acompanhou 3,3 milhões de alunos do 4º ao 10º ano em 4.600 escolas americanas, de 2021 a 2026.
 
@@ -30,6 +30,7 @@ Fontes:
 Harvard (CEPR, com NWEA e Dartmouth): https://www.gse.harvard.edu/ideas/news/26/11/strict-school-cellphone-bans-could-give-students-weeks-more-time-learn-each-year
 Fortune: https://fortune.com/2026/11/19/harvard-phone-ban-study-school-kids-learn-two-weeks
 Agência Brasil, 92% das escolas: https://agenciabrasil.ebc.com.br/educacao/noticia/2026-06/lei-que-restringe-uso-de-celulares-ja-e-adotada-por-92-das-escolas
+Lei 15.100: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/Lei/L15100.htm
 Foto da arte: Lea Suzuki, San Francisco Chronicle/Getty Images, na matéria da Fortune.
 
 # Bonus comment (+20 min)
@@ -46,10 +47,10 @@ Um detalhe da pesquisa do MEC que ficou de fora: 97% dos gestores dizem que a pa
 # Meta
 
 - Slot: segunda 28/12/2026, 08:00 BRT (11:00Z). Goal: `reactions` (linha final limpa, sem pergunta). Formato: X coisas sobre (estudo).
-- Gancho escolhido: "Trancar o celular vale 2 semanas de aula." (gancho 1 do brief). Corpo diz "1 a 2 semanas", como no estudo.
+- Gancho (v2, 24/12): "Tranca o celular, ganha 2 semanas de aula." Arte: "Tranca o celular. Ganha 2 semanas de aula." Corpo diz "1 a 2 semanas", como no estudo.
 - Lado tomado (ciência, sem política): proibir no papel não basta; o efeito medido vem de tirar o celular do alcance.
-- Arte: Claude Design, https://claude.ai/artifact/Lj7b1TNcJbSTjGUJJPAeZN . Manchete em Source Serif 600 com "2 semanas" em itálico coomassie; herói = print real da matéria da Fortune (19/11/2026, foto Lea Suzuki/SF Chronicle/Getty, bolsas Yondr) num cartão branco, marca-texto em "1–2 weeks of learning a year". Rodapé só com a assinatura.
-- Alt text: "Manchete: Trancar o celular vale 2 semanas de aula. Abaixo, print da Fortune: economista de Harvard descobre que trancar o celular dos alunos soma 1 a 2 semanas de aprendizado por ano, com foto de alunos segurando bolsas Yondr."
+- Arte (v2, estilo novo, 24/12): Claude Design, https://claude.ai/artifact/Lj7b1TNcJbSTjGUJJPAeZN . Fundo coomassie, manchete papel com a linha em itálico marca-texto, dois checks (3,3 milhões de alunos medidos / No Brasil, já é lei), "2" gigante em coomassie-claro 16%, e objetos físicos reais: a página da Lei 15.100 no Planalto, a página da matéria de Harvard (GSE) com "1–2 weeks of additional learning per year" no marca-texto, e uma polaroid da foto das bolsas Yondr (Lea Suzuki/SF Chronicle/Getty, via Fortune). Fade em coomassie embaixo, assinatura.
+- Alt text: "Tranca o celular. Ganha 2 semanas de aula. Sobre fundo azul, a página da Lei 15.100, a matéria de Harvard sobre bolsas trancáveis ligadas a 1 a 2 semanas a mais de aprendizado por ano, e uma foto de alunos com celulares em bolsas Yondr."
 
 # Sources (verificadas em 2026-12-23)
 
@@ -60,6 +61,6 @@ Um detalhe da pesquisa do MEC que ficou de fora: 97% dos gestores dizem que a pa
 
 # Checks
 
-- Lint (castelli-voice): post PASS 0/0, 1.225 caracteres; comentários e respostas PASS.
+- Lint (castelli-voice): post PASS 0/0, 1.218 caracteres (v2); comentários e respostas PASS.
 - Imagem conferida: PNG exportado com export-dc.mjs (exit 0), 1080x1350, sem texto cortado ou colisão.
 - Status: aguardando revisão do Castelli. Não agendado.
