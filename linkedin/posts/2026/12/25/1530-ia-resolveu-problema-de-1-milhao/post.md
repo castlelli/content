@@ -4,22 +4,22 @@ goal: comments
 formato: X coisas sobre (o que foi provado e o que não foi)
 status: aguardando revisão do Castelli
 arte: https://claude.ai/artifact/E3kNkCorRz7GcXmDbuCf6t
-alt: "Manchete: A IA resolveu um problema de US$ 1 milhão? Embaixo, a primeira página do manuscrito da OpenAI sobre a conjectura de Birch e Swinnerton-Dyer, com a frase We prove that for every elliptic curve marcada em amarelo, sobre uma pilha de folhas. Legenda: primeira de 896 páginas, OpenAI, 19 de dezembro de 2026."
+alt: "Manchete: A IA provou. A máquina conferiu. Ainda precisa de matemático? Embaixo, a primeira página do manuscrito da OpenAI sobre a conjectura de Birch e Swinnerton-Dyer, com a frase We prove that for every elliptic curve marcada em amarelo, sobre uma pilha de folhas. Legenda: primeira de 896 páginas, OpenAI, 19 de dezembro de 2026."
 ---
 
 # Post
 
-Uma IA diz que resolveu um problema de US$ 1 milhão. O computador aprovou a prova. Os matemáticos ainda não.
+Uma IA provou um problema de US$ 1 milhão. A máquina conferiu. Pra mim, isso já é prova.
 
-No dia 19, a OpenAI publicou um manuscrito de 896 páginas escrito por um modelo interno que ainda não foi lançado. Ele diz provar a parte do posto da conjectura de Birch e Swinnerton-Dyer, um dos sete Problemas do Milênio. O Instituto Clay paga US$ 1 milhão por cada um.
+No dia 19, a OpenAI soltou 896 páginas escritas por um modelo que nem foi lançado. Elas dizem resolver a parte do posto da conjectura de Birch e Swinnerton-Dyer, um dos sete Problemas do Milênio. Cada um vale US$ 1 milhão do Instituto Clay.
 
-Junto vieram 23.600 arquivos em Lean, uma linguagem em que o computador confere cada passo de uma prova. No dia seguinte, Andrew Sutherland, do MIT, rodou essa checagem em máquinas desligadas da internet. Passou nos 48 testes.
+Junto veio a prova em Lean, 23.600 arquivos numa linguagem em que o computador confere cada passo. Andrew Sutherland, do MIT, rodou a checagem em máquinas desligadas da internet. Passou nos 48 testes.
 
-Nenhum especialista de fora publicou uma revisão do texto até agora, e o próprio repositório chama os manuscritos de "dados brutos de pesquisa". A fórmula completa da conjectura segue em aberto.
+Mesmo assim, o problema segue oficialmente sem solução. O Clay exige publicação, dois anos de escrutínio e aceitação da área. Nenhum especialista de fora revisou o texto, e a própria OpenAI chama os manuscritos de "dados brutos de pesquisa".
 
-O prêmio também não sai tão cedo. O Clay exige publicação, dois anos de escrutínio e aceitação da área.
+Eu entendo o cuidado. Mas o Lean não deixa passar um passo sequer, e o Sutherland conferiu que o enunciado formal bate palavra por palavra com a versão de referência. Falta alguém entender o argumento. Entender é o que faz a matemática andar, mas não muda se a prova está certa.
 
-Eu acho a checagem por computador a parte mais importante dessa história, mais que o anúncio. Mas prova em matemática sempre foi um texto que outros matemáticos leem, entendem e usam pra provar a próxima coisa. Essa ainda não chegou lá.
+Esperar dois anos pra declarar resolvido um problema que a máquina já conferiu me parece ritual.
 
 Pra quem é da área: você aceitaria uma prova que só um computador conseguiu checar inteira?
 
@@ -57,5 +57,7 @@ Manda esse post ♻️ pro amigo da matemática ou da computação que vai ter o
 - Quem diz "é hype, ninguém conferiu": Conferiram a parte formal, 48 de 48 testes num computador desligado da internet. O que falta é gente da área ler e entender o argumento, e isso leva meses no mínimo.
 - Quem pergunta o que é a conjectura: Resumindo muito: ela liga quantas soluções racionais uma curva elíptica tem a como uma certa função se comporta num ponto. A OpenAI diz ter provado essa ligação pra todas as curvas sobre os racionais.
 - Quem pergunta se a OpenAI leva o milhão: Pelas regras do Clay, só depois de publicação, dois anos de escrutínio e aceitação da área. E em setembro a própria OpenAI disse que não ia pedir o prêmio pelo resultado de Navier-Stokes. Vamos ver se repete.
+- Quem diz "e se o enunciado em Lean estiver errado?": Esse é o ponto certo pra atacar. Só que o Sutherland comparou e bate palavra por palavra com a versão de referência da biblioteca Formal Conjectures. Se tiver erro, está lá, e qualquer um pode conferir.
+- Quem diz que matemático vai virar só leitor de prova de IA: Leitor não, quem decide o que vale provar e entende por que funciona. A checagem a máquina já faz.
 - Quem é matemático e dá opinião técnica: puxar a experiência ("Na sua área vocês já usam Lean ou ainda é tudo no papel?").
 
