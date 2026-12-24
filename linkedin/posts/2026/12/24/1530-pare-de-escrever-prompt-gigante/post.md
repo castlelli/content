@@ -9,7 +9,7 @@ language: pt
 goal: comments
 pillar: how-to
 format: How-to
-hook: "Seu prompt é grande demais."
+hook: "\"Não existe segredo pra prompt.\" Quem diz é o criador do Claude Code."
 remake_of: "Ruben Hassid: Stop writing 500-word prompts that don't work."
 canvas: https://claude.ai/artifact/5cp52Cq18VJ52K9ZU3db3b
 image: image.png
@@ -19,11 +19,11 @@ tags: [post, releitura-hassid]
 
 # Post
 
-Seu prompt é grande demais.
+"Não existe segredo pra prompt." Quem diz é o criador do Claude Code.
 
-Prompt gigante não deixa a resposta melhor. Deixa a IA sem saber o que importa, porque tudo parece importante.
+Boris Cherny criou a ferramenta na Anthropic e escreveu isso no X em outubro. O conselho dele é falar com a IA como você falaria com um colega de trabalho.
 
-Boris Cherny, o criador do Claude Code na Anthropic, escreveu em outubro: "Fale com o Claude como você falaria com um colega de trabalho. Não existe segredo pra prompt."
+Na prática, seu prompt é grande demais. Prompt gigante não deixa a resposta melhor. Deixa a IA sem saber o que importa, porque tudo parece importante.
 
 O que funciona cabe em três linhas.
 
@@ -80,7 +80,7 @@ Se você tem aquele colega que manda um parágrafo de 40 linhas pro ChatGPT e re
 
 # Visual
 
-Canvas: https://claude.ai/artifact/5cp52Cq18VJ52K9ZU3db3b (board "15:30 · Seu prompt é grande demais"). Headline "Seu prompt é *grande demais.*" Hero desenhado (metáfora): caixa de prompt enorme cheia de linhas, "500 palavras" riscado, ao lado de uma caixa com 3 linhas numeradas e botão de enviar em coomassie, "3 linhas" em marca-texto. Rodapé só com a assinatura.
+Canvas: https://claude.ai/artifact/5cp52Cq18VJ52K9ZU3db3b (board "15:30 · Seu prompt é grande demais"). Credencial em marca-texto "Criador do Claude Code" e headline "“Não existe segredo pra *prompt.*”" (24/12, pedido do Castelli). Antes: headline "Seu prompt é *grande demais.*" Hero desenhado (metáfora): caixa de prompt enorme cheia de linhas, "500 palavras" riscado, ao lado de uma caixa com 3 linhas numeradas e botão de enviar em coomassie, "3 linhas" em coomassie. Rodapé só com a assinatura.
 
 # Facts and sources
 
@@ -90,5 +90,5 @@ Canvas: https://claude.ai/artifact/5cp52Cq18VJ52K9ZU3db3b (board "15:30 · Seu p
 
 # Checks
 
-- Lint: post PASS (1114 chars, 24/12 com a citação), +20 PASS, CTA só acusa o ♻️ (permitido pela regra do CTA)
+- Lint: post PASS (1180 chars, 24/12 com a credencial na 1ª linha), +20 PASS, CTA só acusa o ♻️ (permitido pela regra do CTA)
 - Image looked at (exported PNG): sim, 2026-12-23
