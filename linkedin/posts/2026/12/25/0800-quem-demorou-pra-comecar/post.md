@@ -53,4 +53,4 @@ Foto: Mihaly Csikszentmihalyi, Wikimedia Commons, CC BY-SA 4.0.
 
 # Art
 
-image.png, 1080x1350 (v4). Fundo tinta, manchete papel com "tão rápido." em itálico marca-texto, "50" gigante em coomassie atrás, duas páginas reais do texto da fast.ai em leque (a frase "Some of them used up to 50 minutes to experiment" grifada), polaroid do Csikszentmihalyi "criador do flow" e uma janela de chat com "me dá a resposta logo" e a IA digitando. Canvas: https://claude.ai/artifact/DvdrhDbMVdcAUUHt4PKm7r (artboard v4).
+video.mp4 (principal, 10,5 s, 1080x1350, mudo, em loop) e image.png (último quadro, fallback estático). Contraste lado a lado em fundo tinta: celular "Errado" (me dá a resposta logo, resposta genérica, "não era isso que eu queria") x celular "Certo" (digita "Antes de responder, me faz 5 perguntas sobre o que eu preciso.", a IA pergunta, a pessoa começa a responder). Fonte da animação em fonte-video/. Canvas: https://claude.ai/artifact/DvdrhDbMVdcAUUHt4PKm7r (artboard v5).

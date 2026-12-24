@@ -1,0 +1,65 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+@font-face{font-family:"Source Serif 4";font-weight:600;src:url(ss600.woff2)}
+@font-face{font-family:"Source Serif 4";font-weight:400;src:url(ss400.woff2)}
+@font-face{font-family:"Source Serif 4";font-weight:400;font-style:italic;src:url(ss400i.woff2)}
+@font-face{font-family:"IBM Plex Sans";font-weight:400;src:url(p400.woff2)}
+@font-face{font-family:"IBM Plex Sans";font-weight:600;src:url(p600.woff2)}
+body{margin:0;background:#16181D}
+.pg{position:relative;width:1080px;height:1350px;background:#16181D;color:#F3F1EA;font-family:'IBM Plex Sans',sans-serif;overflow:hidden}
+.h{position:absolute;left:96px;top:92px;margin:0;font-family:'Source Serif 4',serif;font-weight:600;font-size:100px;line-height:1.0;letter-spacing:-0.035em}
+.h i{font-weight:400;color:#F2D43B;letter-spacing:-0.02em}
+.big{position:absolute;right:-40px;top:330px;margin:0;font-family:'Source Serif 4',serif;font-style:italic;font-size:640px;line-height:1;letter-spacing:-0.05em;color:#24338F;opacity:.55}
+.col{position:absolute;top:360px;width:455px}
+.lab{display:flex;align-items:center;gap:14px;font-family:'Source Serif 4',serif;font-weight:600;font-size:40px;margin:0 0 22px 8px}
+.mk{width:52px;height:52px;border-radius:26px;display:flex;align-items:center;justify-content:center}
+.ph{height:720px;background:#F3F1EA;border-radius:44px;border:10px solid #2B2E36;box-sizing:border-box;padding:28px 24px;display:flex;flex-direction:column;gap:16px;color:#16181D;box-shadow:0 30px 70px rgba(0,0,0,.55);overflow:hidden}
+.top{font-size:22px;color:#55575C;text-align:center;padding-bottom:10px;border-bottom:2px solid #D9D5C9}
+.me{align-self:flex-end;max-width:86%;background:#24338F;color:#F3F1EA;border-radius:22px 22px 6px 22px;padding:16px 20px;font-size:29px;line-height:1.28}
+.ai{align-self:flex-start;max-width:90%;background:#E7E4DA;border-radius:22px 22px 22px 6px;padding:16px 20px;font-size:27px;line-height:1.32}
+.dots{display:flex;gap:9px;padding:20px 22px}.dots i{width:11px;height:11px;border-radius:6px;background:#24338F;display:block}
+.bar{width:100%;height:12px;border-radius:6px;background:#CFCBBF;margin:7px 0}
+.inp{margin-top:auto;display:flex;align-items:center;gap:10px;border:2px solid #D9D5C9;border-radius:28px;padding:10px 10px 10px 18px;min-height:46px}
+.inp span{font-size:23px;color:#16181D;line-height:1.3;flex:1}
+.inp span.ph0{color:#8A8C90}
+.cur{display:inline-block;width:2px;height:24px;background:#24338F;vertical-align:-4px;margin-left:2px}
+.go{width:42px;height:42px;border-radius:21px;background:#16181D;display:flex;align-items:center;justify-content:center;flex:none}
+.ft{position:absolute;left:96px;bottom:60px;font-family:'Source Serif 4',serif;font-weight:600;font-size:32px}
+.hide{display:none}
+</style></head><body><div class="pg">
+<h1 class="h">Pare de abrir o<br>ChatGPT <i>tão rápido.</i></h1>
+<div class="col" style="left:55px;transform:rotate(-2.5deg)">
+ <p class="lab"><span class="mk" style="background:#55575C"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="#F3F1EA" stroke-width="3.2" stroke-linecap="round"/></svg></span>Errado</p>
+ <div class="ph"><div class="top">Nova conversa</div>
+  <div class="me" id="L1">me dá a resposta logo</div>
+  <div class="ai" id="L2"><b>Claro! Aqui está:</b><div class="bar" style="width:100%"></div><div class="bar" style="width:92%"></div><div class="bar" style="width:97%"></div><div class="bar" style="width:60%"></div></div>
+  <div class="me" id="L3">não era isso que eu queria</div>
+  <div class="ai" id="L4"><b>Desculpe! Aqui está:</b><div class="bar" style="width:100%"></div><div class="bar" style="width:80%"></div></div>
+  <div class="inp"><span class="ph0">Pergunte alguma coisa</span><div class="go"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="#F3F1EA" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+ </div></div>
+<div class="col" style="left:568px;transform:rotate(2.5deg)">
+ <p class="lab"><span class="mk" style="background:#F2D43B"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#16181D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Certo</p>
+ <div class="ph"><div class="top">Nova conversa</div>
+  <div class="me" id="R1"></div>
+  <div class="ai dots" id="R2"><i></i><i style="opacity:.6"></i><i style="opacity:.3"></i></div>
+  <div class="ai" id="R3">Boa. Primeiro:<br>1. Pra quem é isso?<br>2. O que você faz com a resposta?<br>3. O que já tentou?</div>
+  <div class="inp"><span id="RI"></span><div class="go"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="#F3F1EA" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+ </div></div>
+<div class="ft">Vinicius Castelli</div>
+</div>
+<script>
+const MSG="Antes de responder, me faz 5 perguntas sobre o que eu preciso.";
+const $=id=>document.getElementById(id);
+function vis(id,on){$(id).classList.toggle('hide',!on)}
+window.setT=function(t){ // seconds, 0..8
+ vis('L1',t>=0.4); vis('L2',t>=0.9); vis('L3',t>=2.6); vis('L4',t>=3.1);
+ const ts=0.8, te=4.2; // typing
+ let n=Math.max(0,Math.min(MSG.length,Math.floor((t-ts)/(te-ts)*MSG.length)));
+ const sent=t>=4.5;
+ const blink=Math.floor(t*2.5)%2==0;
+ const M2="É pra apresentar pro meu chefe na segunda e"; let n2=Math.max(0,Math.min(M2.length,Math.floor((t-6.4)/(8.6-6.4)*M2.length)));
+ $('RI').innerHTML= sent? (t<6.4?'<span style="color:#8A8C90">Pergunte alguma coisa</span>':M2.slice(0,n2)+'<span class="cur" style="opacity:'+(blink||n2<M2.length?1:0)+'"></span>') : (n==0?'':MSG.slice(0,n))+'<span class="cur" style="opacity:'+(blink||n<MSG.length?1:0)+'"></span>';
+ $('R1').textContent=MSG; vis('R1',sent);
+ vis('R2',t>=4.8&&t<5.8); vis('R3',t>=5.8);
+};
+window.setT(10);
+</script></body></html>
