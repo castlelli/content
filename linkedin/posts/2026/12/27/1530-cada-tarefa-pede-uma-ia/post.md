@@ -11,7 +11,7 @@ pillar: how-to
 ring: reach
 format: How-to (ferramenta por tarefa)
 hook: "Você usa a mesma IA pra tudo. Esse é o erro."
-canvas: castlelli/castellismind brand/posts/2026-12-27/Ferramentas.dc.html (branch claude/project-thread-jbnyh1)
+canvas: castlelli/castellismind brand/posts/2026-12-27/Ferramentas-v2.dc.html (branch claude/project-thread-jbnyh1)
 image: image.png
 shoutrr_id:
 source: releitura de post viral do Ruben Hassid (pedido do Castelli, 2026-12-23)
@@ -72,7 +72,7 @@ Ideia original: Ruben Hassid ("You're using the wrong AI for 80% of your tasks."
 
 # Visual
 
-Headline 'Você usa a mesma IA *pra tudo*.' Hero: 5 tarefas (PDF, pesquisa, planilha, texto, decisão) ligadas cada uma ao logo real da ferramenta (NotebookLM, Perplexity, ChatGPT, Claude).
+Headline "Você usa a mesma IA *pra tudo?*" (itálico em marca-texto). Fundo tinta, "1" gigante em coomassie atrás de 4 cartas em leque com os logos reais (NotebookLM, Perplexity, ChatGPT, Claude) e a tarefa de cada uma.
 
 # Facts and sources
 
