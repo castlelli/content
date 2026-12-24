@@ -68,7 +68,7 @@ Pra quem é de RH ou lidera time: o Introduction to Cybersecurity tem 6 horas e 
 - O post diz "selo digital", não "certificado": é o que a Cisco entrega nesses cursos grátis. A prova PCEP e o "Cisco Certificate in Ethical Hacking" ficaram de fora porque o curso só prepara pra eles.
 - Gancho com número redondo (28 milhões, fonte oficial da Cisco). "O curso é de graça" na arte vale pros cursos online desta lista; o corpo explica.
 - Lint: PASS exceto link-in-body (exceção aprovada do post de cursos, COURSE-POST.md regra 4). 1.531 caracteres, acima da faixa de 900 a 1.300 como nos posts de cursos anteriores (lista com link por curso).
-- Arte: board em castellismind brand/posts/2026-12-27/Cursos.dc.html, exportada com export-dc.mjs, 1080x1350, conferida em 350 px. Logo oficial da Cisco copiado do cabeçalho de cisco.com (cor original #02C8FF, sem recolorir), salvo em brand/design/logos-third-party/cisco.svg.
+- Arte (v2, estilo novo, 24/12): fundo tinta, manchete papel com itálico marca-texto, página real do curso Introduction to Cybersecurity na netacad.com (em português, "GRÁTIS" e "10.468.931 já inscritos" grifados) sobre um bloco coomassie, e os selos reais da Cisco no Credly (Modern AI, Cybersecurity, Ethical Hacker) espalhados como objetos. Canvas: https://claude.ai/artifact/KxQ5iCMqp72Q7fhyGdt3B5 . Exportada 1080x1350 com export-dc.mjs; board também em castellismind brand/posts/2026-12-27/Cursos.dc.html.
 
 # Schedule (depois do OK dele)
 
