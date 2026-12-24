@@ -3,23 +3,21 @@
 A IA não matou todo mundo.
 Uns ela engoliu.
 
-O Stack Overflow recebeu 1.442 perguntas em julho de 2026. No auge, em 2014, foram 207 mil num mês. A Chegg, das respostas de lição de casa, demitiu 45% da equipe. A Fiverr perdeu 26% dos compradores em um ano, e o CEO disse que a internet que a gente conhece está morrendo. O Business Insider perdeu mais da metade do tráfego em três anos.
+A Wikipédia perdeu 8% das visitas em 2025, e a própria fundação culpa os resumos de IA. O Stack Overflow recebeu 1.442 perguntas em julho. No auge, eram 207 mil num mês. A Chegg demitiu 45% da equipe. A Fiverr perdeu 26% dos compradores em um ano, e o CEO disse que a internet que a gente conhece está morrendo.
 
 Todos vendiam resposta, texto ou freela rápido. Isso o chatbot entrega de graça.
 
 Agora olha o outro lado.
 
-O Nubank abriu uma fila pra você conectar a sua conta a uma IA. Ela vê saldo e extrato e inicia Pix pra loja online. Você aprova cada um no app.
+Spotify, Canva e Booking.com já funcionam dentro do ChatGPT. Você pede a playlist, o post ou o hotel na conversa, sem abrir o app.
 
-O Google liberou 8 servidores MCP do Workspace. A partir de fevereiro, todo agente de IA que mexe no seu Gmail ou no seu Drive vai ter que passar por eles.
+O Nubank abriu fila pra você conectar a conta a uma IA, que vê o extrato e inicia Pix pra loja online. Você aprova cada um no app.
 
-Figma e Notion já têm os seus.
+E o Google avisou que, a partir de fevereiro, todo agente de IA que mexe no seu Gmail vai ter que passar pelos servidores oficiais dele.
 
-MCP é a tomada padrão que deixa uma IA usar um app sem você abrir o app.
+Tudo isso roda em cima do MCP, a tomada padrão que deixa uma IA usar um app por você.
 
-O padrão até aqui: quem vendia informação perdeu pra IA. Quem guarda o seu dinheiro, o seu e-mail ou o seu arquivo virou ferramenta dentro dela.
-
-Só que tomada também se troca. Essa semana, um fundador contou que um agente migrou a empresa dele do Datadog pra uma alternativa em poucos dias. Antes levava meses.
+Quem vendia informação perdeu pra IA. Quem guarda a sua música, o seu dinheiro ou o seu e-mail virou ferramenta dentro dela.
 
 Talvez ser engolido seja só o jeito mais lento de morrer.
 
@@ -35,6 +33,8 @@ Fontes:
 Stack Overflow, 1.442 perguntas em jul/2026: https://www.relevantaudience.com/content-marketing/stack-overflow-1442-questions-july-2026/
 Chegg corta 45%: https://www.foxbusiness.com/technology/chegg-lay-off-45-workforce-ai-google-traffic-shifts-batter-business
 Fiverr, -25,8% de compradores: https://fourweekmba.com/ai-fiverr-ceo-says-the-internet-is-dying-as-buyers-drop-25-8/
+Wikipédia -8%: https://www.axios.com/2026/10/02/wikipedia-ceo-ai-traffic-loss
+Apps no ChatGPT (Spotify, Canva, Booking.com): https://openai.com/index/introducing-apps-in-chatgpt/
 Nubank MCP: https://nu-mcp.nubank.com.br
 Google Workspace MCP: https://techstackups.com/articles/google-workspace-ai-agents-mcp/
 
@@ -50,6 +50,8 @@ Um detalhe que pouca gente viu: o servidor MCP do Gmail que o Google liberou lê
 
 # Sources (verified 2026-12-24)
 
+- Wikipédia: page views caíram 8% em 2025; a Wikimedia atribui a queda a resumos de IA e vídeo curto (Axios 2/10/2026; TechCrunch 18/10/2025): https://www.axios.com/2026/10/02/wikipedia-ceo-ai-traffic-loss
+- Apps no ChatGPT: Booking.com, Canva, Coursera, Expedia, Figma, Spotify e Zillow no lançamento (6/10/2025); o Apps SDK é construído sobre o MCP: https://openai.com/index/introducing-apps-in-chatgpt/
 - Stack Overflow: 1.442 perguntas novas em julho/2026 contra 207.204 em março/2014 (-99,3%), Stack Exchange Data Explorer via Daniel Lockyer e PPC Land: https://www.relevantaudience.com/content-marketing/stack-overflow-1442-questions-july-2026/
 - Chegg demitiu 45% da equipe citando "new realities of AI" (out/2025): https://www.foxbusiness.com/technology/chegg-lay-off-45-workforce-ai-google-traffic-shifts-batter-business
 - Fiverr: compradores ativos caíram 25,8% em 12 meses (3,3 mi para 2,4 mi em 30/9/2026); CEO Micha Kaufman no call de 29/10/2026: "The Internet, as we've known it for the past 20-plus years, is going away... It's dying." Também cortou 30% da equipe em set/2025: https://fourweekmba.com/ai-fiverr-ceo-says-the-internet-is-dying-as-buyers-drop-25-8/
@@ -69,7 +71,7 @@ Um detalhe que pouca gente viu: o servidor MCP do Gmail que o Google liberou lê
 
 # Visual
 
-Claude Design: https://claude.ai/artifact/SQrywkZN6jRH6k6bQUkZEf (board "18:30 · A IA matou uns. Engoliu outros. (PT)"). v2 (pedido do Castelli em 24/12: duas colunas verticais, listas maiores, com logos). Fundo tinta; manchete "A IA matou uns. *Engoliu outros.*" em marca-texto. Coluna MATOU: Stack Overflow (−99% de perguntas), Chegg (−45% da equipe), Fiverr (−26% de compradores), Business Insider (−55% de tráfego), logos em cinza e nomes riscados. Coluna ENGOLIU, VIA MCP: Nubank (a IA inicia o Pix), Gmail (lê e rascunha), Figma (lê o design), Notion (escreve na página), logos em cor. Logos: Simple Icons (Stack Overflow, Fiverr, Nubank, Gmail, Figma, Notion) e ícones oficiais dos sites (Chegg, Business Insider). Rodapé só com a assinatura.
+Claude Design: https://claude.ai/artifact/SQrywkZN6jRH6k6bQUkZEf (board "18:30 · A IA matou uns. Engoliu outros. (PT)"). v3 (Castelli em 24/12: duas colunas verticais, listas maiores com logos, exemplos mais presentes no dia a dia). Fundo tinta; manchete "A IA matou uns. *Engoliu outros.*". Coluna MATOU (logos em cinza, nomes riscados): Wikipedia −8% de visitas em 2025, Stack Overflow −99% de perguntas, Chegg −45% da equipe, Fiverr −26% de compradores, Business Insider −55% de tráfego. Coluna ENGOLIU, VIA MCP (logos em cor): Spotify monta a playlist no chat, Nubank a IA inicia o Pix, Gmail a IA lê e rascunha, Canva faz o design no chat, Booking.com acha o hotel no chat. Logos: Simple Icons e ícones oficiais dos sites (Chegg, Business Insider, Canva). Rodapé só com a assinatura.
 
 # Checks
 
