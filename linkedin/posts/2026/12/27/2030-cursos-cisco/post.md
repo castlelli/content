@@ -70,6 +70,6 @@ Pra quem é de RH ou lidera time: o Introduction to Cybersecurity tem 6 horas e 
 - Lint: PASS exceto link-in-body (exceção aprovada do post de cursos, COURSE-POST.md regra 4). 1.531 caracteres, acima da faixa de 900 a 1.300 como nos posts de cursos anteriores (lista com link por curso).
 - Arte (v2, estilo novo, 24/12; fundo trocado pra azul coomassie em 24/12 a pedido dele): manchete papel com itálico marca-texto, página real do curso Introduction to Cybersecurity na netacad.com (em português, "GRÁTIS" e "10.468.931 já inscritos" grifados) sobre um bloco coomassie, e os selos reais da Cisco no Credly (Modern AI, Cybersecurity, Ethical Hacker) espalhados como objetos. Canvas: https://claude.ai/artifact/KxQ5iCMqp72Q7fhyGdt3B5 . Exportada 1080x1350 com export-dc.mjs; board também em castellismind brand/posts/2026-12-27/Cursos.dc.html.
 
-# Schedule (depois do OK dele)
+# Schedule
 
-Domingo 27/12, 20:30 BRT = 2026-12-27T23:30:00Z. Shoutrr com a URL raw fixada no commit.
+Aprovado por Castelli em 24/12. Agendado no Shoutrr: post 01a2aa58-ff23-7a7e-b659-e805da3bca4e, scheduled_at 2026-12-27T23:30:00Z (domingo 20:30 BRT). Arte pela URL raw fixada no commit c638052 (fundo azul), conferida com cmp.
