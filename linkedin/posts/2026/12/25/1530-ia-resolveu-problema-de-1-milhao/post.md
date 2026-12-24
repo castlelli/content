@@ -4,12 +4,14 @@ goal: comments
 formato: X coisas sobre (o que foi provado e o que não foi)
 status: aguardando revisão do Castelli
 arte: https://claude.ai/artifact/E3kNkCorRz7GcXmDbuCf6t
-alt: "Manchete: A IA resolveu. O computador confirmou. E os matemáticos? Embaixo, a primeira página do manuscrito da OpenAI sobre a conjectura de Birch e Swinnerton-Dyer, com a frase We prove that for every elliptic curve marcada em amarelo, sobre uma pilha de folhas. Legenda: primeira de 896 páginas, OpenAI, 19 de dezembro de 2026."
+alt: "Manchete: A IA resolveu. A máquina confirmou. E os matemáticos? Embaixo, a primeira página do manuscrito da OpenAI sobre a conjectura de Birch e Swinnerton-Dyer, com a frase We prove that for every elliptic curve marcada em amarelo, sobre uma pilha de folhas. Legenda: primeira de 896 páginas, OpenAI, 19 de dezembro de 2026."
 ---
 
 # Post
 
-A IA resolveu um problema de US$ 1 milhão. O computador confirmou. Os matemáticos, não.
+A IA resolveu um problema de US$ 1 milhão.
+A máquina confirmou.
+Os matemáticos, não.
 
 No dia 19, a OpenAI soltou 896 páginas escritas por um modelo que nem foi lançado. Elas dizem resolver a parte do posto da conjectura de Birch e Swinnerton-Dyer, um dos sete Problemas do Milênio. Cada um vale US$ 1 milhão do Instituto Clay.
 
