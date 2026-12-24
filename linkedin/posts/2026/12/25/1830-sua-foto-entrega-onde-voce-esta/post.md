@@ -8,8 +8,8 @@ scheduled_for: 2026-12-25T21:30:00Z
 language: pt
 goal: reactions
 pillar: interesting
-format: X coisas sobre (how-to de proteção)
-hook: "Sua foto de férias entrega onde você está."
+format: opinião forte + how-to de proteção (formato vencedor da releitura Claude)
+hook: "Tirar o GPS da foto virou teatro."
 remake_of: "Ruben Hassid: This is scary: GeoSpy AI tracks your exact location from a social media photo in 2 seconds."
 canvas: https://claude.ai/artifact/HxZJmv5NsniuUdoQuY75aB
 image: image.png
@@ -19,28 +19,32 @@ tags: [post, releitura-hassid]
 
 # Post
 
-Sua foto de férias entrega onde você está.
+Tirar o GPS da foto virou teatro.
 
-E a IA nem precisa do GPS pra isso.
+A IA acha você sem ele.
 
 A McAfee testou 21.236 fotos de viagem. Sem GPS, sem metadado, sem nome de arquivo. Só a imagem.
 
-Dois modelos abertos, que qualquer um baixa de graça, acertaram cidade e país em 87% e 91% das fotos. Rodando nos computadores da própria McAfee, sem ChatGPT no meio.
+Dois modelos abertos, que qualquer um baixa de graça, acertaram cidade e país em 87% e 91% das fotos.
 
 Eles olham o que você não olha. Placa de rua, faixa no asfalto, fachada de loja, idioma, tipo de árvore, luz.
 
-Num dos testes, tiraram as pessoas e os pontos turísticos de uma foto de pôr do sol. O ChatGPT acertou a cidade mesmo assim, uma cidadezinha perto de Nova York.
+Num dos testes, tiraram as pessoas e os pontos turísticos de uma foto de pôr do sol. O ChatGPT acertou a cidade mesmo assim.
 
-O golpe que preocupa a McAfee é simples. Alguém pega sua foto pública, descobre onde você está e manda uma mensagem urgente citando o lugar. Parece real porque o detalhe é real.
+"Desliga a localização da câmera" é o conselho de segurança mais repetido da internet, e hoje ele só serve pra você se sentir seguro.
 
-Tirar a localização da câmera não resolve. O que ajuda:
+Quem paga a conta é a sua tia, que posta o Natal inteiro em tempo real com o perfil aberto. O golpista pega a foto, descobre a cidade e manda uma mensagem urgente citando o lugar. Parece real porque o detalhe é real.
 
-Posta a viagem depois de voltar.
-Deixa o perfil fechado pra quem você conhece.
-Olha o fundo antes. Nome de hotel, placa, cartão de embarque.
-Desconfia de mensagem urgente que cita onde você está. Confirma pelo app oficial ou pelo telefone do cartão.
+Postar viagem ao vivo com perfil aberto virou o novo "senha 123456".
 
-Antes de postar as fotos do Natal, olha o fundo.
+O que funciona de verdade:
+
+Posta depois de voltar.
+Fecha o perfil pra quem você conhece.
+Olha o fundo antes. Hotel, placa, cartão de embarque.
+Mensagem urgente que cita onde você está, confirma pelo app oficial.
+
+Me fala se eu estou exagerando ou se você ainda posta em tempo real.
 
 # Pinned comment
 
@@ -72,11 +76,12 @@ Se alguém da sua família posta tudo da viagem em tempo real, manda esse post p
 # Two tests
 
 - Spreads to non-followers: formato e gancho de um dos posts mais virais do Ruben Hassid, reescrito do zero pro público brasileiro, no dia em que todo mundo posta foto de Natal.
+- Polêmica: opinião em primeira pessoa contra o conselho mais repetido ("desliga a localização"), comparação com "senha 123456" e pergunta aberta.
 - Utility: quatro cuidados que dá pra aplicar hoje.
 
 # Visual
 
-Canvas: https://claude.ai/artifact/HxZJmv5NsniuUdoQuY75aB (board "18:30 · Sua foto entrega onde você está"). Headline "Sua foto entrega *onde você está.*" Hero desenhado (grade de repetição, Wendt): dez fotos de pôr do sol, nove com pino de localização em coomassie, uma sem. "9 em 10" em marca-texto (arredondado dos 91% do melhor modelo). Rodapé só com a assinatura.
+Canvas: https://claude.ai/artifact/HxZJmv5NsniuUdoQuY75aB (board "18:30 · Sua foto entrega onde você está"). Headline "Tirar o GPS da foto *virou teatro.*" (v2, 24/12, pedido de mais polêmica) Hero desenhado (grade de repetição, Wendt): dez fotos de pôr do sol, nove com pino de localização em coomassie, uma sem. "9 em 10" em marca-texto (arredondado dos 91% do melhor modelo). Rodapé só com a assinatura.
 Por que desenhado e não foto real: Wikimedia e Openverse estavam limitando acesso (429) e o site da McAfee bloqueia download direto (403), então não deu pra usar os prints do estudo.
 
 # Facts and sources
@@ -91,5 +96,5 @@ Conferido em 2026-12-23 em https://www.mcafee.com/blogs/mcafee-news/ai-travel-ph
 
 # Checks
 
-- Lint: post PASS (1155 chars, 0 severe, 0 mild)
+- Lint: post v2 PASS (1203 chars, 0 severe, 0 mild)
 - Image looked at (exported PNG via export-dc.mjs, exit 0): sim, 2026-12-23
