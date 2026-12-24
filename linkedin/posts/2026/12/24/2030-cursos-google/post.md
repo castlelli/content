@@ -81,3 +81,8 @@ Pra quem é de RH ou gestão: o Introduction to Generative AI tem 45 minutos. D�
 # Schedule (depois do OK dele)
 
 Quinta 24/12, 20:30 BRT = 2026-12-24T23:30:00Z. Shoutrr com a URL raw fixada no commit.
+
+# Result
+
+- Publicado 24/12 20:30 BRT (23:30:05Z): https://www.linkedin.com/feed/update/urn:li:share:7542008728913526784/
+- Comentário fixo e de fontes postados pela API às 20:33.
