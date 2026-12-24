@@ -1,0 +1,17 @@
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:Serif;src:url(fonts/source-serif-4-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:Serif;src:url(fonts/source-serif-4-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Serif;src:url(fonts/source-serif-4-latin-400-italic.woff2);font-weight:400;font-style:italic}
+:root{--papel:#F3F1EA;--tinta:#16181D;--grafite:#55575C;--coo:#24338F;--cooc:#DCE0F5;--mt:#F2D43B}
+*{margin:0;padding:0;box-sizing:border-box}
+body{margin:0}
+.page{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--papel);color:var(--tinta);font-family:Plex,sans-serif}
+.page.blue{background:var(--coo);color:var(--papel)}
+.d{font-family:Serif;font-weight:600;letter-spacing:-0.02em;line-height:1.02}
+.i{font-family:Serif;font-style:italic;font-weight:400}
+.blue .i{color:var(--mt)}
+.page:not(.blue) .i{color:var(--coo)}
+.hl{background:linear-gradient(transparent 12%,var(--mt) 12%,var(--mt) 92%,transparent 92%);color:var(--tinta)!important;padding:0 .08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sig{position:absolute;left:88px;bottom:76px;font-family:Serif;font-weight:600;font-size:38px;letter-spacing:-0.01em}
