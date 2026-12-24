@@ -2,7 +2,7 @@
 slot: 2026-12-27 08:00 BRT (11:00Z)
 goal: reactions
 formato: lista de recursos (níveis), releitura do Ruben Hassid
-status: aguardando revisão
+status: aprovado (24/12), agendado
 canvas: https://claude.ai/artifact/DrXjRRWXMiJdzib4eik5rv
 alt: "Troca a Netflix por 4 cursos de IA. Logos da OpenAI, Anthropic e Kaggle, 11 horas, tudo grátis. Páginas reais dos cursos AI Fluency (Claude Academy, 14 lessons, 4 hr) e Intro to Machine Learning (Kaggle, 3 hours) em leque sobre um 4 gigante."
 remake_of: "Ruben Hassid: Instead of watching Netflix tonight."
@@ -66,4 +66,4 @@ A ideia do formato é do Ruben Hassid, que faz isso em inglês melhor que ningu�
 
 # Arte
 
-`image.png`: 1080x1350, fundo tinta, "Troca a Netflix por *4 cursos de IA.*" (itálico em marca-texto), logos reais da OpenAI, Anthropic e Kaggle com "11 horas, tudo grátis", e as páginas reais dos cursos (Claude Academy e Kaggle, prints de 24/12/2026) em leque, com marca-texto em "14 lessons · 4 hr" e "3 hours to go", sobre um 4 gigante em coomassie. A página da OpenAI Academy deu erro 500 na captura, por isso ela entra só pelo logo. Lint do post: PASS.
+`image.png`: 1080x1350, fundo coomassie (versão azul aprovada em 24/12), "Troca a Netflix por *4 cursos de IA.*" (itálico em marca-texto), logos reais da OpenAI, Anthropic e Kaggle com "11 horas, tudo grátis", e as páginas reais dos cursos (Claude Academy e Kaggle, prints de 24/12/2026) em leque, com marca-texto em "14 lessons · 4 hr" e "3 hours to go", sobre um 4 gigante em coomassie. A página da OpenAI Academy deu erro 500 na captura, por isso ela entra só pelo logo. Lint do post: PASS.
