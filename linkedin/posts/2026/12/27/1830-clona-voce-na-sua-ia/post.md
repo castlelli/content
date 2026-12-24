@@ -1,6 +1,6 @@
 ---
 type: post
-stage: review
+stage: scheduled
 channel: linkedin
 date: 2026-12-27
 slot: "18:30"
@@ -13,7 +13,7 @@ hook: "Clona você na sua IA. Leva 30 minutos."
 canvas: https://claude.ai/artifact/TFnkdUTDw4eAHtjG95M4fP
 image: image.png
 alt: "Clona você na sua IA. Em 30 minutos. Fundo azul com um 30 gigante e três páginas de ajuda reais em leque: Instruções personalizadas do ChatGPT (OpenAI), busca de chat e memória do Claude e o que o Gemini lembra sobre você. Embaixo: Instruções, projetos e memória. ChatGPT, Claude e Gemini."
-shoutrr_id:
+shoutrr_id: 01a2aa59-0e0e-707a-8c54-b246bc4deed5
 remake_of: "Ruben Hassid: How to duplicate yourself into Claude in a weekend."
 ---
 
