@@ -4,12 +4,12 @@ goal: reactions
 formato: X coisas sobre (a lei em 4 pontos)
 status: aguardando revisão
 canvas: https://claude.ai/artifact/3TQHwan89YsYzpHqdkFJcj
-alt: "Demitido pela IA? Vai estar escrito. Um aviso de demissão em branco com a frase da lei da Califórnia em marca-texto: This notice is for a technology displacement. Abaixo, campos vazios: cargos e local, funções que serão automatizadas, tecnologia usada."
+alt: "Demitiu pela IA? Vai ter que confessar. Uma pilha de avisos de demissão em branco com a frase da lei da Califórnia em marca-texto: This notice is for a technology displacement. Ao lado, uma folha de calendário: 1 de janeiro de 2027."
 ---
 
 # Post
 
-Em 4 dias, a demissão vai ter que dizer: "foi a IA".
+Em 4 dias, quem demitir por IA vai ter que confessar.
 
 Na Califórnia, a partir de 1º de janeiro, a empresa que demitir em massa por causa de IA vai ter que escrever isso no aviso. A lei é a SB 951.
 
@@ -67,4 +67,4 @@ Pra quem é de RH ou jurídico: o difícil vai ser o "em parte substancial". Cor
 
 # Arte
 
-`image.png`: 1080x1350. Manchete "Demitido pela IA? *Vai estar escrito.*" e um aviso de demissão em branco, levemente inclinado, com a frase real da lei em marca-texto e três campos vazios (cargos e local, funções automatizadas, tecnologia usada). Sem logo nem documento de empresa: só o texto da lei. Exportada com export-dc.mjs (exit 0) e conferida no PNG.
+`image.png` (v2, estilo novo de 24/12): 1080x1350, fundo coomassie. Manchete "Demitiu pela IA?" em papel e "*Vai ter que confessar.*" em marca-texto. Uma pilha de avisos em leque (elemento físico) com a frase real da lei em marca-texto e três campos vazios (cargos e local, funções automatizadas, tecnologia usada), uma folha de calendário "JAN 2027 / 1" por cima e a pilha sumindo num degradê coomassie embaixo. Sem logo nem documento de empresa: só o texto da lei. Exportada com export-dc.mjs (exit 0) e conferida no PNG.
