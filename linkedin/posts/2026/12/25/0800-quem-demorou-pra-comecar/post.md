@@ -19,6 +19,8 @@ Os críticos acharam os desenhos do segundo grupo mais originais. Cinco anos dep
 
 Com IA, quase todo mundo está no primeiro grupo. Abre o chat, escreve a primeira coisa que vem e aceita a primeira resposta boa o bastante. A IA resolve muito bem o problema que você entrega. Ela só não te avisa quando você entregou o problema errado.
 
+Pra mim, esse é o maior desperdício de IA hoje. Escrever código ficou barato. Escolher o problema certo continua caro, e a gente está pulando justamente essa parte.
+
 Três jeitos de fazer os seus 50 minutos com IA:
 
 Escreve o seu problema de 3 jeitos diferentes. Se os 3 pedem coisas diferentes, você ainda não sabe o que quer.
