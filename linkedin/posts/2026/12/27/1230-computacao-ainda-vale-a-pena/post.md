@@ -48,9 +48,9 @@ Se você conhece alguém pensando em prestar computação em 2027, manda esse po
 
 # Art
 
-image.png, 1080x1350, estilo novo (fundo tinta, documentos reais). Canvas: https://claude.ai/artifact/N217tVqW7uTdffFLVn635Q
-Elementos reais: print da tabela "Outcomes by Major" do Fed de Nova York ordenada por desemprego (dados de 2024, publicados em 4/2/2026), com ciência da computação 7,0% e história da arte 6,7% em marca-texto; print da matéria da Fortune de 17/9/2026. "7%" gigante em coomassie ao fundo. Manchete: "Mais desemprego que história da arte. Computação acabou?"
+image.png, 1080x1350, estilo novo (fundo coomassie, documentos reais). Canvas: https://claude.ai/artifact/N217tVqW7uTdffFLVn635Q
+Elementos reais: print da tabela "Outcomes by Major" do Fed de Nova York ordenada por desemprego (dados de 2024, publicados em 4/2/2026), com ciência da computação 7,0% e história da arte 6,7% em marca-texto; print da matéria da Fortune de 17/9/2026. "7%" gigante translúcido ao fundo. Manchete: "Mais desemprego que história da arte. Computação acabou?"
 
 # Scheduling
 
-Domingo 27/12, 12:30 BRT = 2026-12-27T15:30:00Z. Não agendado: aguarda aprovação do Castelli.
+Domingo 27/12, 12:30 BRT = 2026-12-27T15:30:00Z. Aprovado pelo Castelli em 24/12.
