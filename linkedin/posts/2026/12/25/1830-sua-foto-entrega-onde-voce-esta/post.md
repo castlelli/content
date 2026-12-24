@@ -13,7 +13,7 @@ hook: "Tirar o GPS da foto virou teatro."
 remake_of: "Ruben Hassid: This is scary: GeoSpy AI tracks your exact location from a social media photo in 2 seconds."
 canvas: https://claude.ai/artifact/HxZJmv5NsniuUdoQuY75aB
 image: image.png
-shoutrr_id:
+shoutrr_id: 01a2a9f1-04a9-7d8d-b972-3c574fd73f72
 tags: [post, releitura-hassid]
 ---
 
