@@ -7,7 +7,7 @@ scheduled_utc: 2026-12-28T21:30:00Z
 language: pt
 goal: comments
 format: Perspectiva única sobre notícia (ciência e IA aberta vs fechada)
-hook: "Quem paga seu salário escolhe sua IA."
+hook: "Cientista de universidade está na fila da melhor IA."
 replaces: "Não paga IA em janeiro. (descartado por Castelli em 24/12, ver linkedin/descartados/2026/12/28/)"
 canvas: https://claude.ai/artifact/BGgYzx96SKeJAdBY7ut5zy
 shoutrr_id:
@@ -15,9 +15,9 @@ shoutrr_id:
 
 # Post
 
-Quem paga seu salário escolhe sua IA.
+Cientista de universidade está na fila da melhor IA.
 
-A frase é da francesa Mistral, no anúncio do Mistral Discovery, no dia 22. O argumento: cientista não tem mais garantia de acesso aos modelos que a pesquisa dele ajudou a criar.
+Quem disse isso, com outras palavras, foi a francesa Mistral, no anúncio do Mistral Discovery, no dia 22: o acesso de um cientista aos melhores modelos não deveria depender de quem paga o salário dele. Hoje depende.
 
 Quem trabalha numa big tech usa o melhor modelo no dia do lançamento. Quem está na universidade depende de crédito grátis, de lista de espera ou do cartão do orientador. Agora imagina um laboratório no Brasil pagando em dólar.
 
@@ -55,15 +55,15 @@ Anúncio do Mistral Discovery (22/12/2026): https://mistral.ai/news/mistral-disc
 # Facts and sources (conferidos em 24/12/2026)
 
 - Mistral Discovery anunciado em 22/12/2026: novo time de pesquisa da Mistral pra ciência, "a dozen scientists", parceiros CNRS, INRIA, CERN, ASML, Samsung, Polytechnique.
-- Citação: "A scientist's access to the best AI models should not depend on who signs their paycheck." e cientistas "increasingly have no guarantee of access to the models their research helped build". O gancho inverte a frase.
+- Citação: "A scientist's access to the best AI models should not depend on who signs their paycheck." e cientistas "increasingly have no guarantee of access to the models their research helped build". O post parafraseia a frase em português.
 - Autodeclarados pela Mistral (o texto diz isso): Mistral 5 Nano resolveu 4 problemas de Erdős num notebook de estudante por menos de US$ 3; na IMO, Mistral 5 Flash e Claude Fable 5 tiraram 42/42, Flash por menos de US$ 1 e Claude por US$ 51.
 - "Quem trabalha numa big tech usa o melhor modelo no dia do lançamento" e o resto do parágrafo 3 são opinião/generalização, não dado.
 
 # Visual
 
-Fundo coomassie. Manchete papel com "escolhe sua IA." em marca-texto itálico. Dois crachás de papel com cordão (BIG TECH: "Modelo de ponta, no dia do lançamento"; UNIVERSIDADE: "Crédito grátis", "lista de espera" em marca-texto) e um recorte real do anúncio da Mistral com a frase marcada (screenshot de mistral.ai, fonte aumentada pra leitura, em fonte/). Logo oficial da Mistral (Simple Icons).
+Fundo coomassie. Manchete (v2, 24/12, pra deixar o tema claro): "Cientista de universidade / na fila da melhor IA." com a segunda linha em marca-texto itálico. Dois crachás de papel com cordão (LAB DE BIG TECH: "IA de ponta, no dia do lançamento"; LAB DE UNIVERSIDADE: "IA de ponta", "lista de espera" em marca-texto) e um recorte real do anúncio da Mistral com a frase marcada (screenshot de mistral.ai, fonte aumentada pra leitura, em fonte/). Logo oficial da Mistral (Simple Icons).
 
 # Checks
 
-- Lint: PASS (0 severe, 0 mild, 1114 chars, 24/12)
+- Lint: PASS (0 severe, 0 mild, 1167 chars, 24/12)
 - Image looked at (exported PNG 1080x1350): OK
