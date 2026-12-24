@@ -23,6 +23,8 @@ Seu prompt é grande demais.
 
 Prompt gigante não deixa a resposta melhor. Deixa a IA sem saber o que importa, porque tudo parece importante.
 
+Boris Cherny, o criador do Claude Code na Anthropic, escreveu em outubro: "Fale com o Claude como você falaria com um colega de trabalho. Não existe segredo pra prompt."
+
 O que funciona cabe em três linhas.
 
 1. O que é e pra quem.
@@ -53,6 +55,7 @@ Siga @Vinicius Castelli: todo dia um post de tecnologia, carreira e ciência que
 Os guias oficiais da Anthropic e da OpenAI batem na mesma tecla: clareza, contexto e exemplos.
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
 https://developers.openai.com/api/docs/guides/prompt-engineering
+Frase do Boris Cherny (post no X, outubro de 2026): https://www.calcalistech.com/ctechnews/article/xsem3l91w
 A ideia original é de um post do Ruben Hassid.
 
 # +20 min
@@ -82,9 +85,10 @@ Canvas: https://claude.ai/artifact/5cp52Cq18VJ52K9ZU3db3b (board "15:30 · Seu p
 # Facts and sources
 
 - Guias oficiais conferidos em 2026-12-23 (URLs novas após redirect): Anthropic e OpenAI recomendam instruções claras, contexto e exemplos.
+- Citação de Boris Cherny (criador do Claude Code): "Talk to Claude the way you would talk to a coworker. There's no secret to prompting." Post no X, relatado pelo CTech (09/10/2026, https://www.calcalistech.com/ctechnews/article/xsem3l91w) e pelo DigitalToday citando o Business Insider (08/10/2026, https://www.digitaltoday.co.kr/en/view/112381/claude-code-developer-says-detailed-prompting-is-unnecessary). Post original no X não aberto (X bloqueado na nuvem).
 - Nenhum número no corpo além de "três linhas" e "500 palavras" (referência ao post original).
 
 # Checks
 
-- Lint: post PASS (943 chars), +20 PASS, CTA só acusa o ♻️ (permitido pela regra do CTA)
+- Lint: post PASS (1114 chars, 24/12 com a citação), +20 PASS, CTA só acusa o ♻️ (permitido pela regra do CTA)
 - Image looked at (exported PNG): sim, 2026-12-23
