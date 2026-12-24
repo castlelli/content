@@ -1,18 +1,18 @@
 # Post
 
-A melhor IA do mundo errou 8 de cada 10 laudos de tomografia.
+A IA ia substituir o radiologista. Errou 8 de cada 10 laudos.
 
-Essa mesma IA acha cerca de 90% das fraturas num raio-X de braço ou perna. As duas coisas são verdade ao mesmo tempo e saíram do mesmo teste.
+Em 2016, o Geoffrey Hinton, Nobel e um dos pais do deep learning, disse que era pra parar de formar radiologista. Dez anos depois, um radiologista resolveu testar.
 
-O RadAIBench, montado pelo radiologista australiano Mark Bekhit, pegou 70 tomografias reais de tórax e abdome e pediu pra cada modelo escrever o laudo completo, sem ver o laudo original. O mais forte, o GPT-6.3 Astra, entregou só 13 laudos sem erro grave. Nos outros 57 tinha pelo menos um achado importante que passou, uma lesão inventada ou um local trocado. Com o volume 3D inteiro, ele subiu pra 19 de 70.
+O RadAIBench, do australiano Mark Bekhit, deu 70 tomografias reais de tórax e abdome pros melhores modelos e pediu o laudo completo. O campeão, GPT-6.3 Astra, entregou 13 laudos sem erro grave. Nos outros 57 passou um achado importante, apareceu lesão inventada ou o local veio trocado. Com o volume 3D inteiro, subiu pra 19 de 70.
 
-O que muda entre os dois testes é a pergunta. "Tem fratura nessa imagem?" se responde com sim ou não. Um laudo de tomografia é uma lista aberta de tudo que pode estar errado em centenas de cortes, e um item esquecido já muda a conduta.
+E essa mesma IA acha 90% das fraturas num raio-X de braço ou perna. É daí que sai a manchete de "IA bate médico": de uma pergunta de sim ou não, vendida como se fosse o trabalho inteiro.
 
-Antes de acreditar na próxima manchete de IA que bate médico, eu checaria qual tarefa foi testada, em quantos casos e contra quem.
+Hoje eu não deixaria uma IA laudar sozinha a tomografia de ninguém da minha família. Como segunda leitura, todo dia. Assinando sozinha, nem perto.
 
-Vale dizer que quem corrigiu os laudos também foi uma IA, comparando cada um com o laudo do radiologista. Dá pra discutir esse juiz. Mesmo assim, 13 de 70 não é o número que eu quero ver no meu exame.
+O juiz do estudo também foi uma IA, e dá pra discutir isso. Só que nenhum juiz transforma 13 de 70 em fim da radiologia.
 
-Quando alguém disser que a IA acerta 90%, pergunte 90% de quê.
+Pra quem trabalha com imagem médica: você assinaria um laudo de IA sem revisar?
 
 O link do estudo está no primeiro comentário.
 
@@ -37,7 +37,8 @@ https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on
 
 - Slot: sexta 25/12, 12:30 BRT (15:30Z). Goal: reactions.
 - Art: Claude Design canvas https://claude.ai/artifact/EN19rxm9s7JDiuFY5fmnwU (artboard Main), exported to image.png (1080x1350).
-- Alt text: Grade de 70 ícones de laudo. 57 em amarelo, com erro grave, e 13 em branco, sem erro. Título: A melhor IA errou 8 de cada 10 laudos.
+- Alt text: Grade de 70 ícones de laudo. 57 em amarelo, com erro grave, e 13 em branco, sem erro. Título: A IA ia substituir o radiologista. Errou 8 de cada 10 laudos.
 - Facts checked at the source on 23/12 (RadAIBench, updated 22/12): GPT-6.3 Astra (High) 13/70 reports with no major error (81,4% with at least one), 19/70 with full 3D volumes; about 90% of fractures caught on limb X-ray; judge is automated (Claude Opus 5.5) against the original radiologist report.
-- Lint: post PASS (1.297 chars), source comment PASS, reply bank PASS.
-- Status: waiting for Castelli's review. Not scheduled.
+- v2 (24/12, Castelli pediu gancho mais chamativo e polêmico): gancho Hinton/substituir o radiologista, opinião em primeira pessoa, pergunta final pra quem trabalha com imagem. Hinton 2016 "parar de formar radiologistas" citado no próprio artigo do RadAIBench.
+- Lint: post PASS (1.145 chars), source comment PASS, reply bank PASS.
+- Status: v2 waiting for Castelli's review. Not scheduled.
