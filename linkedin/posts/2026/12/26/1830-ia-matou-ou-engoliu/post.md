@@ -77,5 +77,5 @@ Claude Design: https://claude.ai/artifact/SQrywkZN6jRH6k6bQUkZEf (board "18:30 �
 
 - Lint post: PASS (0 severe, 0 mild). Lint +20 e reply bank: PASS.
 - Arte conferida no PNG exportado 1080x1350 (export-dc.mjs, exit 0).
-- Agendamento: NÃO agendado. Aguarda aprovação do Castelli (Shoutrr, 26/12 21:30Z, URL raw fixada no commit).
+- Agendamento: AGENDADO no Shoutrr para 26/12 18:30 BRT (21:30Z), post 01a2aa38-2439-75a1-9d44-de73ea3cfda7, aprovado pelo Castelli em 24/12.
 - Substitui "Para de pagar" (movido pra linkedin/descartados/2026/12/26/), a pedido do Castelli em 24/12.
