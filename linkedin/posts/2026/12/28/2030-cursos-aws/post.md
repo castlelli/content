@@ -3,11 +3,11 @@
 - **Slot:** segunda 28/12, 20:30 BRT (23:30Z) · **Goal:** `reactions`
 - **Arte:** `image.png` (canvas: https://claude.ai/artifact/PqvkeeusMMNj8whcGMsWPg)
 - **Troca:** o brief era NVIDIA. Conferido em 23/12: nenhum curso grátis da NVIDIA dá certificado hoje. Os quatro do brief (Jetson Nano, Disaster Risk, Omniverse) fecharam inscrição em 7/7 e saem do ar em 31/12, e o de satélite custa US$ 90. Os grátis que restam são só vídeo ("holds no assessment/cert"). Pela regra do COURSE-POST (grátis E com certificado), entrou a reserva do próprio brief: AWS Educate.
-- **Status:** aguardando aprovação do Castelli. Não agendado.
+- **Status:** v2 (24/12): arte no estilo novo (fundo coomassie, página real do AWS Educate e os 10 selos reais como objetos) e gancho mais curto. Aguardando aprovação do Castelli. Não agendado.
 
 ## Post
 
-A nuvem da Amazon cobra por segundo. Esses selos, não.
+A AWS cobra por segundo. Esses selos, não.
 
 O AWS Educate é o programa de ensino da própria AWS. Os cursos são de graça, no seu ritmo, e cada um termina numa avaliação. Passou, ganha um selo digital oficial da AWS no Credly, que dá pra mostrar no LinkedIn.
 
@@ -80,5 +80,5 @@ Pra quem tá na faculdade e nunca abriu um console da AWS: dá pra fazer os 4 de
 
 - AWS Educate grátis, cadastro com email, 13+ anos, laboratórios e selos: página oficial (HTTP 200).
 - 10 selos "AWS Educate ... Training Badge" na organização Amazon Web Services do Credly; cada página de selo abre (HTTP 200) e diz que o selo exige completar o curso e passar na avaliação.
-- AWS cobra EC2 por segundo (Linux, desde 2017): base do gancho.
+- Página oficial em português diz "totalmente de graça" (print na arte). AWS cobra EC2 por segundo (Linux, desde 2017): base do gancho.
 - Reconferir os links no dia 28 antes de publicar.
