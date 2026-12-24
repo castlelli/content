@@ -4,7 +4,7 @@ goal: comments
 formato: X coisas sobre (o que foi provado e o que não foi)
 status: aguardando revisão do Castelli
 arte: https://claude.ai/artifact/E3kNkCorRz7GcXmDbuCf6t
-alt: "Manchete: A IA resolveu. A máquina confirmou. E os matemáticos? Embaixo, a primeira página do manuscrito da OpenAI sobre a conjectura de Birch e Swinnerton-Dyer, com a frase We prove that for every elliptic curve marcada em amarelo, sobre uma pilha de folhas. Legenda: primeira de 896 páginas, OpenAI, 19 de dezembro de 2026."
+alt: "Fundo escuro. Manchete: A IA resolveu. A máquina confirmou. E os matemáticos? Abaixo, dois itens marcados: 896 páginas escritas por IA e checagem em Lean, 48 de 48. Na parte de baixo, um leque de páginas reais do manuscrito da OpenAI sobre a conjectura de Birch e Swinnerton-Dyer, com a frase We prove that for every elliptic curve marcada em amarelo, e o número 896 em azul atrás."
 ---
 
 # Post
