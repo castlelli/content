@@ -71,7 +71,7 @@ Um detalhe que pouca gente viu: o servidor MCP do Gmail que o Google liberou lê
 
 # Visual
 
-Claude Design: https://claude.ai/artifact/SQrywkZN6jRH6k6bQUkZEf (board "18:30 · A IA matou uns. Engoliu outros. (PT)"). v3 (Castelli em 24/12: duas colunas verticais, listas maiores com logos, exemplos mais presentes no dia a dia). Fundo tinta; manchete "A IA matou uns. *Engoliu outros.*". Coluna MATOU (logos em cinza, nomes riscados): Wikipedia −8% de visitas em 2025, Stack Overflow −99% de perguntas, Chegg −45% da equipe, Fiverr −26% de compradores, Business Insider −55% de tráfego. Coluna ENGOLIU, VIA MCP (logos em cor): Spotify monta a playlist no chat, Nubank a IA inicia o Pix, Gmail a IA lê e rascunha, Canva faz o design no chat, Booking.com acha o hotel no chat. Logos: Simple Icons e ícones oficiais dos sites (Chegg, Business Insider, Canva). Rodapé só com a assinatura.
+Claude Design: https://claude.ai/artifact/SQrywkZN6jRH6k6bQUkZEf (board "18:30 · A IA matou uns. Engoliu outros. (PT)"). v4 (Castelli em 24/12: duas colunas verticais, listas maiores com logos, exemplos do dia a dia; fundo no azul coomassie da marca, #24338F). Fundo coomassie; manchete "A IA matou uns. *Engoliu outros.*". Coluna MATOU (logos em cinza, nomes riscados): Wikipedia −8% de visitas em 2025, Stack Overflow −99% de perguntas, Chegg −45% da equipe, Fiverr −26% de compradores, Business Insider −55% de tráfego. Coluna ENGOLIU, VIA MCP (logos em cor): Spotify monta a playlist no chat, Nubank a IA inicia o Pix, Gmail a IA lê e rascunha, Canva faz o design no chat, Booking.com acha o hotel no chat. Logos: Simple Icons e ícones oficiais dos sites (Chegg, Business Insider, Canva). Rodapé só com a assinatura.
 
 # Checks
 
