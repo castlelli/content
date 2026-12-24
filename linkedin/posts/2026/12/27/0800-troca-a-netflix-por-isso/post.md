@@ -4,26 +4,28 @@ goal: reactions
 formato: lista de recursos (níveis), releitura do Ruben Hassid
 status: aguardando revisão
 canvas: https://claude.ai/artifact/DrXjRRWXMiJdzib4eik5rv
-alt: "Troca a Netflix por isso. Lista de quatro episódios: AI Foundations (OpenAI, 1 h), AI Fluency (Anthropic, 3 h), Applied AI e Agents (OpenAI, 3 h), Intro to Machine Learning (Kaggle, 3 h)."
+alt: "Troca a Netflix por 4 cursos de IA. Logos da OpenAI, Anthropic e Kaggle, 11 horas, tudo grátis. Páginas reais dos cursos AI Fluency (Claude Academy, 14 lessons, 4 hr) e Intro to Machine Learning (Kaggle, 3 hours) em leque sobre um 4 gigante."
 remake_of: "Ruben Hassid: Instead of watching Netflix tonight."
 ---
 
 # Post
 
-Troca a Netflix por isso no recesso:
+Troca a Netflix por 4 cursos de IA.
 
-Quatro níveis, umas dez horas no total, e você entra em 2027 sabendo usar IA no trabalho. Tudo grátis.
+"Você não vai perder o emprego pra uma IA. Vai perder pra alguém que usa IA." Quem disse foi Jensen Huang, CEO da Nvidia.
+
+O recesso dá umas onze horas livres pra virar esse alguém. Tudo grátis:
 
 Nível 1, uma hora.
 AI Foundations, da OpenAI Academy. O básico de IA no trabalho, com teste no fim. Tirou 80%, ganha o selo.
 
-Nível 2, três horas.
-AI Fluency, da Anthropic. O que delegar pra IA, como descrever a tarefa e como conferir o que ela entregou. Prova final e certificado.
+Nível 2, quatro horas.
+AI Fluency, da Anthropic. O que delegar pra IA, como descrever a tarefa e como conferir o que ela entregou. Tem quiz e selo de conclusão.
 
 Nível 3, umas três horas.
 Applied AI Foundations e Agents and Workflows, de novo na OpenAI Academy. Terminou os três cursos da trilha, sai o certificado de conclusão.
 
-Nível 4, umas três horas.
+Nível 4, três horas.
 Intro to Machine Learning, do Kaggle. Pra quem quer ver o que tem debaixo do capô. Você treina o primeiro modelo e leva certificado.
 
 Uma regra só: um nível por noite. Não pula pro 4 porque parece mais sério.
@@ -41,8 +43,9 @@ Siga @Vinicius Castelli: todo dia um post de tecnologia, carreira e ciência que
 # Comentário de fontes (+0 min)
 
 Nível 1 e 3, OpenAI Academy (entra com a conta do ChatGPT): https://academy.openai.com/
-Nível 2, AI Fluency da Anthropic: https://anthropic.skilljar.com/ai-fluency-framework-foundations
+Nível 2, AI Fluency da Anthropic: https://academy.claude.com/courses/ai-fluency-framework-foundations
 Nível 4, Kaggle: https://www.kaggle.com/learn/intro-to-machine-learning
+A frase do Jensen Huang (Milken Institute, 06/05/2025): https://www.nbclosangeles.com/news/business/money-report/nvidia-ceo-you-wont-lose-your-job-to-ai-youll-lose-your-job-to-somebody-who-uses-ai/3710590/
 A ideia do formato é do Ruben Hassid, que faz isso em inglês melhor que ninguém. Vale seguir.
 
 # Banco de respostas (adaptar ao que a pessoa escreveu, nunca colar igual)
@@ -53,13 +56,14 @@ A ideia do formato é do Ruben Hassid, que faz isso em inglês melhor que ningu�
 - Quem marca alguém do time: "Se ela começar em janeiro, um repost resolve o presente atrasado."
 - Piada leve (uma em três, no máximo): "A série vai continuar lá em fevereiro. Prometo."
 
-# Fatos e fontes (conferidos em 23/12/2026)
+# Fatos e fontes (conferidos de novo em 24/12/2026)
 
-- OpenAI Academy, artigo de ajuda (atualizado há 12 dias): cursos grátis com conta do ChatGPT; selo com 80% ou mais na avaliação; quem termina todos os cursos de uma trilha elegível ganha certificado de conclusão (não é certificação). Trilha "Apply AI at work": AI Foundations 60-75 min, Applied AI Foundations 75-90 min, Agents and Workflows 75-90 min. https://help.openai.com/en/articles/20001270-openai-academy-courses
-- AI Fluency: Framework & Foundations (Anthropic Academy): "Register | FREE", avaliação final e certificado de conclusão; currículo em Delegation, Description, Discernment, Diligence. Duração: "3 hours to complete" na versão do Coursera. Tirei o "dez módulos" do rascunho porque a página não confirma.
-- Kaggle Intro to Machine Learning: estimatedTimeHours 3 (API do Kaggle), 7 lições, inclui "Your First Machine Learning Model". O rascunho dizia "3 a 8 horas", corrigido pra "umas três".
-- Total: 1 + 3 + 3 + 3 = umas dez horas. O post das 20:30 do mesmo dia é Cisco, sem instituição repetida.
+- Jensen Huang, CEO da Nvidia, Milken Institute Global Conference, 06/05/2025: "You're not going to lose your job to an AI, but you're going to lose your job to someone who uses AI." (NBC/CNBC; transcrição oficial do Milken).
+- OpenAI Academy, artigo de ajuda: cursos grátis com conta do ChatGPT; selo com 80% ou mais na avaliação; quem termina todos os cursos de uma trilha elegível ganha certificado de conclusão (não é certificação). Trilha "Apply AI at work": AI Foundations 60-75 min, Applied AI Foundations 75-90 min, Agents and Workflows 75-90 min. https://help.openai.com/en/articles/20001270-openai-academy-courses
+- AI Fluency: o curso saiu do Skilljar e foi pra Claude Academy (academy.claude.com). A página nova diz: "Free course · 14 lessons · 4 hr · Completion badge", com quiz no fim. Por isso o texto agora diz quatro horas e selo de conclusão (antes: três horas e certificado).
+- Kaggle Intro to Machine Learning: página diz "3 hours to go", "Hours to earn certificate: 3 (estimated)", "Cost: No cost", 7 lições, inclui "Your First Machine Learning Model".
+- Total: 1 + 4 + 3 + 3 = umas onze horas. No gancho, "4 cursos" (níveis 1, 2 e 4 são um curso cada; o nível 3 junta dois da mesma trilha). O post das 20:30 do mesmo dia é Cisco, sem instituição repetida.
 
 # Arte
 
-`image.png`: 1080x1350, "Troca a Netflix *por isso*." com uma lista de 4 episódios em formato de streaming, logos reais (OpenAI e Anthropic do Simple Icons, Kaggle do avatar oficial no GitHub). Lint do post: PASS.
+`image.png`: 1080x1350, fundo tinta, "Troca a Netflix por *4 cursos de IA.*" (itálico em marca-texto), logos reais da OpenAI, Anthropic e Kaggle com "11 horas, tudo grátis", e as páginas reais dos cursos (Claude Academy e Kaggle, prints de 24/12/2026) em leque, com marca-texto em "14 lessons · 4 hr" e "3 hours to go", sobre um 4 gigante em coomassie. A página da OpenAI Academy deu erro 500 na captura, por isso ela entra só pelo logo. Lint do post: PASS.
