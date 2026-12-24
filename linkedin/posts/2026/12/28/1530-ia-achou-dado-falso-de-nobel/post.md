@@ -5,18 +5,18 @@ formato: história + perspectiva única (ciência e IA)
 status: aguardando revisão
 substitui: 1530-pare-de-dizer-que-ia-e-bolha (Castelli não gostou, 24/12; movido para linkedin/descartados/2026/12/28/)
 canvas: https://claude.ai/artifact/WYxsVG6A8XUuu3yRd6XNg8
-alt: "Manchete: A IA pegou um Nobel. Dois selos: 1 milhão de papers lidos, 500 com número inventado. Embaixo, a primeira página real do artigo da Nature de 2026 sobre gaiolas de proteína, com o nome David Baker grifado, e um cartão com o código np.random.seed(42), o 42 grifado, sobre fundo azul."
+alt: "Manchete: A IA achou dado falso num paper de Nobel. Dois selos: 1 milhão de papers lidos, 500 suspeitos. Embaixo, a primeira página real do artigo da Nature de 2026 sobre gaiolas de proteína, com o nome David Baker grifado, e um cartão com o código np.random.seed(42), o 42 grifado, sobre fundo azul."
 ---
 
 # Post
 
-A IA pegou um Nobel.
+A IA achou dado falso num paper de Nobel.
 
-Uma startup chamada Blacklight Science pôs IA pra ler 1 milhão de artigos científicos de acesso aberto. Achou 500 que podem ter usado número gerado por computador no lugar de dado medido.
+A startup Blacklight Science pôs IA pra ler 1 milhão de artigos científicos de acesso aberto. Achou 500 que podem ter usado número gerado por computador no lugar de dado medido.
 
 O truque é simples. Gerador de número aleatório parte de uma semente, e a mesma semente sempre dá a mesma sequência. Eles geraram dezenas de milhares dessas sequências e procuraram nos artigos. Medida de verdade não coincide com dezenas de números seguidos de um gerador. A semente favorita era 42.
 
-Na lista caiu um artigo da Nature de 2026 do laboratório do David Baker, Nobel de Química de 2024. Ele remediu os dados, corrigiu a figura e escreveu: "como autor sênior, assumo total responsabilidade". Depois rodou uma revisão com IA nos próprios artigos e achou mais três problemas.
+Na lista caiu um artigo da Nature de 2026 do laboratório do David Baker, Nobel de Química de 2024. Ele remediu os dados, corrigiu a figura e escreveu: "como autor sênior, assumo total responsabilidade". Depois rodou IA nos próprios artigos e achou mais três problemas.
 
 O outro lado também existe. Um autor disse que esqueceu um número de teste no lugar do dado real. Outro, da Mount Sinai, entrou na lista por um gráfico ilustrativo num suplemento de 34 páginas e chamou aquilo de "ciência caça-clique irresponsável".
 
@@ -71,4 +71,4 @@ Manda pro amigo do laboratório que ainda deixa np.random.seed(42) no meio da an
 
 # Arte
 
-`image.png`: fundo coomassie, manchete em papel "A IA pegou um *Nobel*." (Nobel em itálico marca-texto), dois selos ("1 milhão de papers lidos", "500 com número inventado") e, como elementos físicos, as duas primeiras páginas reais do artigo da Nature (PDF do Institute for Protein Design, renderizado em 24/12) com o nome David Baker grifado, mais um cartão de papel com np.random.seed(42). Feita no Claude Design (canvas acima), exportada com export-dc.mjs (exit 0). Lint do post (1.291 caracteres) e dos comentários: PASS (o ♻️ do CTA é a exceção aprovada).
+`image.png`: fundo coomassie, manchete em papel "A IA achou dado falso num paper de *Nobel*." (Nobel em itálico marca-texto; v2 de 24/12, o Castelli pediu verbo mais explícito que "pegou"), dois selos ("1 milhão de papers lidos", "500 suspeitos") e, como elementos físicos, as duas primeiras páginas reais do artigo da Nature (PDF do Institute for Protein Design, renderizado em 24/12) com o nome David Baker grifado, mais um cartão de papel com np.random.seed(42). Feita no Claude Design (canvas acima), exportada com export-dc.mjs (exit 0). Lint do post (1.286 caracteres) e dos comentários: PASS (o ♻️ do CTA é a exceção aprovada).
