@@ -7,7 +7,7 @@ scheduled_utc: 2026-12-28T21:30:00Z
 language: pt
 goal: comments
 format: How-to (teste de uma semana)
-hook: "Não assina IA em janeiro."
+hook: "Não paga IA em janeiro."
 remake_of: "Ruben Hassid: I just canceled my ChatGPT & Perplexity subscriptions."
 canvas: https://claude.ai/artifact/BGgYzx96SKeJAdBY7ut5zy
 shoutrr_id:
@@ -15,9 +15,9 @@ shoutrr_id:
 
 # Post
 
-Não assina IA em janeiro.
+Não paga IA em janeiro.
 
-Primeiro, testa o plano grátis com o seu trabalho de verdade.
+Antes, testa o grátis com o seu trabalho de verdade.
 
 No Brasil, o ChatGPT Go sai por R$ 39,99 por mês e o Google AI Plus por R$ 24,99. ChatGPT Plus e Claude Pro ficam perto de R$ 100 no cartão. No ano, isso passa de R$ 1.200.
 
@@ -62,5 +62,5 @@ Ideia original: post do Ruben Hassid sobre cancelar assinaturas de IA.
 
 # Checks
 
-- Lint: PASS (0 severe, 0 mild, 915 chars)
-- Image looked at (exported PNG 1080x1350): OK
+- Lint: PASS (0 severe, 0 mild, 904 chars, 24/12)
+- Image looked at (exported PNG 1080x1350): OK. Arte v2 (24/12): estilo novo, fundo coomassie, fatura de papel com as 4 assinaturas riscadas, "R$ 0" gigante atrás.
