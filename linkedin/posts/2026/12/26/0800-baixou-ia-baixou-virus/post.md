@@ -68,4 +68,11 @@ O detalhe mais sinistro do primeiro golpe: um dos modelos nem precisava que voc�
 
 # Arte
 
-Carrossel de 6 páginas feito no Claude Design (canvas no topo): capa com o gancho e o arquivo "modelo-7b.gguf + um trojan escondido" sob marca-texto; um slide por golpe com o número grande e os logos reais (Hugging Face, GitHub, Claude, OpenAI); "Faça 3 perguntas"; fechamento pedindo repost. Exportado com export-dc.mjs (exit 0). Pro Shoutrr: subir carrossel.pdf como documento; se o Shoutrr não aceitar PDF, subir os 6 PNGs de slides/ como imagens múltiplas.
+Carrossel de 6 páginas no Claude Design (v2, 24/12, depois do feedback "sem emojis, slides variados, menos lineares"). Cada slide tem um fundo e um elemento físico diferente, sem logos:
+1. Capa em tinta: o gancho, um terminal rodando "ollama run modelo-7b.gguf" com o comando PowerShell escondido sob marca-texto e um ".gguf" gigante atrás.
+2. Golpe 1 em papel: "2.428" gigante e a página real do relatório da Malspark inclinada.
+3. Golpe 2 em coomassie: 385 pontos (um por repositório infectado) com o cartão de um CLAUDE.md envenenado por cima.
+4. Golpe 3 em papel: um comentário falso de issue com o "iex (irm …)" sob marca-texto, por cima da reportagem real do BleepingComputer.
+5. Proteção em tinta: um cartão amarelo com as 3 perguntas em checkbox e um "?" gigante atrás.
+6. Final em papel: o pedido de repost e um leque com as 3 páginas reais das fontes.
+Exportado com export-dc.mjs (exit 0). Prints das fontes tirados em 24/12/2026. Pro Shoutrr: subir carrossel.pdf como documento; se não aceitar PDF, subir os 6 PNGs de slides/ como imagens múltiplas.
