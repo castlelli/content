@@ -42,7 +42,7 @@ https://www.credly.com/org/amazon-web-services/badge/aws-educate-getting-started
 https://www.credly.com/org/amazon-web-services/badge/aws-educate-getting-started-with-cloud-ops-training
 
 Os links acima são da página de cada selo. Os cursos ficam dentro do AWS Educate, depois do cadastro:
-https://aws.amazon.com/education/awseducate/
+https://aws.amazon.com/pt/education/awseducate/
 
 A certificação oficial da AWS é outra coisa e tem prova paga. Esses selos são a porta de entrada, e não custam nada.
 
