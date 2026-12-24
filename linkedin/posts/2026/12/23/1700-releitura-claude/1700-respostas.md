@@ -1,54 +1,55 @@
-# Respostas aos comentários, post 17:00 "Cancelaram tudo. Menos o Claude" (23/12/2026)
+# Respostas v2, post 17:00 "Cancelaram tudo. Menos o Claude" (23/12/2026)
 
-Regras: curtas, instigantes, bem-humoradas, respeitosas. Manter a discussão viva, não vencer.
+Regras: @PrimeiroNome (menção real), elogio breve ao ponto, humor discreto sem emoji, afirmação + pergunta, até 2 linhas, experiência dele, registro falado.
 
-## Diélison Demíx (pão e serralheiro)
-Gostei do pão, Diélison 😄 Mas ninguém tá propondo plantar trigo. O open source já é a farinha pronta, a IA só ajusta a receita pro seu negócio. Onde você acha que essa conta ainda não fecha?
+## Diélison
+@Diélison a analogia do pão é ótima. Mas eu uso open source o tempo todo: o software já existe, a IA só adapta às suas regras. Em que momento isso vira passivo?
 
-### ↳ Kaue Schult (40 ferramentas, fim do subsídio)
-40 ferramentas que parecem funcionar é um pesadelo mesmo. Mas aí o problema é a engenharia, não a IA. E depois de pronto, dá pra rodar em modelo gratuito. Quanto subsídio sobra nessa conta?
+## Kaue
+@Kaue "40 ferramentas que parecem funcionar" é a melhor descrição de TI interna que já li. Mas depois de pronto, dá pra rodar em modelo gratuito. Que subsídio sobra?
 
-### ↳ Rafael Ponce (deixa eu desenvolver meu figma)
-Hahaha, primeiro o Figma, depois a cadeira, depois o escritório. Mas ninguém precisa do Figma inteiro, só da parte que o time usa. Quanto do Figma você usa de verdade?
+## Rafael
+@Rafael rindo aqui. Mas falando sério, quanto do Figma o seu time usa de verdade? Eu chuto que bem menos do que paga.
 
-### ↳ Lucas de Oliveira Gonçalves (layouts direto no Claude)
-Exatamente, Lucas. Não precisa reconstruir a ferramenta, precisa resolver o problema que ela resolvia. Pra que tamanho de time você acha que isso já funciona hoje?
+## Lucas G.
+@Lucas exatamente. Quem conhece as próprias regras de negócio precisa de cada vez menos ferramenta genérica. Em que tamanho de time você acha que isso quebra?
 
-### ↳ Lucas Figueiredo (não é pq dá que deveria)
-Concordo, Lucas, o julgamento antes de construir continua como sempre foi. A diferença é que o "não compensa" ficou bem mais raro. Ou não?
+## Lucas F.
+@Lucas bem colocado, o julgamento antes de construir continua o mesmo de sempre. O que mudou foi o preço de construir. Com esse preço, quanta coisa ainda cai no "não deveria"?
 
-## Danielle Laurenti (porcaria, Figcraft)
-Concordo, Danielle, tem muito projetinho de IA no GitHub que não presta pra nada. Mas a comunidade open source tá aí provando que ferramenta aberta pode ser melhor que a paga. O problema é a IA ou quem fez sem saber o que tava fazendo?
+## Danielle
+@Danielle eu uso open source o tempo todo e assino embaixo, tem muito projetinho de IA que não presta. Mas a comunidade prova que dá pra superar o pago. A culpa é da ferramenta ou de quem fez?
 
-## Hugo Moura (problema de foco)
-Você tem um ponto, Hugo. Sem engenharia sólida vira manutenção infinita e foco zero. Mas e quando é a ferramenta paga que tira o foco, com o time brigando pra ela seguir a regra do negócio?
+## Hugo
+@Hugo você descreveu o risco melhor que eu. No laboratório, código de agente só entra com CI e revisão. Mas time contornando ferramenta fechada o dia todo também não perde foco?
 
-## Gabriell Motta (tokens vão ficar caros)
-Pode acontecer, Gabriell, com quem usa sem saber. Mas a IA paga entra pra construir, e depois dá pra rodar em modelo gratuito de altíssima qualidade. O buraco é da tecnologia ou de quem não aprendeu a usar?
+## Gabriell
+@Gabriell faz sentido pra quem usa IA no chute. Mas a paga entra pra construir, e depois dá pra rodar em modelo gratuito muito bom. Quem sabe usar cai no mesmo buraco?
 
-## Gustavo Barreira Bordin (se usa Lovable...)
-Hahaha, talvez por isso o Lovable foi o primeiro a sair da lista. O que você colocaria no lugar?
+## Gustavo
+@Gustavo justo, talvez por isso o Lovable tenha sido o primeiro a sair da lista. O que você colocaria no lugar dele?
 
-## Alisson Curvina (criar ≠ manter)
-Bem diferente mesmo, Alisson. Mas com engenharia boa desde o começo, manter vira organização. O que mais pesa na manutenção pra você?
+## Alisson
+@Alisson verdade, e é a parte que ninguém posta no X. Eu cuido de um open source de dez anos, e com CI e revisão em todo merge, manter virou organização. O que pesa mais pra você?
 
-## Matheus Pasche (produto fraco ou ninguém fez conta)
-Tem uma terceira, Matheus: ele fez a conta e viu que ter o sistema nas próprias regras vale mais que adaptar o negócio ao software dos outros. Que número você colocaria nessa conta?
+## Matheus
+@Matheus boas hipóteses, mas eu apostaria numa terceira: ele fez a conta e brigar com software fechado saía mais caro. Que número provaria o contrário?
 
-## Antonio Costa (ou cria melhor ou nem tenta)
-Melhor pra quem, Antonio? Pro mercado o Figma ganha fácil. Pro processo de uma empresa específica, às vezes o simples feito em casa ganha. Já viu o genérico atrapalhar?
+## Antonio
+@Antonio pergunta justa. Pro mercado o Figma ganha fácil, mas pro processo de uma empresa só, o simples feito nas regras dela costuma ganhar. Melhor pra quem, no fim?
 
-## Davi Godoy (gasto ou investimento?)
-Pergunta de analista financeiro, adorei 😄 Pra mim é investimento: paga uma vez pra construir em vez de pagar todo mês pra se adaptar. Como você classificaria?
+## Davi
+@Davi pergunta de analista financeiro, e talvez a melhor do post. Eu chamaria de investimento: paga uma vez pra construir em vez de todo mês pra se adaptar. Você lançaria como?
 
-## Samuel Santos (mais 6 coisas pra manter)
-Hahaha, ou 6 coisas a menos pra brigar quando não fazem o que ele precisa. Qual dá mais trabalho no fim do mês?
+## Samuel
+@Samuel ou 6 coisas a menos pra contornar quando não fazem o que ele precisa. No fim do mês, qual das duas listas dá mais trabalho?
 
-## Guilherme Soria (OpenAI e Anthropic usam Salesforce)
-Boa, Guilherme! Ninguém disse que todo SaaS acaba. A pergunta é quais sobram quando dá pra modelar o resto no seu negócio. O Salesforce sobrevive?
+## Guilherme
+@Guilherme boa lembrança, ninguém vai zerar o SaaS. A pergunta é quais sobram quando dá pra modelar o resto nas suas regras. O Salesforce fica na lista?
 
-## Marcelo Nogueira (construo tudo o que puder)
-Hahaha, esse é o espírito, Marcelo. Qual foi a última que você construiu em vez de assinar?
+## Marcelo
+@Marcelo e o que não puder vira issue no GitHub. Eu começo sempre pelo open source que já existe e adapto o resto. Qual foi a última que você construiu em vez de assinar?
 
-## Marcus Plech (my eyes)
+## Marcus
 it's over (ou não)
+
