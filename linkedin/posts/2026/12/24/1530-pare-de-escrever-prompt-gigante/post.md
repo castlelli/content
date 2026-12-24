@@ -1,10 +1,10 @@
 ---
 type: post
-stage: review
+stage: scheduled
 channel: linkedin
 date: 2026-12-24
 slot: "15:30"
-scheduled_for: 2026-12-24T18:30:00Z
+scheduled_for: 2026-12-25T20:00:00Z  # slot extra 25/12 17:00 BRT (aprovado 24/12)
 language: pt
 goal: comments
 pillar: how-to
@@ -13,7 +13,7 @@ hook: "\"Não existe segredo pra prompt.\" Quem diz é o criador do Claude Code.
 remake_of: "Ruben Hassid: Stop writing 500-word prompts that don't work."
 canvas: https://claude.ai/artifact/5cp52Cq18VJ52K9ZU3db3b
 image: image.png
-shoutrr_id:
+shoutrr_id: 01a2a9ba-e15e-72ac-8552-cda484d49b82
 tags: [post, releitura-hassid]
 ---
 
