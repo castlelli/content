@@ -2,26 +2,30 @@
 slot: 2026-12-25 08:00 BRT (11:00Z)
 goal: comments
 format: processo (lição)
-status: aguardando revisão
+status: v2 aguardando revisão (v1 recusada em 24/12)
 ---
 
 # Post
 
-Os mais lentos venceram.
+Pare de abrir o ChatGPT tão rápido.
 
-Em 1964, dois pesquisadores de Chicago, Jacob Getzels e Mihaly Csikszentmihalyi, deram a 31 estudantes de arte uma mesa com 27 objetos e uma hora pra fazer um desenho.
+O psicólogo que criou o conceito de flow, Mihaly Csikszentmihalyi, mostrou o porquê em 1964, sessenta anos antes de existir chatbot.
 
-Metade escolheu rápido, arrumou os objetos e começou a desenhar. A outra metade ficou trocando objeto, mudando a composição, apagando e recomeçando. Teve gente que gastou até 50 dos 60 minutos nisso.
+Ele e o Jacob Getzels deram a 31 alunos de arte de Chicago uma mesa com 27 objetos. Cacho de uva, câmbio de carro, livro antigo, prisma de vidro. E uma hora pra desenhar o que quisessem.
 
-Um painel de críticos achou os desenhos desse segundo grupo mais originais. Cinco anos depois da formatura, eram eles que tinham as carreiras mais bem-sucedidas. Dos 11 que menos exploraram, 8 tinham largado a arte.
+Metade montou a cena em poucos minutos e foi desenhar. A outra metade ficou mexendo na mesa, trocando objeto, apagando, começando de novo. Teve aluno que passou até 50 minutos nisso.
 
-Lembrei disso lendo um texto da Rachel Thomas, da fast.ai, publicado neste mês. A crítica dela é que a IA é treinada pra receber um problema pronto e devolver a solução, enquanto a parte difícil costuma ser achar o problema.
+Os críticos acharam os desenhos do segundo grupo mais originais. Cinco anos depois, eram eles que tinham as melhores carreiras. Dos 11 que menos exploraram, 8 tinham largado.
 
-E a gente abre o ChatGPT antes de saber o que quer. Antes do primeiro prompt, vale gastar 5 minutos em 3 passos:
+Com IA, quase todo mundo está no primeiro grupo. Abre o chat, escreve a primeira coisa que vem e aceita a primeira resposta boa o bastante. A IA resolve muito bem o problema que você entrega. Ela só não te avisa quando você entregou o problema errado.
 
-1. Escreve o que você faria amanhã com a resposta perfeita.
-2. Reescreve o problema de 2 jeitos diferentes. Às vezes o segundo é o problema de verdade.
-3. Explica o que você quer numa frase, pra alguém de fora da área. Se travar, o prompt ainda não está pronto.
+Três jeitos de fazer os seus 50 minutos com IA:
+
+Escreve o seu problema de 3 jeitos diferentes. Se os 3 pedem coisas diferentes, você ainda não sabe o que quer.
+
+Começa com "antes de responder, me faz 5 perguntas sobre o que eu preciso".
+
+Joga a primeira resposta fora e pede uma abordagem diferente.
 
 Qual problema você resolveu rápido demais e depois descobriu que era outro?
 
@@ -34,16 +38,17 @@ Siga @Vinicius Castelli: todo dia um post de tecnologia, carreira e ciência que
 # Source comment
 
 As fontes:
-O estudo, contado pela MIT Press Reader: https://thereader.mitpress.mit.edu/the-1960s-art-school-experiment-that-redefined-creativity/
-O texto da Rachel Thomas na fast.ai: https://www.fast.ai/posts/2026-12-09-problem-finding/
+O experimento, contado pela MIT Press Reader: https://thereader.mitpress.mit.edu/the-1960s-art-school-experiment-that-redefined-creativity/
 O livro com o estudo completo: Getzels e Csikszentmihalyi, The Creative Vision (1976).
+Vi o estudo neste texto da Rachel Thomas, da fast.ai, sobre IA e achar o problema certo: https://www.fast.ai/posts/2026-12-09-problem-finding/
+Foto: Mihaly Csikszentmihalyi, Wikimedia Commons, CC BY-SA 4.0.
 
 # Reply bank (adaptar sempre ao que a pessoa escreveu)
 
-- "No trabalho não dá tempo de explorar": o estudo tinha 1 hora no total pra todo mundo. Os 50 minutos saíram da mesma hora.
+- "No trabalho não dá tempo de explorar": todo mundo tinha a mesma 1 hora. Os 50 minutos saíram dela, ninguém ganhou tempo extra.
 - "É só um estudo com 31 pessoas": é pequeno mesmo. A Rachel cita outros com designers e cientistas que mostram o mesmo padrão, tá no primeiro comentário.
 - Quem contar um caso de problema errado: reagir ao caso e perguntar quanto tempo levou pra perceber.
 
 # Art
 
-image.png, 1080x1350. Manchete "Os mais lentos venceram." e um relógio de 60 minutos com 50 em coomassie, "explorando antes do primeiro traço". Canvas no Claude Design: https://claude.ai/artifact/DvdrhDbMVdcAUUHt4PKm7r (privado).
+image.png, 1080x1350. Manchete "Pare de abrir o ChatGPT tão rápido." com a foto real do Csikszentmihalyi e a etiqueta "criador do flow" em marca-texto. Canvas: https://claude.ai/artifact/DvdrhDbMVdcAUUHt4PKm7r (artboard v2).
