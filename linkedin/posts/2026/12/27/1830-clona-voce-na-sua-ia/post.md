@@ -12,7 +12,7 @@ format: How-to (passo a passo cronometrado)
 hook: "Clona você na sua IA. Leva 30 minutos."
 canvas: https://claude.ai/artifact/TFnkdUTDw4eAHtjG95M4fP
 image: image.png
-alt: "Clona você na sua IA. Relógio de 30 minutos em cinco fatias: 1 quem você é, 2 o que te irrita, 3 projetos, 4 memória (destacada em amarelo), 5 teste. Embaixo, os logos de ChatGPT, Claude e Gemini."
+alt: "Clona você na sua IA. Em 30 minutos. Fundo escuro com um 30 gigante e três páginas de ajuda reais em leque: Instruções personalizadas do ChatGPT (OpenAI), busca de chat e memória do Claude e o que o Gemini lembra sobre você. Embaixo: Instruções, projetos e memória. ChatGPT, Claude e Gemini."
 shoutrr_id:
 remake_of: "Ruben Hassid: How to duplicate yourself into Claude in a weekend."
 ---
@@ -33,7 +33,7 @@ Minuto 10 a 20.
 Cria um projeto pra cada assunto que volta toda semana: relatório, TCC, cliente. No Gemini, isso é um Gem. Sobe ali os arquivos de referência uma vez e para de colar contexto em toda conversa.
 
 Minuto 20 a 25.
-Liga a memória e abre o que ela já guardou sobre você. Apaga o que está errado. Tem coisa lá que você nem lembra de ter dito.
+Liga a memória e abre o que ela já guardou sobre você. No Gemini ela ainda está chegando aos poucos. Apaga o que está errado. Tem coisa lá que você nem lembra de ter dito.
 
 Minuto 25 a 30.
 Pega uma tarefa real de ontem e pede de novo. Compara com a resposta antiga.
@@ -70,4 +70,5 @@ Ideia adaptada de um post do Ruben Hassid ("How to duplicate yourself into Claud
 # Checks
 
 - Lint: PASS (2026-12-23, 0 severe, 0 mild)
-- Image looked at (export PNG 1080x1350): OK
+- Image looked at (export PNG 1080x1350): OK. Estilo novo (24/12): fundo tinta, páginas reais em leque, 30 gigante.
+- Páginas na arte (capturadas 24/12/2026): help.openai.com/pt-br/articles/8096356, support.claude.com/pt/articles/11817273, support.google.com/gemini/answer/16598625?hl=pt-BR (memória do Gemini: "disponível apenas nos EUA" por enquanto; instruções valem pra todos).
