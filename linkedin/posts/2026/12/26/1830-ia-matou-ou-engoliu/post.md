@@ -3,9 +3,9 @@
 A IA não matou todo mundo.
 Uns ela engoliu.
 
-O Stack Overflow recebeu 1.442 perguntas em julho de 2026. No auge, em 2014, foram 207 mil num mês. A Chegg, das respostas de lição de casa, demitiu 45% da equipe e pôs a culpa na IA.
+O Stack Overflow recebeu 1.442 perguntas em julho de 2026. No auge, em 2014, foram 207 mil num mês. A Chegg, das respostas de lição de casa, demitiu 45% da equipe. A Fiverr perdeu 26% dos compradores em um ano, e o CEO disse que a internet que a gente conhece está morrendo. O Business Insider perdeu mais da metade do tráfego em três anos.
 
-Os dois vendiam a mesma coisa: resposta. E resposta o chatbot dá de graça.
+Todos vendiam resposta, texto ou freela rápido. Isso o chatbot entrega de graça.
 
 Agora olha o outro lado.
 
@@ -34,6 +34,7 @@ Siga @Vinicius Castelli: todo dia um post de tecnologia, carreira e ciência que
 Fontes:
 Stack Overflow, 1.442 perguntas em jul/2026: https://www.relevantaudience.com/content-marketing/stack-overflow-1442-questions-july-2026/
 Chegg corta 45%: https://www.foxbusiness.com/technology/chegg-lay-off-45-workforce-ai-google-traffic-shifts-batter-business
+Fiverr, -25,8% de compradores: https://fourweekmba.com/ai-fiverr-ceo-says-the-internet-is-dying-as-buyers-drop-25-8/
 Nubank MCP: https://nu-mcp.nubank.com.br
 Google Workspace MCP: https://techstackups.com/articles/google-workspace-ai-agents-mcp/
 
@@ -51,6 +52,8 @@ Um detalhe que pouca gente viu: o servidor MCP do Gmail que o Google liberou lê
 
 - Stack Overflow: 1.442 perguntas novas em julho/2026 contra 207.204 em março/2014 (-99,3%), Stack Exchange Data Explorer via Daniel Lockyer e PPC Land: https://www.relevantaudience.com/content-marketing/stack-overflow-1442-questions-july-2026/
 - Chegg demitiu 45% da equipe citando "new realities of AI" (out/2025): https://www.foxbusiness.com/technology/chegg-lay-off-45-workforce-ai-google-traffic-shifts-batter-business
+- Fiverr: compradores ativos caíram 25,8% em 12 meses (3,3 mi para 2,4 mi em 30/9/2026); CEO Micha Kaufman no call de 29/10/2026: "The Internet, as we've known it for the past 20-plus years, is going away... It's dying." Também cortou 30% da equipe em set/2025: https://fourweekmba.com/ai-fiverr-ceo-says-the-internet-is-dying-as-buyers-drop-25-8/
+- Business Insider: perdeu 55% do tráfego entre 2022 e 2025 e cortou 21% da equipe: https://techweez.com/2026/05/05/death-by-ai-services-that-were-disrupted-by-automation/
 - Nubank MCP: IA vê saldo, extrato e cartão e inicia Pix pra lojas online, cada pagamento aprovado no app; liberação gradual por fila, só PF no Brasil: https://nu-mcp.nubank.com.br/?lang=en (Hacker News: "Brazil's Nubank will provide an MCP server for AI agents")
 - Google: 8 servidores MCP do Workspace GA em 24/11/2026; a partir de 1/2/2027 agentes de IA têm que acessar Gmail, Drive etc. por eles; o do Gmail não envia e-mail (só parceiros): https://techstackups.com/articles/google-workspace-ai-agents-mcp/
 - Figma e Notion têm servidores MCP oficiais (os dois aparecem como conectores no Claude).
@@ -66,7 +69,7 @@ Um detalhe que pouca gente viu: o servidor MCP do Gmail que o Google liberou lê
 
 # Visual
 
-Claude Design: https://claude.ai/artifact/SQrywkZN6jRH6k6bQUkZEf (board "18:30 · A IA matou uns. Engoliu outros. (PT)"). Estilo novo (fundo tinta, como 25/12 15:30): manchete "A IA matou uns. *Engoliu outros.*" em marca-texto; bloco MATOU com Stack Overflow e Chegg riscados e −99% / −45% grandes; bloco ENGOLIU, VIA MCP com os logos oficiais (Simple Icons) de Nubank, Gmail, Figma e Notion em tiles brancos; "MCP" gigante em coomassie ao fundo. Rodapé só com a assinatura.
+Claude Design: https://claude.ai/artifact/SQrywkZN6jRH6k6bQUkZEf (board "18:30 · A IA matou uns. Engoliu outros. (PT)"). v2 (pedido do Castelli em 24/12: duas colunas verticais, listas maiores, com logos). Fundo tinta; manchete "A IA matou uns. *Engoliu outros.*" em marca-texto. Coluna MATOU: Stack Overflow (−99% de perguntas), Chegg (−45% da equipe), Fiverr (−26% de compradores), Business Insider (−55% de tráfego), logos em cinza e nomes riscados. Coluna ENGOLIU, VIA MCP: Nubank (a IA inicia o Pix), Gmail (lê e rascunha), Figma (lê o design), Notion (escreve na página), logos em cor. Logos: Simple Icons (Stack Overflow, Fiverr, Nubank, Gmail, Figma, Notion) e ícones oficiais dos sites (Chegg, Business Insider). Rodapé só com a assinatura.
 
 # Checks
 
