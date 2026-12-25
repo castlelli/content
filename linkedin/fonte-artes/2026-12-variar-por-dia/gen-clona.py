@@ -16,12 +16,12 @@ html=f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet"
 h1{{position:absolute;left:88px;right:88px;top:96px;font-size:104px}}
 .dial{{position:absolute;left:{cx-R}px;top:{cy-R}px;width:{2*R}px;height:{2*R}px;border-radius:50%;background:conic-gradient({",".join(stops)});box-shadow:0 30px 60px rgba(22,24,29,.22)}}
 .in{{position:absolute;left:{cx-R+62}px;top:{cy-R+62}px;width:{2*R-124}px;height:{2*R-124}px;border-radius:50%;background:var(--papel);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:inset 0 6px 14px rgba(22,24,29,.12)}}
-.in .v{{font:600 120px/1 Serif;color:var(--coo);letter-spacing:-.03em}}
+.in .v{{font:600 120px/1 SSerif4;color:var(--coo);letter-spacing:-.03em}}
 .in .k{{font:600 24px Plex;letter-spacing:.14em;text-transform:uppercase;color:var(--grafite);margin-top:10px}}
 .knob{{position:absolute;left:{cx-34}px;top:{cy-R-52}px;width:68px;height:40px;border-radius:10px 10px 4px 4px;background:var(--tinta)}}
 .lab{{position:absolute;width:260px}}
 .lab .m{{font:600 24px Plex;color:var(--grafite);letter-spacing:.04em}}
-.lab .t{{font:600 36px/1.08 Serif}}
+.lab .t{{font:600 36px/1.08 SSerif4}}
 </style></head><body><div class="page">
 <h1 class="d">Clona você<br>na sua IA.<br><span class="i">Em 30 minutos.</span></h1>
 <div class="knob"></div><div class="dial"></div><div class="in"><div class="v">30:00</div><div class="k">uma vez só</div></div>
