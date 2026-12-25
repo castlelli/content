@@ -3,7 +3,7 @@
 - **Slot:** segunda 28/12, 20:30 BRT (23:30Z) · **Goal:** `reactions`
 - **Arte:** `image.png` (canvas: https://claude.ai/artifact/PqvkeeusMMNj8whcGMsWPg)
 - **Troca:** o brief era NVIDIA. Conferido em 23/12: nenhum curso grátis da NVIDIA dá certificado hoje. Os quatro do brief (Jetson Nano, Disaster Risk, Omniverse) fecharam inscrição em 7/7 e saem do ar em 31/12, e o de satélite custa US$ 90. Os grátis que restam são só vídeo ("holds no assessment/cert"). Pela regra do COURSE-POST (grátis E com certificado), entrou a reserva do próprio brief: AWS Educate.
-- **Status:** v2 (24/12): arte no estilo novo (fundo coomassie, página real do AWS Educate e os 10 selos reais como objetos) e gancho novo (25/12, Castelli achou o "cobra por segundo" ruim). Aguardando aprovação do Castelli. Não agendado.
+- **Status:** aprovado pelo Castelli (25/12) e agendado no Shoutrr para 2026-12-28T23:30Z (post 01a2aaba-b8b1-726e-94c6-7fabb9c3d8bc), arte do commit ddc6f62.
 
 ## Post
 
