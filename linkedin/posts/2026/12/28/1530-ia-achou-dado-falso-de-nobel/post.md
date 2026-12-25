@@ -2,7 +2,10 @@
 slot: 2026-12-28 15:30 BRT (18:30Z)
 goal: comments
 formato: história + perspectiva única (ciência e IA)
-status: aguardando revisão
+status: agendado (aprovado pelo Castelli em 24/12 22:00 BRT)
+shoutrr_id: 01a2aab7-d94b-7a41-8806-1cb395c2910e
+scheduled_at: 2026-12-28T18:30:00Z
+image_url: https://raw.githubusercontent.com/castlelli/content/5f2935988cb36bc1fdb3259fdf53d6dfb5069dfa/linkedin/posts/2026/12/28/1530-ia-achou-dado-falso-de-nobel/image.png
 substitui: 1530-pare-de-dizer-que-ia-e-bolha (Castelli não gostou, 24/12; movido para linkedin/descartados/2026/12/28/)
 canvas: https://claude.ai/artifact/WYxsVG6A8XUuu3yRd6XNg8
 alt: "Manchete: A IA achou dado falso num paper de Nobel. Dois selos: 1 milhão de papers lidos, 500 suspeitos. Embaixo, a primeira página real do artigo da Nature de 2026 sobre gaiolas de proteína, com o nome David Baker grifado, e um cartão com o código np.random.seed(42), o 42 grifado, sobre fundo azul."
