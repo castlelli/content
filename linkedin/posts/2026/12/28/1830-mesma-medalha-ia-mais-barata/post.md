@@ -1,6 +1,6 @@
 ---
 type: post
-stage: approved
+stage: scheduled
 date: 2026-12-28
 slot: "18:30"
 scheduled_utc: 2026-12-28T21:30:00Z
@@ -10,7 +10,7 @@ format: Notícia com número forte (IA pequena e aberta vs gigante fechada)
 hook: "Você paga a IA mais cara. Não a melhor."
 history: "v1 'Não paga IA em janeiro' (descartado 24/12); v2 'Quem paga seu salário escolhe sua IA' e v3 'Cientista de universidade na fila da melhor IA' (Castelli não entendeu a ideia, 25/12). v4 simplifica: só o fato da medalha e do preço. v5 (25/12, pedido do Castelli): título falando com a pessoa, medalha vira subtítulo. Aprovado 25/12 com a 1ª linha igual ao título da arte e 2 linhas com U+2800 (espaço invisível) depois dela, pra só ela aparecer antes do ver mais."
 canvas: https://claude.ai/artifact/BGgYzx96SKeJAdBY7ut5zy
-shoutrr_id:
+shoutrr_id: 01a2aac7-5db7-7ce9-a317-ecac80d9ccab
 ---
 
 # Post
