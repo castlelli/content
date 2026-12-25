@@ -1,8 +1,8 @@
 # Post
 
-Tranca o celular, ganha 2 semanas de aula.
+Aluno com o celular trancado aprende mais. Harvard mediu isso em 3,3 milhões de alunos.
 
-É o que mediu o maior estudo feito até agora sobre celular na escola. Tom Kane, de Harvard, com a NWEA e o Douglas Staiger, de Dartmouth, acompanhou 3,3 milhões de alunos do 4º ao 10º ano em 4.600 escolas americanas, de 2021 a 2026.
+É o maior estudo feito até agora sobre celular na escola. Tom Kane, de Harvard, com a NWEA e o Douglas Staiger, de Dartmouth, acompanhou alunos do 4º ao 10º ano em 4.600 escolas americanas, de 2021 a 2026.
 
 Nas escolas que guardam o celular numa bolsa trancada o dia inteiro, o ganho foi de 0,01 desvio-padrão por ano. Parece nada. Na conta deles dá 1 a 2 semanas a mais de aprendizado, uns 2 minutos por hora de aula.
 
@@ -47,10 +47,10 @@ Um detalhe da pesquisa do MEC que ficou de fora: 97% dos gestores dizem que a pa
 # Meta
 
 - Slot: segunda 28/12/2026, 08:00 BRT (11:00Z). Goal: `reactions` (linha final limpa, sem pergunta). Formato: X coisas sobre (estudo).
-- Gancho (v2, 24/12): "Tranca o celular, ganha 2 semanas de aula." Arte: "Tranca o celular. Ganha 2 semanas de aula." Corpo diz "1 a 2 semanas", como no estudo.
+- Gancho (v3, 25/12, Castelli achou o anterior pouco claro): "Aluno com o celular trancado aprende mais. Harvard mediu isso em 3,3 milhões de alunos." Arte: "Celular trancado, aluno aprende mais."
 - Lado tomado (ciência, sem política): proibir no papel não basta; o efeito medido vem de tirar o celular do alcance.
-- Arte atual (24/12, thread "artes variadas", branch claude/project-thread-xj7slg): gráfico de semanas (perdido por ano desde 2013 x devolvido com o celular trancado) com cadeado. Versão anterior: - Arte (v2, estilo novo, 24/12): Claude Design, https://claude.ai/artifact/Lj7b1TNcJbSTjGUJJPAeZN . Fundo coomassie, manchete papel com a linha em itálico marca-texto, dois checks (3,3 milhões de alunos medidos / No Brasil, já é lei), "2" gigante em coomassie-claro 16%, e objetos físicos reais: a página da Lei 15.100 no Planalto, a página da matéria de Harvard (GSE) com "1–2 weeks of additional learning per year" no marca-texto, e uma polaroid da foto das bolsas Yondr (Lea Suzuki/SF Chronicle/Getty, via Fortune). Fade em coomassie embaixo, assinatura.
-- Alt text: "Tranca o celular. Ganha 2 semanas de aula. Sobre fundo azul, a página da Lei 15.100, a matéria de Harvard sobre bolsas trancáveis ligadas a 1 a 2 semanas a mais de aprendizado por ano, e uma foto de alunos com celulares em bolsas Yondr."
+- Arte atual (v3, 25/12): o gráfico de semanas refeito no Claude Design (https://claude.ai/artifact/Lj7b1TNcJbSTjGUJJPAeZN) com as fontes da marca: manchete "Celular trancado, aluno aprende mais.", 3 blocos coomassie "perdido por ano desde 2013" (o 3º hachurado = 2 a 3), 2 blocos marca-texto "devolvido com o celular trancado" (o 2º hachurado = 1 a 2), polaroid real das bolsas Yondr (Lea Suzuki/SF Chronicle/Getty, via Fortune) e "Metade do vazamento, tapada." Versões anteriores ficam no histórico do git.
+- Alt text: "Celular trancado, aluno aprende mais. Três blocos azuis: semanas de aprendizado perdidas por ano desde 2013. Dois blocos amarelos: semanas devolvidas com o celular trancado. Foto de alunos com celulares em bolsas Yondr. Metade do vazamento, tapada."
 
 # Sources (verificadas em 2026-12-23)
 
@@ -61,6 +61,6 @@ Um detalhe da pesquisa do MEC que ficou de fora: 97% dos gestores dizem que a pa
 
 # Checks
 
-- Lint (castelli-voice): post PASS 0/0, 1.218 caracteres (v2); comentários e respostas PASS.
+- Lint (castelli-voice): post PASS 0/0, 1.236 caracteres (v3); comentários e respostas PASS.
 - Imagem conferida: PNG exportado com export-dc.mjs (exit 0), 1080x1350, sem texto cortado ou colisão.
 - Status: aguardando revisão do Castelli. Não agendado.
