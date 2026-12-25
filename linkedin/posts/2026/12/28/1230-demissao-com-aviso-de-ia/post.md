@@ -2,7 +2,7 @@
 slot: 2026-12-28 12:30 BRT (15:30Z)
 goal: reactions
 formato: X coisas sobre (a lei em 4 pontos)
-status: aguardando revisão
+status: agendado (Shoutrr 01a2aab7-91a3-7de3-b175-9b3e42342532, 2026-12-28T15:30Z)
 canvas: https://claude.ai/artifact/3TQHwan89YsYzpHqdkFJcj
 alt: "Demitiu pela IA? Vai ter que confessar. Uma pilha de avisos de demissão em branco com a frase da lei da Califórnia em marca-texto: This notice is for a technology displacement. Ao lado, uma folha de calendário: 1 de janeiro de 2027."
 ---
