@@ -7,15 +7,17 @@ scheduled_utc: 2026-12-28T21:30:00Z
 language: pt
 goal: comments
 format: Notícia com número forte (IA pequena e aberta vs gigante fechada)
-hook: "Mesma medalha de ouro. Uma IA custou US$ 1, a outra US$ 51."
-history: "v1 'Não paga IA em janeiro' (descartado 24/12); v2 'Quem paga seu salário escolhe sua IA' e v3 'Cientista de universidade na fila da melhor IA' (Castelli não entendeu a ideia, 25/12). v4 simplifica: só o fato da medalha e do preço."
+hook: "Você está pagando pela IA mais cara. Não pela melhor."
+history: "v1 'Não paga IA em janeiro' (descartado 24/12); v2 'Quem paga seu salário escolhe sua IA' e v3 'Cientista de universidade na fila da melhor IA' (Castelli não entendeu a ideia, 25/12). v4 simplifica: só o fato da medalha e do preço. v5 (25/12, pedido do Castelli): título falando com a pessoa, medalha vira subtítulo."
 canvas: https://claude.ai/artifact/BGgYzx96SKeJAdBY7ut5zy
 shoutrr_id:
 ---
 
 # Post
 
-Mesma medalha de ouro. Uma IA custou US$ 1, a outra US$ 51.
+Você está pagando pela IA mais cara. Não pela melhor.
+
+Duas IAs ganharam a mesma medalha de ouro. Uma custou US$ 1, a outra US$ 51.
 
 Na Olimpíada Internacional de Matemática, a prova mais difícil do mundo pra quem está na escola, o Claude e o Mistral 5 Flash tiraram nota máxima: 42 de 42.
 
@@ -31,7 +33,7 @@ Isso muda quem pode usar IA de ponta. Um laboratório de universidade no Brasil,
 
 Pra mim, a pergunta de 2027 deixou de ser "qual IA é a melhor". Passou a ser "qual é boa o bastante pelo menor preço".
 
-E você, usa a IA mais cara ou a que é boa o bastante?
+Qual IA você paga hoje, e pra qual tarefa?
 
 # Pinned comment
 
@@ -64,9 +66,9 @@ Anúncio do Mistral Discovery (22/12/2026), com os resultados da IMO e de Erdős
 
 # Visual
 
-Fundo coomassie. Manchete papel "Mesma medalha de ouro." e "IA 51 vezes mais barata." em marca-texto itálico. Duas medalhas de ouro desenhadas (fita papel e coomassie claro, disco marca-texto com "OLIMPÍADA DE MATEMÁTICA 42/42"), cada uma com uma etiqueta de preço de papel pendurada: logo oficial do Claude e "US$ 51"; logo oficial da Mistral e "US$ 1" com marca-texto.
+Fundo coomassie. Manchete papel "Você paga a IA mais cara." e "Não a melhor." em marca-texto itálico; subtítulo menor "Mesma medalha de ouro. Uma IA 51 vezes mais barata." Duas medalhas de ouro desenhadas (fita papel e coomassie claro, disco marca-texto com "OLIMPÍADA DE MATEMÁTICA 42/42"), cada uma com uma etiqueta de preço de papel pendurada: logo oficial do Claude e "US$ 51"; logo oficial da Mistral e "US$ 1" com marca-texto.
 
 # Checks
 
-- Lint: PASS (0 severe, 0 mild, 1056 chars, 25/12)
+- Lint: PASS (0 severe, 1 mild: pergunta final, que é a pergunta de comments, 1117 chars, 25/12)
 - Image looked at (exported PNG 1080x1350): OK
