@@ -2,7 +2,7 @@
 slot: 2026-12-26 08:00 BRT (11:00Z)
 goal: reactions
 formato: how-to em carrossel (6 slides, um golpe por slide + como não cair)
-status: agendado (Shoutrr 01a2a9fa-dd93-749b-bdfc-d84fc97c1707, 2026-12-26T11:00:00Z)
+status: publicado 26/12 10:13 BRT como carrossel PDF pela API do LinkedIn (urn:li:ugcPost:7542578625875972097). A versão das 08:00 (6 imagens via Shoutrr) foi apagada pelo Castelli: carrossel tem que ir como PDF.
 canvas: https://claude.ai/artifact/6i8A8iktfub1Ccc8WsUnti
 midia: carrossel.pdf (documento do LinkedIn, 6 páginas 1080x1350); image.png é a capa; slides/ tem cada página em PNG
 alt: "Carrossel: Baixou um modelo de IA? Pode ter baixado um vírus. Três golpes reais de dezembro contra quem usa IA (modelos com trojan no Hugging Face, o verme AI-Hulud nos arquivos de agentes, fixes falsos em issues do Codex e do Claude Code) e três perguntas pra não cair."
