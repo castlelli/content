@@ -1,6 +1,7 @@
 ---
 type: post
-stage: scheduled
+stage: live
+live_url: https://www.linkedin.com/feed/update/urn:li:share:7542658005578752000/
 channel: linkedin
 date: 2026-12-26
 slot: "15:30"
