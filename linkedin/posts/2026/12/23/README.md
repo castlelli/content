@@ -10,3 +10,7 @@
 | 20:30 | [Harvard: 11 cursos com certificado grátis](2030-cursos-harvard/) | reações | no ar ([link](https://www.linkedin.com/feed/update/urn:li:share:7541646338359439360/)) |
 
 Trocados no dia (em `descartados/2026/12/23/`): GitHub Sponsors e fim da 6x1 (pedido de posts mais virais), depois os dois de Natal (Castelli não gostou).
+
+## Avisos de repost
+- 26/12 10:30 BRT: 1700-releitura-claude (8 comentários de terceiros em 26/12).
+- 26/12 21:30 BRT: 2030-cursos-harvard (4 comentários de terceiros em 26/12).
