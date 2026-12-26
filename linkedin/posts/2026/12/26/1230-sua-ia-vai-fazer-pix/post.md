@@ -2,7 +2,7 @@
 slot: 2026-12-26 12:30 BRT (15:30Z)
 goal: comments
 formato: X coisas sobre (o que a IA pode e não pode fazer com o seu dinheiro)
-status: aprovado (24/12), agendado 26/12 15:30Z
+status: publicado 26/12 15:30Z, https://www.linkedin.com/feed/update/urn:li:share:7542612709775765504/ (comentário fixo e de fontes postados 15:34Z)
 canvas: https://claude.ai/artifact/FzwqL5QrarziYvh3JVB6tA
 alt: "Pergunta: Você deixaria sua IA fazer um Pix? Embaixo, a tela oficial do Nubank para IAs com a notificação: Sua IA de compras pediu uma autorização de pagamento de R$ 249,90 para Aurora Áudio."
 ---
