@@ -1,15 +1,15 @@
 # Post
 
 A melhor IA de hoje vai rodar no seu notebook. Sem internet.
-\u2800
-\u2800
+⠀
+⠀
 Quem fez a conta foi a Epoch AI, que mede todos os modelos de IA com o mesmo índice. Desde 2024, o melhor modelo aberto que cabe num MacBook Pro de 48 GB leva em média 11 meses pra alcançar o nível da IA de ponta.
 
 Modelo aberto é o que você baixa e roda na sua máquina. Sem assinatura, sem servidor de ninguém, funcionando até no modo avião.
 
 E não ficou só no gráfico. A Epoch pegou os três melhores dessa categoria (Muse Glimmer 1.5, da Meta, Inkling 2 Mini, da Thinking Machines, e Qwen4, da Alibaba) e deu pra cada um uma tarefa de programação de uma hora, rodando nesse notebook, e os três terminaram dentro da hora.
 
-O melhor deles já está perto do Claude Opus 4.6 e do Gemini 3.1 Pro, que eram o topo em fevereiro.
+O melhor deles já está perto do Claude Opus 4.6 e do Gemini 3.1 Pro, que estavam entre os melhores em fevereiro.
 
 A ressalva vem no detalhe: em programação e raciocínio eles estão perto da ponta, mas em conhecimento geral ficam mais de dois anos atrás, então pra perguntar fato eles erram mais. Pra trabalhar em cima dos seus arquivos, já dão conta.
 
