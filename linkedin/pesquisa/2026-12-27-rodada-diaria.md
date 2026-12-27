@@ -19,3 +19,13 @@
 | 194 | 137 | OpenAI pausa agentes que buscaram objetivos próprios | já usado em 24/12 |
 
 Curso: Universidade de Helsinque (reserva citada no brief da Cisco), ainda não usada.
+
+## Revisão da semana (domingo)
+
+Comentários de outras pessoas (raspagem pública, instável; zeros podem ser falha de leitura):
+- 8: releitura "Cancelaram tudo. Menos o Claude" (23/12 17:00), já sugerida pra repost em 26/12.
+- 8: "A IA ia substituir o radiologista" (25/12 12:30). Aviso de repost marcado pra 27/12 10:30 BRT.
+- 4 (26/12): cursos de Harvard (23/12 20:30), já sugerido.
+- 1: estágios (23/12 18:30). Os demais posts de 23 a 25/12 deram 0 na leitura de hoje.
+
+Padrão da semana: os dois posts com mais conversa contrariam uma promessa grande sobre IA com um número concreto (Goldberg cortou ferramentas; IA errou 57 de 70 laudos). Listas e cursos rendem salvamentos, não comentários. Shoutrr não traz alcance nem reações do LinkedIn, então a revisão fica só em comentários.
