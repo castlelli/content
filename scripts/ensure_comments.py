@@ -10,6 +10,10 @@ import json, re, subprocess, sys, time, os
 
 LI = os.environ.get("LI_PY", "/tmp/eng/ai-prompts/skills/linkedin-engage/scripts/li.py")
 
+FIXED_PINNED = ("Reposte \u267b\ufe0f pra mais gente ver isso no feed.\n"
+                "Manda pro amigo que sempre pergunta onde você acha essas coisas.\n"
+                "Siga @Vinicius Castelli: todo dia um post de tecnologia, carreira e ciência que vale o seu tempo.")
+
 def section(md, names):
     for n in names:
         m = re.search(r"^#\s*" + n + r"[^\n]*\n(.*?)(?=^#\s|\Z)", md, re.S | re.M | re.I)
@@ -25,6 +29,10 @@ def main():
     dry = "--dry" in sys.argv
     md = open(path, encoding="utf-8").read()
     pinned = section(md, ["Pinned comment", "Comentário fixado"])
+    # O fixado é sempre o texto aprovado (Castelli, 23/12). Se a seção traz um aviso
+    # tipo "Fixo, aprovado (ver ...)" em vez do texto, usa o texto aprovado.
+    if not pinned or "reposte" not in pinned.lower() or "siga" not in pinned.lower():
+        pinned = FIXED_PINNED
     source = section(md, ["Comentário de fontes", "Source comment", "First comment", "Primeiro comentário"])
     # The public page is flaky (sometimes lists no comments), so read it 3 times
     # and also check the ledger of comments this script already posted.
