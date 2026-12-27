@@ -2,6 +2,7 @@
 
 - **Slot:** terça 29/12, 20:30 BRT (23:30Z) · **Goal:** `course`
 - **Arte:** `image.png` (canvas: https://claude.ai/artifact/3Bjeqw7A3bC3jPGHSQnhpF). Fonte da arte e prints originais em `fonte/`.
+- **Status:** agendado no Shoutrr para 2026-12-29T23:30Z (post 01a2b691-cec4-7cdd-95d8-88bfeebf50b8), arte do commit 2a1bb6e. Falta o ok do Castelli; se ele vetar, desagendar. Comentários: tarefa em 23:33Z e fallback em 23:37Z.
 - **Mudanças sobre o brief:** Python Programming MOOC saiu (a edição 2026 diz "The course will be open until the end of the year 2026", e a 2027 ainda não está no ar). Building AI não entra como grátis (certificado pago); vira o aviso no fim. AI in Society saiu (só abre em 28/02/2027). Cyber Security Base, DevOps e Haskell ficaram de fora (edição acabando ou sem certificado descrito).
 
 ## Post

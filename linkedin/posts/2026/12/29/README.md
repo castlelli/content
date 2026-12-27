@@ -8,4 +8,4 @@ Plano da rodada diária de 27/12. Pesquisa: linkedin/pesquisa/2026-12-27-rodada-
 | 12:30 | Diploma tirado com um agente de IA (NYT x Wired) | comentários | planejado | 1230-diploma-feito-por-ia/brief.md |
 | 15:30 | OpenAI Voyager: a melhor IA só pra parceiros | comentários | planejado | 1530-melhor-ia-nao-e-pra-voce/brief.md |
 | 18:30 | Nvidia vira empresa de modelos de IA | reações | planejado | 1830-nvidia-vai-cavar/brief.md |
-| 20:30 | Cursos grátis com certificado da Universidade de Helsinque | curso | produzido, aguardando ok | 2030-cursos-helsinque/brief.md |
+| 20:30 | Cursos grátis com certificado da Universidade de Helsinque | curso | agendado, aguardando ok | 2030-cursos-helsinque/brief.md |
