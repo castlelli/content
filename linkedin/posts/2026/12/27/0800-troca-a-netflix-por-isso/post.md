@@ -2,7 +2,9 @@
 slot: 2026-12-27 08:00 BRT (11:00Z)
 goal: reactions
 formato: lista de recursos (níveis), releitura do Ruben Hassid
-status: aprovado (24/12), agendado
+status: publicado 27/12 11:00Z
+shoutrr_id: 01a2aa58-fae6-7da9-bc4f-9004d18f8851
+url: https://www.linkedin.com/feed/update/urn:li:share:7542907148960342018/
 canvas: https://claude.ai/artifact/DrXjRRWXMiJdzib4eik5rv
 alt: "Troca a Netflix por 4 cursos de IA. Logos da OpenAI, Anthropic e Kaggle, 11 horas, tudo grátis. Páginas reais dos cursos AI Fluency (Claude Academy, 14 lessons, 4 hr) e Intro to Machine Learning (Kaggle, 3 hours) em leque sobre um 4 gigante."
 remake_of: "Ruben Hassid: Instead of watching Netflix tonight."
