@@ -9,6 +9,8 @@ goal: comments
 format: Notícia polêmica no enquadramento (IA de fronteira fechada pra poucos)
 hook: "A melhor IA da OpenAI não é pra você."
 canvas: https://claude.ai/artifact/V9nxAY4sEBEv3eBneiFHW3
+shoutrr_id: 01a2b68a-518f-7da1-ae11-e27feef8b973 (rascunho, não agendado)
+image_url: https://raw.githubusercontent.com/castlelli/content/2dfe3e460a0ffd12d383493c547451b764caf747/linkedin/posts/2026/12/29/1530-melhor-ia-nao-e-pra-voce/image.png
 alt: "Manchete: A melhor IA da OpenAI não é pra você. Embaixo, uma prancheta com a lista de convidados do OpenAI Voyager, GPT-Ada: AMD, Shopify e Epic Games com visto, e Você com um X, sobre fundo azul."
 ---
 
