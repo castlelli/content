@@ -73,3 +73,5 @@ Pra quem é de RH ou lidera time: o Introduction to Cybersecurity tem 6 horas e 
 # Schedule
 
 Aprovado por Castelli em 24/12. Agendado no Shoutrr: post 01a2aa58-ff23-7a7e-b659-e805da3bca4e, scheduled_at 2026-12-27T23:30:00Z (domingo 20:30 BRT). Arte pela URL raw fixada no commit c638052 (fundo azul), conferida com cmp.
+
+Publicado 2026-12-27T23:30:03Z: https://www.linkedin.com/feed/update/urn:li:share:7543095884473929729/ (activity urn:li:activity:7543095904137035776). Comentários: CTA fixo, fontes, +20 e +45 postados via API. Fixar o CTA no app.
