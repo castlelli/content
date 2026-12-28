@@ -1,5 +1,5 @@
 # Comentários do LinkedIn no horário do post, sem IA.
-# A cada 10 min pergunta ao Shoutrr o que foi publicado e posta o fixado,
+# A cada 10 min (minutos 3, 13, 23...) pergunta ao Shoutrr o que foi publicado e posta o fixado,
 # as fontes e os bônus (+N min) que faltam, pelo scripts/autocomments.py.
 #
 # Fica desligado até a variável do repositório COMMENTS_ENABLED ser "true"
@@ -9,7 +9,7 @@ name: comentarios-linkedin
 
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "3,13,23,33,43,53 * * * *"
   workflow_dispatch:
     inputs:
       dry:
@@ -30,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
       - name: Buscar todas as branches (post.md pode estar fora da main)
