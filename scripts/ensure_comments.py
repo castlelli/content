@@ -8,7 +8,7 @@ Castelli no post (li.py comments) e posta só o que falta, fixado primeiro.
 """
 import json, re, subprocess, sys, time, os
 
-LI = os.environ.get("LI_PY", "/tmp/eng/ai-prompts/skills/linkedin-engage/scripts/li.py")
+LI = os.environ.get("LI_PY", os.path.join(os.path.dirname(os.path.abspath(__file__)), "li.py"))
 
 FIXED_PINNED = ("Reposte \u267b\ufe0f pra mais gente ver isso no feed.\n"
                 "Manda pro amigo que sempre pergunta onde você acha essas coisas.\n"
@@ -69,4 +69,5 @@ def main():
     if not todo:
         print("ok: comments already there")
 
-main()
+if __name__ == "__main__":
+    main()

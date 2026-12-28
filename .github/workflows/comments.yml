@@ -1,0 +1,53 @@
+# Comentários do LinkedIn no horário do post, sem IA.
+# A cada 10 min pergunta ao Shoutrr o que foi publicado e posta o fixado,
+# as fontes e os bônus (+N min) que faltam, pelo scripts/autocomments.py.
+#
+# Fica desligado até a variável do repositório COMMENTS_ENABLED ser "true"
+# (Settings > Secrets and variables > Actions > Variables). Precisa dos
+# segredos SHOUTRR_API_KEY e LINKEDIN_TOKEN.
+name: comentarios-linkedin
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "Só mostrar o que postaria (não posta nada)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: comentarios-linkedin
+  cancel-in-progress: false
+
+jobs:
+  comments:
+    if: vars.COMMENTS_ENABLED == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Buscar todas as branches (post.md pode estar fora da main)
+        run: git fetch -q origin '+refs/heads/*:refs/remotes/origin/*'
+      - name: Postar comentários que faltam
+        env:
+          SHOUTRR_API_KEY: ${{ secrets.SHOUTRR_API_KEY }}
+          LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+          COMMENTS_ENABLED: ${{ vars.COMMENTS_ENABLED }}
+          DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry && '--dry' || '' }}
+        run: python3 -I scripts/autocomments.py $DRY
+      - name: Salvar o ledger
+        if: always()
+        run: |
+          git diff --quiet linkedin/comments-ledger.tsv && exit 0
+          git config user.name "comentarios-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add linkedin/comments-ledger.tsv
+          git commit -m "ledger: comentários automáticos"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
