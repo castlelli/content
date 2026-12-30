@@ -4,6 +4,14 @@ on:
     - cron: "30 7 * * *"
     - cron: "30 9 * * *"
   workflow_dispatch:
+    inputs:
+      date:
+        description: "Dia a produzir (AAAA-MM-DD); vazio = amanhã"
+        default: ""
+      mock:
+        description: "Ensaio sem modelos (--mock)"
+        type: boolean
+        default: false
 permissions:
   contents: write
   models: read
@@ -24,7 +32,7 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
         run: |
           day="$(TZ=America/Sao_Paulo date -d tomorrow +%F)"
-          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$SCHEDULE" = '30 9 * * *' ] && [ -f "linkedin/_engine/packets/$day.json" ]; then
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$SCHEDULE" = '30 9 * * *' ] && [ -f "linkedin/_engine/packets/$day.md" ]; then
             echo "exists=true" >> "$GITHUB_OUTPUT"
           else
             echo "exists=false" >> "$GITHUB_OUTPUT"
@@ -38,6 +46,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+      - run: pip install -r requirements.txt
       - uses: actions/cache@v4
         if: steps.packet.outputs.exists != 'true'
         with:
@@ -47,6 +56,7 @@ jobs:
       - name: Instalar renderizadores
         if: steps.packet.outputs.exists != 'true'
         run: |
+          npm install --no-audit --no-fund
           npx playwright install --with-deps chromium
           sudo apt-get update && sudo apt-get install -y poppler-utils
       - name: Produzir posts
@@ -57,11 +67,13 @@ jobs:
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NOGO_TERMS: ${{ secrets.NOGO_TERMS }}
-        run: python engine/produce.py --date "$(TZ=America/Sao_Paulo date -d tomorrow +%F)"
+          DAY: ${{ inputs.date }}
+          MOCK: ${{ inputs.mock && '--mock' || '' }}
+        run: python engine/produce.py --date "${DAY:-$(TZ=America/Sao_Paulo date -d tomorrow +%F)}" $MOCK
       - name: Salvar resultados
-        if: steps.packet.outputs.exists != 'true'
+        if: steps.packet.outputs.exists != 'true' && !inputs.mock
         run: |
-          git add "linkedin/$(TZ=America/Sao_Paulo date -d tomorrow +%Y-%m)/$(TZ=America/Sao_Paulo date -d tomorrow +%F)/" linkedin/_engine/
+          git add -A linkedin/
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
