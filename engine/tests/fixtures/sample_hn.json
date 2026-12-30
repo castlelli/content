@@ -1,0 +1,20 @@
+{
+  "hits": [
+    {
+      "objectID": "420001",
+      "title": "Open Source AI Agent Runtime",
+      "url": "https://example.org/agent-runtime?utm_source=hn",
+      "points": 412,
+      "created_at": "2026-12-29T18:00:00Z",
+      "story_text": "<p>Fast <b>local</b> runtime for agents.</p>"
+    },
+    {
+      "objectID": "420002",
+      "title": "Show HN: Minimal SQLite Vector Index",
+      "url": "",
+      "points": 185,
+      "created_at": "2026-12-29T10:30:00Z",
+      "story_text": "Tiny extension with zero dependencies."
+    }
+  ]
+}
