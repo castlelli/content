@@ -1,0 +1,21 @@
+<style>
+.hl{position:absolute;left:88px;right:88px;top:96px;font-size:100px}
+.cols{position:absolute;left:88px;right:88px;top:520px;display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.t{font:600 22px 'IBM Plex Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--grafite);padding-bottom:16px;border-bottom:2px solid #D9D5C9;margin-bottom:22px}
+.it{display:flex;align-items:center;gap:20px;height:150px}
+.lg{width:88px;height:88px;border-radius:16px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 6px 14px rgba(22,24,29,.10)}
+.lg img{max-width:54px;max-height:54px}
+.nm{font:600 42px/1.05 'Source Serif 4'}
+.no{font:500 24px 'IBM Plex Sans';color:var(--grafite);margin-top:4px}
+.l .nm{text-decoration:line-through;text-decoration-color:#C84B3C;text-decoration-thickness:4px;color:var(--grafite)}
+.l .lg{filter:grayscale(1);opacity:.75}
+.r .no{color:var(--coo)}
+</style>
+<div class="page paper">
+<h1 class="hl" data-fit="330" data-fit-min="72">{{headline}}<br><em>{{em}}</em></h1>
+<div class="cols" data-hero>
+<div class="l"><div class="t">{{left_title}}</div>{{#left}}<div class="it"><div class="lg"><img src="{{logo}}"></div><div><div class="nm">{{name}}</div><div class="no">{{note}}</div></div></div>{{/left}}</div>
+<div class="r"><div class="t">{{right_title}}</div>{{#right}}<div class="it"><div class="lg"><img src="{{logo}}"></div><div><div class="nm">{{name}}</div><div class="no">{{note}}</div></div></div>{{/right}}</div>
+</div>
+<div class="sig">{{SIG}}</div>
+</div>

@@ -1,0 +1,17 @@
+<style>
+.hl{position:absolute;left:88px;right:88px;top:96px;font-size:104px;z-index:2}
+.giant{position:absolute;right:-40px;top:470px;font:600 400px/1 'Source Serif 4';color:rgba(220,224,245,.16);letter-spacing:-.04em;white-space:nowrap}
+.term{position:absolute;left:96px;top:700px;width:888px;background:var(--tinta);border-radius:18px;transform:rotate(-2deg);overflow:hidden}
+.term .bar{height:52px;display:flex;align-items:center;gap:12px;padding:0 24px;background:#22252C}
+.term .bar i{width:16px;height:16px;border-radius:50%;background:#55575C}
+.term pre{padding:30px 36px 38px;font:500 30px/1.6 ui-monospace,'DejaVu Sans Mono',monospace;color:var(--papel);white-space:pre-wrap}
+.term .d{color:#A9ACB4}
+.term .h{background:var(--mt);color:var(--tinta);padding:0 6px}
+</style>
+<div class="page blue">
+{{#giant}}<div class="giant" data-decor>{{giant}}</div>{{/giant}}
+<h1 class="hl" data-fit="360" data-fit-min="72">{{headline}} <em>{{em}}</em></h1>
+<div class="term shadow" data-hero><div class="bar"><i></i><i></i><i></i></div><pre>{{#lines}}<span class="{{#dim}}d{{/dim}}{{#hot}}h{{/hot}}">{{text}}</span>
+{{/lines}}</pre></div>
+<div class="sig">{{SIG}}</div>
+</div>

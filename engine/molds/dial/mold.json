@@ -1,0 +1,6 @@
+{"name":"Relógio com etapas (processo em tempo)","goal":["comments","reactions"],"hero":"diagram","background":"papel",
+ "fits":"Um processo de 4 a 5 etapas com tempo total (como fazer X em 30 minutos). Mostrador grande com o tempo no centro e as etapas ao redor.",
+ "source":"27/12 18:30 (Clona você na sua IA. Em 30 minutos.)",
+ "slots":{"headline":{"type":"text","required":true,"max_words":6},"em":{"type":"text","required":true,"max_words":4},
+  "center_value":{"type":"text","required":true,"max_chars":6},"center_label":{"type":"text","required":true,"max_words":3},
+  "steps":{"type":"list","min":5,"max":5,"required":true,"item":{"time":{"type":"text","required":true,"max_chars":10},"label":{"type":"text","required":true,"max_words":4}}}}}

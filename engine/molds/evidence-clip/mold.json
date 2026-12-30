@@ -1,0 +1,18 @@
+{
+  "name": "Recorte de evidência + citação",
+  "goal": ["reactions", "comments"],
+  "hero": "evidence",
+  "background": "coomassie",
+  "fits": "Uma notícia ou fala real que prova o gancho: recorte da manchete (screenshot) com a frase-chave marcada, e um cartão com a citação de uma pessoa real.",
+  "source": "29/12 12:30 (Uma IA fez a faculdade inteira dele)",
+  "slots": {
+    "headline": {"type": "text", "required": true, "max_words": 8},
+    "em": {"type": "text", "required": true, "max_words": 5},
+    "label": {"type": "text", "max_words": 8},
+    "label_quote": {"type": "text", "max_words": 8},
+    "clip": {"type": "image", "required": true, "asset": "screenshot"},
+    "mark": {"type": "object", "fields": {"left": {"type": "number"}, "top": {"type": "number"}, "width": {"type": "number"}, "height": {"type": "number"}}},
+    "quote": {"type": "text", "required": true, "max_words": 10},
+    "quote_by": {"type": "text", "required": true, "max_words": 10}
+  }
+}

@@ -1,0 +1,7 @@
+{"name":"Leque de páginas reais + chips de número","goal":["reactions","comments"],"hero":"documents","background":"papel",
+ "fits":"Um documento real é a prova (paper, lei, aviso, relatório): 3 a 5 páginas reais em leque saindo pelo rodapé, uma frase-chave marcada num cartão, e até 2 chips com números.",
+ "source":"28/12 15:30 (A IA achou dado falso num paper de Nobel) e 25/12 15:30",
+ "slots":{"headline":{"type":"text","required":true,"max_words":9},"em":{"type":"text","required":true,"max_words":2},
+  "chips":{"type":"list","max":2,"item":{"text":{"type":"text","required":true,"max_words":5},"hot":{"type":"bool"}}},
+  "pages":{"type":"list","min":3,"max":5,"required":true,"item":{"type":"image","asset":"pdf_page"}},
+  "card":{"type":"object","fields":{"label":{"type":"text","max_words":4},"code":{"type":"text","max_chars":28},"mark":{"type":"text","max_chars":10}}}}}

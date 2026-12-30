@@ -1,0 +1,23 @@
+<style>
+.logo{position:absolute;left:50%;top:84px;transform:translateX(-50%);height:147px;display:flex;align-items:center}
+.logo img{max-height:147px;max-width:420px}
+.str{position:absolute;top:196px;width:4px;height:130px;background:var(--cooc)}
+.tag{position:absolute;top:256px;width:400px;height:560px;background:var(--papel);color:var(--tinta);border-radius:22px 22px 28px 28px;padding:150px 44px 0;clip-path:polygon(28% 0,72% 0,100% 14%,100% 100%,0 100%,0 14%);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.hole{position:absolute;left:50%;top:60px;width:44px;height:44px;margin-left:-22px;border-radius:50%;background:var(--coo)}
+.k{font:600 24px 'IBM Plex Sans';letter-spacing:.1em;text-transform:uppercase;color:var(--grafite)}
+.n{font:600 40px/1.1 'Source Serif 4';margin-top:14px}
+.p{white-space:nowrap;font:600 96px/1 'Source Serif 4';margin-top:56px;letter-spacing:-.03em}
+.t1{left:110px;transform:rotate(-7deg);transform-origin:50% -60px}.s1{left:300px;transform:rotate(-7deg);transform-origin:top}
+.t2{left:570px;transform:rotate(5deg);transform-origin:50% -60px;background:var(--mt)}.s2{left:768px;transform:rotate(5deg);transform-origin:top}
+.t1 .p{color:var(--grafite);text-decoration:line-through;text-decoration-thickness:8px;text-decoration-color:#C84B3C}
+.t2 .k{color:var(--tinta)}
+.hl{position:absolute;left:88px;right:88px;top:900px;font-size:76px;text-align:center}
+.page .sig{left:50%;transform:translateX(-50%)}
+</style>
+<div class="page blue">
+<div class="logo"><img src="{{logo}}"></div>
+<div class="str s1"></div><div class="str s2"></div>
+<div data-hero>{{#tags}}<div class="tag t{{@i}}"><div class="hole"></div><div class="k">{{kicker}}</div><div class="n">{{name}}</div><div class="p">{{price}}</div></div>{{/tags}}</div>
+<h1 class="hl" data-fit="270" data-fit-min="62">{{headline}} <em>{{em}}</em></h1>
+<div class="sig">{{SIG}}</div>
+</div>

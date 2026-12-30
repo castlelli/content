@@ -1,0 +1,19 @@
+<style>
+.hl{position:absolute;left:72px;top:78px;width:936px;font-size:86px}
+.lab{position:absolute;left:74px;top:404px;font-size:27px;color:var(--papel)}.lab b{font-weight:500;color:var(--mt)}
+.clip{position:absolute;right:46px;top:478px;width:780px;transform:rotate(2.6deg);border:10px solid var(--papel)}
+.clip .mark{position:absolute;background:var(--mt)}
+.card{position:absolute;left:54px;top:935px;max-width:700px;background:var(--papel);padding:40px 44px 36px;transform:rotate(-3.2deg);z-index:3}
+.card .tape{left:50%;top:-18px;margin-left:-75px;transform:rotate(2deg)}
+.card q{display:block;font-family:'Source Serif 4';font-style:italic;font-size:46px;line-height:1.14;color:var(--tinta);text-wrap:balance}
+.card p{margin-top:22px;font-size:22px;color:var(--coo);font-weight:500}
+.page .sig{left:auto;right:64px;bottom:44px}
+.glow{position:absolute;inset:0;background:radial-gradient(circle at 80% 10%,rgba(220,224,245,.10),transparent 55%)}
+</style>
+<div class="page blue"><div class="glow" data-decor></div>
+<h1 class="hl" data-fit="300" data-fit-min="66">{{headline}}<br><em class="block">{{em}}</em></h1>
+{{#label}}<div class="lab">{{label}}{{#label_quote}} <b>“{{label_quote}}”</b>{{/label_quote}}</div>{{/label}}
+<div class="clip shadow" data-hero><img src="{{clip}}" style="width:100%">{{#mark}}<div class="mark" style="left:{{left}}%;top:{{top}}%;width:{{width}}%;height:{{height}}%"></div>{{/mark}}</div>
+<div class="card shadow"><div class="tape"></div><q>{{quote}}</q><p>{{quote_by}}</p></div>
+<div class="sig">{{SIG}}</div>
+</div>

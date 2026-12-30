@@ -1,0 +1,17 @@
+<style>
+.wrap{position:absolute;inset:0;padding:96px;display:flex;flex-direction:column}
+.hl{font-size:92px;line-height:1;letter-spacing:-.03em}
+.paper .hl em{color:var(--coo)}
+.sub{margin-top:28px;font-size:30px;line-height:1.4;color:var(--grafite);max-width:760px}
+.chart{flex:1;display:flex;align-items:flex-end;justify-content:center;gap:90px;padding-bottom:110px}
+.col{display:flex;flex-direction:column;align-items:center;gap:18px}
+.col .v{font:600 76px 'Source Serif 4';letter-spacing:-.03em;color:var(--grafite)}
+.col .b{width:260px;background:#D9D5C9;border-radius:6px 6px 0 0}
+.col .l{font-size:28px;font-weight:600}
+.col:last-child .v{color:var(--coo)}.col:last-child .b{background:var(--coo)}
+</style>
+<div class="page paper"><div class="wrap">
+<h1 class="hl" data-fit="290" data-fit-min="66">{{headline}} <em>{{em}}</em></h1>
+<p class="sub">{{sub}}</p>
+<div class="chart" data-hero>{{#bars}}<div class="col"><span class="v">{{value}}</span><div class="b" style="height:calc({{pct}} * 5px)"></div><span class="l">{{label}}</span></div>{{/bars}}</div>
+</div><div class="sig">{{SIG}}</div></div>

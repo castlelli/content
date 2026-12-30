@@ -1,0 +1,6 @@
+{"name":"Duas etiquetas: preço velho x preço novo","goal":["reactions"],"hero":"comparison","background":"coomassie",
+ "fits":"Comparação de dois preços ou números do mesmo tipo (pago x grátis, antes x agora). Logo real da marca no topo, duas etiquetas penduradas, a primeira riscada.",
+ "source":"26/12 20:30 (Certificado da Microsoft custa R$ 560. Ou zero.)",
+ "slots":{"headline":{"type":"text","required":true,"max_words":8},"em":{"type":"text","required":true,"max_words":3},
+  "logo":{"type":"image","required":true,"asset":"logo"},
+  "tags":{"type":"list","min":2,"max":2,"required":true,"item":{"kicker":{"type":"text","required":true,"max_words":3},"name":{"type":"text","required":true,"max_words":4},"price":{"type":"text","required":true,"max_chars":7}}}}}

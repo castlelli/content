@@ -1,0 +1,18 @@
+<style>
+.clip{position:absolute;left:70px;top:56px;width:940px;background:#fff;padding:14px;transform:rotate(-2deg)}
+.clip img{width:100%;max-height:360px;object-fit:cover;object-position:top}
+.ct{position:absolute;left:88px;right:88px;top:470px;font:600 38px/1.2 'IBM Plex Sans';color:var(--papel)}
+.ct span{display:block;font:500 28px 'IBM Plex Sans';color:var(--cooc);margin-top:6px}
+.bars{position:absolute;left:88px;top:575px;width:904px}
+.bar{height:96px;margin-bottom:19px;border-radius:6px;display:flex;align-items:center;justify-content:space-between;padding:0 26px;font:600 36px 'Source Serif 4';background:var(--papel);color:var(--coo)}
+.bar b{font:600 60px 'Source Serif 4';letter-spacing:-.02em}
+.bar.hot{background:var(--mt);color:var(--tinta)}
+.hl{position:absolute;left:88px;right:88px;bottom:140px;font-size:82px}
+</style>
+<div class="page blue">
+<div class="clip shadow"><img src="{{clip}}"></div>
+<div class="ct">{{caption}}<span>Fonte: {{caption_source}}</span></div>
+<div class="bars" data-hero>{{#bars}}<div class="bar{{#hot}} hot{{/hot}}" style="width:{{pct}}%">{{label}}<b>{{value}}</b></div>{{/bars}}</div>
+<h1 class="hl" data-fit="260" data-fit-min="64">{{headline}}<br><em>{{em}}</em></h1>
+<div class="sig">{{SIG}}</div>
+</div>

@@ -1,0 +1,7 @@
+{"name":"Duas colunas: quem perdeu x quem ganhou","goal":["comments","reactions"],"hero":"logos","background":"papel",
+ "fits":"Uma virada de mercado com vencedores e perdedores reais: duas colunas de 3 a 5 empresas com logo real, nome e um número ou nota curta; a coluna dos que perderam vem riscada.",
+ "source":"26/12 18:30 (A IA matou uns. Engoliu outros.)",
+ "slots":{"headline":{"type":"text","required":true,"max_words":5},"em":{"type":"text","required":true,"max_words":3},
+  "left_title":{"type":"text","required":true,"max_words":3},"right_title":{"type":"text","required":true,"max_words":4},
+  "left":{"type":"list","min":3,"max":5,"required":true,"item":{"logo":{"type":"image","required":true,"asset":"logo"},"name":{"type":"text","required":true,"max_words":2},"note":{"type":"text","required":true,"max_words":6}}},
+  "right":{"type":"list","min":3,"max":5,"required":true,"item":{"logo":{"type":"image","required":true,"asset":"logo"},"name":{"type":"text","required":true,"max_words":2},"note":{"type":"text","required":true,"max_words":6}}}}}
