@@ -1,0 +1,70 @@
+name: linkedin-comments
+on:
+  schedule:
+    - cron: "3,13 11 * * *"
+    - cron: "33,43 15,18,21,23 * * *"
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "Só mostrar o que postaria (não posta nada)"
+        type: boolean
+        default: true
+      hours:
+        description: "Janela em horas para procurar posts publicados"
+        default: "6"
+permissions:
+  contents: write
+concurrency:
+  group: linkedin-comments
+  cancel-in-progress: false
+jobs:
+  comments:
+    if: vars.COMMENTS_ENABLED == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('**/package-lock.json') }}
+          restore-keys: playwright-${{ runner.os }}-
+      - name: Buscar todas as branches
+        run: git fetch -q origin '+refs/heads/*:refs/remotes/origin/*'
+      - name: Abrir registro da branch linkedin-ledger
+        run: |
+          if git rev-parse -q --verify origin/linkedin-ledger >/dev/null; then
+            git worktree add -q ../ledger origin/linkedin-ledger
+          else
+            git worktree add -q --detach ../ledger
+            (cd ../ledger && git checkout -q --orphan linkedin-ledger && git rm -rqf . \
+              && cp "$GITHUB_WORKSPACE/linkedin/comments-ledger.tsv" comments-ledger.tsv)
+          fi
+      - name: Postar comentários que faltam
+        env:
+          SHOUTRR_API_KEY: ${{ secrets.SHOUTRR_API_KEY }}
+          LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+          COMMENTS_ENABLED: ${{ vars.COMMENTS_ENABLED }}
+          LEDGER: ${{ github.workspace }}/../ledger/comments-ledger.tsv
+          DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry && '--dry' || '' }}
+          HOURS: ${{ inputs.hours || '6' }}
+        run: python -I engine/autocomments.py $DRY --hours "$HOURS"
+      - name: Salvar registro
+        if: always()
+        working-directory: ../ledger
+        run: |
+          git add comments-ledger.tsv
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "engine: comments ledger"
+          for i in 1 2 3; do git push origin HEAD:linkedin-ledger && break; git pull --rebase origin linkedin-ledger; sleep 5; done

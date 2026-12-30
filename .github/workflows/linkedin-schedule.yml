@@ -1,0 +1,54 @@
+name: linkedin-schedule
+on:
+  workflow_dispatch:
+    inputs:
+      note:
+        description: 'Caminho da nota, ex.: linkedin/2027-01/2027-01-05/0800 - Título.md'
+        required: true
+      dry:
+        description: "Só conferir (não envia nada)"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: linkedin-schedule
+  cancel-in-progress: false
+jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('**/package-lock.json') }}
+          restore-keys: playwright-${{ runner.os }}-
+      - name: Agendar
+        env:
+          SHOUTRR_API_KEY: ${{ secrets.SHOUTRR_API_KEY }}
+          SHOUTRR_ACCOUNT: ${{ vars.SHOUTRR_ACCOUNT }}
+          NOTE: ${{ inputs.note }}
+          DRY: ${{ inputs.dry && '--dry' || '' }}
+        run: python -I engine/schedule.py "$NOTE" $DRY
+      - name: Gravar o id do Shoutrr na nota
+        if: ${{ !inputs.dry }}
+        env:
+          NOTE: ${{ inputs.note }}
+        run: |
+          git add -- "$NOTE"
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "engine: schedule $(basename "$NOTE" .md)"
+          for i in 1 2 3; do git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && break; sleep 5; done
