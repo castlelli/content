@@ -1,0 +1,184 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:JBM;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:JBM;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:JBM;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:ISerif;src:url(node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2);font-style:italic}
+html,body{margin:0;background:#050608}
+canvas{display:block}
+</style></head>
+<body>
+<canvas id="c" width="1080" height="1350"></canvas>
+<script>
+const W=1080,H=1350,LOOP=12;
+const C={bg:'#050608',ink:'#EEF0F5',soft:'#C3C8D4',mute:'#8892B0',dim:'#3A4052',line:'#1A1E28',lime:'#D4FF00'};
+const lime=a=>`rgba(212,255,0,${a})`, mute=a=>`rgba(136,146,176,${a})`, ink=a=>`rgba(238,240,245,${a})`;
+const cv=document.getElementById('c'), x=cv.getContext('2d');
+const logo=new Image(); logo.src='logo.png';
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const ease=t=>{t=clamp(t);return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
+const eout=t=>{t=clamp(t);return 1-Math.pow(1-t,3)};
+const lerp=(a,b,t)=>a+(b-a)*t;
+const MONO=(s,w=400)=>`${w} ${s}px JBM`, SANS=(s,w=500)=>`${w} ${s}px "Inter Display", Inter`, SER=s=>`italic ${s}px ISerif`;
+
+function txt(s,X,Y,font,col,align='left',track=0){
+  if(font.includes('JBM')){s=s.replace(/\u200C/g,'');x.font=font;x.fillStyle=col;x.textAlign='left';x.textBaseline='alphabetic';
+    const adv=x.measureText('M').width+track, w=adv*s.length-track; let X0=align==='center'?X-w/2:align==='right'?X-w:X;
+    for(const ch of s){x.fillText(ch,X0,Y);X0+=adv;} return;}
+  x.font=font;x.fillStyle=col;x.textAlign=align;x.textBaseline='alphabetic';
+  if('letterSpacing' in x) x.letterSpacing=track+'px'; x.fillText(s,X,Y); if('letterSpacing' in x) x.letterSpacing='0px';}
+function rr(X,Y,w,h,r){x.beginPath();x.roundRect(X,Y,w,h,r);}
+function glow(X,Y,r,a){const g=x.createRadialGradient(X,Y,0,X,Y,r);g.addColorStop(0,lime(a));g.addColorStop(1,lime(0));x.fillStyle=g;x.fillRect(X-r,Y-r,2*r,2*r);}
+
+// ---------- gene neighbourhood ----------
+const GENES=[{l:'F',d:-1},{l:'E',d:1},{l:'Q',d:1,q:1},{l:'C',d:1},{l:'B',d:-1},{l:'A',d:-1}];
+const GW=118,GH=58,GG=18, GY=398;
+const G0=(W-(GENES.length*GW+(GENES.length-1)*GG))/2;
+GENES.forEach((g,i)=>{g.x=G0+i*(GW+GG);g.cx=g.x+GW/2;});
+// compact string tokens
+const NL=v=>v.replace(/->/g,'-\u200C>').replace(/<-/g,'<\u200C-');
+const TOK=['<-F','|','E->','*Q->','C->','|','<-B','<-A'].map(NL);
+const TOKG=[0,null,1,2,3,null,4,5];
+const SY=560, SFS=40;
+let tokX=[];
+function layoutTokens(){x.font=MONO(SFS,500);let total=TOK.reduce((s,t)=>s+x.measureText(t).width,0);let cx=(W-total)/2;
+  tokX=TOK.map(t=>{const w=x.measureText(t).width;const r={x:cx,w,c:cx+w/2};cx+=w;return r;});}
+
+function geneShape(g){const t=12,X=g.x,Y=GY,w=GW,h=GH;x.beginPath();
+  if(g.d>0){x.moveTo(X,Y);x.lineTo(X+w-t*1.6,Y);x.lineTo(X+w,Y+h/2);x.lineTo(X+w-t*1.6,Y+h);x.lineTo(X,Y+h);}
+  else{x.moveTo(X+w,Y);x.lineTo(X+t*1.6,Y);x.lineTo(X,Y+h/2);x.lineTo(X+t*1.6,Y+h);x.lineTo(X+w,Y+h);}
+  x.closePath();}
+
+function sectionA(t){
+  txt('01',72,318,MONO(14,500),C.mute,'left',2);
+  txt('VIZINHANÇA GÊNICA',104,318,MONO(14,500),C.mute,'left',2.5);
+  txt('→ UMA LINHA DE TEXTO',W-72,318,MONO(14,500),mute(0.6),'right',2.5);
+  // backbone
+  x.strokeStyle=C.line;x.lineWidth=2;x.beginPath();x.moveTo(60,GY+GH/2);x.lineTo(W-60,GY+GH/2);x.stroke();
+  // scan cycle (4 s)
+  const p=(t%4)/4, sx=lerp(G0-50,G0+6*(GW+GG)+30,ease(clamp(p/0.62)));
+  const scanA=clamp(p/0.05)*(1-clamp((p-0.62)/0.08));
+  GENES.forEach((g,i)=>{
+    const passed=clamp((sx-g.cx)/40); const since=(sx-g.cx);
+    const act=g.q?1:Math.max(0.0, passed*(1-clamp((p-0.7)/0.3)));
+    // fill
+    geneShape(g);
+    if(g.q){x.save();glow(g.cx,GY+GH/2,120,0.16+0.06*Math.sin(t*Math.PI*2/4));x.restore();geneShape(g);x.fillStyle=C.lime;x.fill();}
+    else{x.fillStyle=`rgba(238,240,245,${0.05+0.10*act})`;x.fill();x.strokeStyle=`rgba(238,240,245,${0.28+0.5*act})`;x.lineWidth=1.5;x.stroke();}
+    txt(g.l,g.cx+(g.d>0?-6:6),GY+GH/2+10,SANS(28,600),g.q?'#0A0C02':ink(0.6+0.4*act),'center');
+  });
+  // strand label + star note
+  txt('proteína de interesse',GENES[2].cx,GY-22,SER(22),C.soft,'center');
+  // connectors
+  layoutTokens();
+  TOK.forEach((tk,j)=>{const gi=TOKG[j]; if(gi===null)return; const g=GENES[gi];
+    const x0=g.cx,y0=GY+GH+10,x1=tokX[j].c,y1=SY-SFS-8;
+    const passed=clamp((sx-g.cx)/40), act=g.q?1:passed*(1-clamp((p-0.7)/0.3));
+    x.setLineDash([2,5]);x.lineWidth=1.2;x.strokeStyle=g.q?lime(0.55):mute(0.25+0.45*act);
+    x.beginPath();x.moveTo(x0,y0);x.bezierCurveTo(x0,y0+40,x1,y1-40,x1,y1);x.stroke();x.setLineDash([]);
+    // travelling dot
+    const local=clamp((sx-g.cx)/90); if(local>0&&local<1&&scanA>0){const u=eout(local);
+      const bx=(1-u)**3*x0+3*(1-u)**2*u*x0+3*(1-u)*u*u*x1+u**3*x1, by=(1-u)**3*y0+3*(1-u)**2*u*(y0+40)+3*(1-u)*u*u*(y1-40)+u**3*y1;
+      x.fillStyle=g.q?C.lime:C.ink;x.beginPath();x.arc(bx,by,3,0,7);x.fill();}
+  });
+  // scan line
+  if(scanA>0){x.save();x.globalAlpha=scanA;const gr=x.createLinearGradient(0,GY-18,0,GY+GH+18);gr.addColorStop(0,lime(0));gr.addColorStop(.5,lime(.9));gr.addColorStop(1,lime(0));
+    x.fillStyle=gr;x.fillRect(sx-1,GY-18,2,GH+36);x.fillStyle=C.lime;x.beginPath();x.arc(sx,GY+GH/2,4,0,7);x.fill();x.restore();}
+  // string
+  x.font=MONO(SFS,500);
+  TOK.forEach((tk,j)=>{const gi=TOKG[j]; let col;
+    if(gi===null){col=mute(0.9);} else {const g=GENES[gi];const passed=clamp((sx-g.cx-60)/40),act=g.q?1:passed*(1-clamp((p-0.7)/0.3));
+      col=g.q?C.lime:`rgba(238,240,245,${0.42+0.58*act})`;}
+    txt(tk,tokX[j].x,SY,MONO(SFS,500),col,'left');});
+  // legend
+  const ly=SY+52; x.font=MONO(15,400);
+  const items=[[NL('->'),'fita +'],[NL('<-'),'fita −'],['*','query'],['|','troca de fita']];
+  let lx=W/2-300; const parts=items.map(([k,v])=>{x.font=MONO(15,500);const kw=x.measureText(k).width;x.font=MONO(15,400);const vw=x.measureText(v).width;return {k,v,kw,vw};});
+  const tot=parts.reduce((s,q)=>s+q.kw+10+q.vw,0)+36*(parts.length-1); lx=(W-tot)/2;
+  parts.forEach(q=>{txt(q.k,lx,ly,MONO(15,500),q.k==='*'?C.lime:C.soft);txt(q.v,lx+q.kw+10,ly,MONO(15,400),C.mute);lx+=q.kw+10+q.vw+36;});
+}
+
+// ---------- speed panels ----------
+const ROWS=8,COLS=5,CW=64,CH=20,CGX=8,CGY=10;
+const PW=COLS*CW+(COLS-1)*CGX;
+const PL=96, PR=W-96-PW, PY=840;
+function counter(v,dec){return v.toFixed(dec).replace('.',',')+' s';}
+function sectionB(t){
+  txt('02',72,688,MONO(14,500),C.mute,'left',2);
+  txt('10.000 VIZINHANÇAS',104,688,MONO(14,500),C.mute,'left',2.5);
+  x.strokeStyle=C.line;x.lineWidth=1;x.beginPath();x.moveTo(72,706);x.lineTo(W-72,706);x.stroke();
+  const fadeOut=clamp((t-11.2)/0.7);
+  // LEFT: one genome at a time, row-major over 0.3..9.6 s
+  const LT0=0.3,LT1=9.6, lp=clamp((t-LT0)/(LT1-LT0));
+  const rp=clamp((t-LT0)/0.75);
+  const resetV=1-ease(fadeOut);
+  txt('ANTES',PL,742,MONO(14,500),C.mute,'left',2.5);
+  txt(counter(91.0*lp,1),PL,812,SANS(64,500),C.mute,'left',-1);
+  txt('um genoma por vez',PL,PY+ROWS*(CH+CGY)+28,SER(26),C.soft,'left');
+  txt('ROTIFER HOJE',PR,742,MONO(14,500),C.lime,'left',2.5);
+  txt(counter(0.75*rp,2),PR,812,SANS(64,500),C.lime,'left',-1);
+  txt('um passo por vez',PR,PY+ROWS*(CH+CGY)+28,SER(26),C.soft,'left');
+  // x121 chip
+  const chipA=clamp((t-LT0-0.75)/0.4);
+  if(chipA>0){x.save();x.globalAlpha=chipA;x.font=SANS(30,600);const s='×121',w=x.measureText(s).width+28;
+    rr(W-96-w,770,w,46,23);x.fillStyle=lime(0.12);x.fill();x.strokeStyle=lime(0.6);x.lineWidth=1.2;x.stroke();txt(s,W-96-w/2,804,SANS(30,600),C.lime,'center');x.restore();}
+  const N=ROWS*COLS, lfill=lp*N;
+  for(let r=0;r<ROWS;r++)for(let c=0;c<COLS;c++){
+    const i=r*COLS+c;
+    // left
+    let X=PL+c*(CW+CGX),Y=PY+r*(CH+CGY); let f=clamp(lfill-i);
+    rr(X,Y,CW,CH,4);x.fillStyle=ink(0.035);x.fill();x.strokeStyle=ink(0.08);x.lineWidth=1;x.stroke();
+    if(f>0&&resetV>0){rr(X,Y,CW*f,CH,4);x.fillStyle=mute(0.55*resetV);x.fill();}
+    // right: column sweep
+    X=PR+c*(CW+CGX); const cp=rp*COLS; let g=clamp(cp-c);
+    rr(X,Y,CW,CH,4);x.fillStyle=ink(0.035);x.fill();x.strokeStyle=ink(0.08);x.stroke();
+    if(g>0&&resetV>0){rr(X,Y,CW,CH,4);x.fillStyle=lime(0.85*g*resetV);x.fill();}
+  }
+  // left cursor
+  if(lp>0&&lp<1&&resetV>0){const i=Math.floor(lfill),r=Math.floor(i/COLS),c=i%COLS,fr=lfill-i;
+    const X=PL+c*(CW+CGX)+CW*fr,Y=PY+r*(CH+CGY)+CH/2;x.fillStyle=C.ink;x.beginPath();x.arc(X,Y,3.5,0,7);x.fill();}
+  // right sweep line
+  if(rp>0&&rp<1){const X=PR+rp*COLS*(CW+CGX)-CGX/2;const gr=x.createLinearGradient(0,PY-12,0,PY+ROWS*(CH+CGY));gr.addColorStop(0,lime(0));gr.addColorStop(.5,lime(1));gr.addColorStop(1,lime(0));x.fillStyle=gr;x.fillRect(X-1,PY-12,2,ROWS*(CH+CGY)+12);}
+  // right glow when complete
+  const done=clamp((t-LT0-0.75)/0.6)*resetV; if(done>0){x.save();x.globalCompositeOperation='lighter';glow(PR+PW/2,PY+ROWS*(CH+CGY)/2,260,0.07*done*(0.8+0.2*Math.sin(t*2)));x.restore();}
+  // axis caption
+  txt('LINHA = GENOMA · COLUNA = ETAPA',W-72,688,MONO(14,500),mute(0.6),'right',2.5);
+}
+
+function footer(t){
+  const fy=1160;
+  x.strokeStyle=C.line;x.lineWidth=1;x.beginPath();x.moveTo(72,fy-34);x.lineTo(W-72,fy-34);x.stroke();
+  // chip
+  x.font=MONO(17,500);const s='320 / 320',w=x.measureText(s).width+26;
+  rr(72,fy-6,w,36,6);x.fillStyle=lime(0.1);x.fill();x.strokeStyle=lime(0.5);x.lineWidth=1;x.stroke();
+  txt(s,72+13,fy+18,MONO(17,500),C.lime);
+  txt('saídas idênticas',72+w+16,fy+8,SANS(19,500),C.ink);
+  txt('às do código antigo',72+w+16,fy+31,SANS(19,400),C.mute);
+  txt('Velocidade não vale nada',W-72,fy+8,SER(25),C.soft,'right');
+  txt('se a resposta muda.',W-72,fy+33,SER(25),C.ink,'right');
+  // bottom bar
+  const by=1300;
+  txt('VINICIUS CASTELLI',72,by,MONO(13,500),C.mute,'left',2.5);
+  txt('GITHUB.COM/LEEPUSP/ROTIFER',W-72,by,MONO(13,500),C.mute,'right',2.5);
+  if(logo.complete){const h=26,w=logo.width*h/logo.height;x.globalAlpha=0.9;x.drawImage(logo,W/2-w/2,by-20,w,h);x.globalAlpha=1;}
+}
+
+function header(t){
+  txt('ROTIFER · COMPACT()',72,64,MONO(13,500),C.mute,'left',2.5);
+  txt('PR #151 · NOV 2026',W-72,64,MONO(13,500),C.mute,'right',2.5);
+  txt('Cada genoma vira uma linha.',W/2,170,SANS(62,500),C.soft,'center',-1.5);
+  x.font=SANS(62,600); if('letterSpacing' in x) x.letterSpacing='-1.5px';
+  const a='10.000 em ',b='0,75 segundo.';const wa=x.measureText(a).width,wb=x.measureText(b).width;const X0=W/2-(wa+wb)/2;
+  txt(a,X0,244,SANS(62,600),C.ink,'left',-1.5);txt(b,X0+wa,244,SANS(62,600),C.lime,'left',-1.5);
+}
+
+function draw(t){
+  t=((t%LOOP)+LOOP)%LOOP;
+  x.fillStyle=C.bg;x.fillRect(0,0,W,H);
+  const vg=x.createRadialGradient(W/2,420,50,W/2,420,900);vg.addColorStop(0,'rgba(20,24,34,0.55)');vg.addColorStop(1,'rgba(5,6,8,0)');x.fillStyle=vg;x.fillRect(0,0,W,H);
+  header(t);sectionA(t);sectionB(t);footer(t);
+}
+window.draw=draw;
+window.ready=Promise.all([document.fonts.load(MONO(20,400)),document.fonts.load(MONO(20,500)),document.fonts.load(MONO(20,700)),document.fonts.load(SER(20)),document.fonts.load(SANS(20,500)),document.fonts.load(SANS(20,600)),new Promise(r=>{if(logo.complete)r();else logo.onload=r;})]).then(()=>{draw(0);return true;});
+</script></body></html>
