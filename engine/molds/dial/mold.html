@@ -1,0 +1,18 @@
+<style>
+.hl{position:absolute;left:88px;right:88px;top:96px;font-size:104px}
+.dial{position:absolute;left:280px;top:540px;width:520px;height:520px;border-radius:50%;background:conic-gradient(#24338F 0deg 71.2deg,#F3F1EA 71.2deg 72deg,#3B4AA3 72deg 143.2deg,#F3F1EA 143.2deg 144deg,#F2D43B 144deg 215.2deg,#F3F1EA 215.2deg 216deg,#5664B5 216deg 287.2deg,#F3F1EA 287.2deg 288deg,#24338F 288deg 359.2deg,#F3F1EA 359.2deg 360deg)}
+.in{position:absolute;left:342px;top:602px;width:396px;height:396px;border-radius:50%;background:var(--papel);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:inset 0 6px 14px rgba(22,24,29,.12)}
+.in .v{font:600 120px/1 'Source Serif 4';color:var(--coo);letter-spacing:-.03em}
+.in .k{font:600 24px 'IBM Plex Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--grafite);margin-top:10px}
+.knob{position:absolute;left:506px;top:488px;width:68px;height:40px;border-radius:10px 10px 4px 4px;background:var(--tinta)}
+.lab{position:absolute;width:260px}
+.lab .m{font:600 24px 'IBM Plex Sans';color:var(--grafite);letter-spacing:.04em}
+.lab .t{font:600 36px/1.08 'Source Serif 4';text-wrap:balance}
+.l1{left:700px;top:520px}.l2{left:836px;top:800px}.l3{left:410px;top:1090px;text-align:center}.l4{right:836px;top:800px;text-align:right}.l5{right:700px;top:520px;text-align:right}
+</style>
+<div class="page paper">
+<h1 class="hl" data-fit="340" data-fit-min="72">{{headline}}<br><em>{{em}}</em></h1>
+<div data-hero><div class="knob"></div><div class="dial shadow"></div><div class="in"><div class="v">{{center_value}}</div><div class="k">{{center_label}}</div></div></div>
+{{#steps}}<div class="lab l{{@i}}"><div class="m">{{time}}</div><div class="t">{{label}}</div></div>{{/steps}}
+<div class="sig">{{SIG}}</div>
+</div>

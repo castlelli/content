@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "timezone": "America/Sao_Paulo",
+  "posts_root": "linkedin",
+  "engine_dir": "linkedin/_engine",
+  "slots": [
+    {
+      "time": "08:00",
+      "goal": "comments",
+      "formats": [
+        "how-to",
+        "process",
+        "question"
+      ]
+    },
+    {
+      "time": "12:30",
+      "goal": "reactions",
+      "formats": [
+        "surprising",
+        "evidence"
+      ]
+    },
+    {
+      "time": "15:30",
+      "goal": "comments",
+      "formats": [
+        "trend",
+        "data-split"
+      ]
+    },
+    {
+      "time": "18:30",
+      "goal": "reactions",
+      "formats": [
+        "resource",
+        "tool",
+        "rule"
+      ]
+    },
+    {
+      "time": "20:30",
+      "goal": "reactions",
+      "formats": [
+        "course"
+      ],
+      "course": true
+    }
+  ],
+  "providers": {
+    "gemini": {
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "key_env": "GEMINI_API_KEY"
+    },
+    "mistral": {
+      "base_url": "https://api.mistral.ai/v1",
+      "key_env": "MISTRAL_API_KEY"
+    },
+    "groq": {
+      "base_url": "https://api.groq.com/openai/v1",
+      "key_env": "GROQ_API_KEY"
+    },
+    "cerebras": {
+      "base_url": "https://api.cerebras.ai/v1",
+      "key_env": "CEREBRAS_API_KEY"
+    },
+    "openrouter": {
+      "base_url": "https://openrouter.ai/api/v1",
+      "key_env": "OPENROUTER_API_KEY"
+    }
+  },
+  "roles": {
+    "draft": [
+      "gemini:gemini-helium",
+      "gemini:gemini-3.8-flash",
+      "mistral:mistral-medium-latest",
+      "groq:openai/gpt-oss-120b"
+    ],
+    "judge": [
+      "mistral:mistral-medium-latest",
+      "groq:openai/gpt-oss-120b",
+      "cerebras:gpt-oss-120b",
+      "gemini:gemini-4-hydrogen"
+    ],
+    "bulk": [
+      "groq:openai/gpt-oss-120b",
+      "cerebras:gpt-oss-120b",
+      "gemini:gemini-3.5-flash-lite",
+      "openrouter:openrouter/free"
+    ],
+    "vision": [
+      "gemini:gemini-helium",
+      "gemini:gemini-3.8-flash",
+      "mistral:mistral-medium-latest"
+    ]
+  },
+  "produce": {
+    "ideas_per_slot": 3,
+    "hooks_per_idea": 10,
+    "finalist_hooks": 3,
+    "art_variants": 5,
+    "critic_cut": 8.0,
+    "finalist_arts": 2,
+    "lint_rounds": 3
+  },
+  "trends": {
+    "queries": [
+      "AI agents",
+      "open source AI model",
+      "AI jobs layoffs",
+      "AI education students",
+      "science breakthrough AI",
+      "free AI course certificate"
+    ],
+    "rss": [
+      "https://hnrss.org/frontpage?points=200",
+      "https://www.technologyreview.com/feed/",
+      "https://feeds.arstechnica.com/arstechnica/science"
+    ]
+  },
+  "tokens_warn_from": "2027-02-06"
+}

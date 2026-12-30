@@ -1,0 +1,17 @@
+{
+  "name": "Polaroid + pilha de cartões + etiqueta de preço",
+  "goal": ["reactions"],
+  "hero": "photo+cards",
+  "background": "coomassie",
+  "fits": "Uma empresa ou pessoa real lançou várias coisas (modelos, ferramentas, cursos). Foto real da pessoa em polaroid, logo real da empresa, 3 a 5 recortes reais (páginas do Hugging Face, GitHub, produto) empilhados, e uma etiqueta com o preço ou número-chave.",
+  "source": "29/12 18:30 (A Nvidia vai fazer IA)",
+  "slots": {
+    "headline": {"type": "text", "required": true, "max_words": 6},
+    "em": {"type": "text", "required": true, "max_words": 5},
+    "photo": {"type": "image", "required": true, "asset": "photo"},
+    "photo_caption": {"type": "text", "required": true, "max_words": 4},
+    "logo": {"type": "image", "required": true, "asset": "logo"},
+    "cards": {"type": "list", "min": 3, "max": 5, "required": true, "item": {"type": "image", "asset": "screenshot"}},
+    "tag": {"type": "text", "required": true, "max_chars": 7}
+  }
+}

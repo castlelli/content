@@ -1,0 +1,6 @@
+{"name":"Recorte da notícia + barras com os números","goal":["comments"],"hero":"chart+evidence","background":"coomassie",
+ "fits":"Um dado real que divide opinião: recorte da manchete no topo, 2 a 4 barras horizontais com os números reais (a que importa em marca-texto), pergunta embaixo.",
+ "source":"27/12 12:30 (Mais desemprego que história da arte)",
+ "slots":{"headline":{"type":"text","required":true,"max_words":8},"em":{"type":"text","required":true,"max_words":4},
+  "clip":{"type":"image","required":true,"asset":"screenshot"},"caption":{"type":"text","required":true,"max_words":8},"caption_source":{"type":"text","required":true,"max_words":6},
+  "bars":{"type":"list","min":2,"max":4,"required":true,"item":{"label":{"type":"text","required":true,"max_words":4},"value":{"type":"text","required":true,"max_chars":8},"pct":{"type":"number","required":true},"hot":{"type":"bool"}}}}}

@@ -1,0 +1,6 @@
+{"name":"Notebook com gráfico + bilhete","goal":["comments","reactions"],"hero":"chart","background":"coomassie",
+ "fits":"Uma tendência em números reais ao longo do tempo (linha). O gráfico aparece na tela de um notebook desenhado, com um bilhete colado mostrando o número-chave.",
+ "source":"29/12 08:00 (A melhor IA de hoje vai rodar no seu notebook)",
+ "slots":{"headline":{"type":"text","required":true,"max_words":10},"em":{"type":"text","required":true,"max_words":3},
+  "screen_label":{"type":"text","required":true,"max_words":3},"chart_svg":{"type":"svg","required":true,"note":"SVG 824x510 desenhado pelo produtor a partir dos números reais (engine/charts.py)"},
+  "note_value":{"type":"text","required":true,"max_chars":9},"note_label":{"type":"text","required":true,"max_words":3}}}

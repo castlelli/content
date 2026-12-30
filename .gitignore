@@ -1,1 +1,5 @@
+.venv/
+__pycache__/
+engine/molds/*/_mock-spec.json
+linkedin/_engine/work/
 node_modules/

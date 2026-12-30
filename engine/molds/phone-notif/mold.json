@@ -1,0 +1,8 @@
+{"name":"Celular com notificação","goal":["comments"],"hero":"device","background":"papel",
+ "fits":"Um cenário próximo do leitor que acontece no celular (IA pagando um Pix, um alerta, uma mensagem). Celular desenhado sobre um bloco de cor da marca do app, com uma notificação realista e logo real do app.",
+ "source":"26/12 12:30 (Você deixaria sua IA fazer um Pix?)",
+ "slots":{"headline":{"type":"text","required":true,"max_words":6},"em":{"type":"text","required":true,"max_words":4},
+  "block_color":{"type":"color","note":"cor de fundo do bloco, a do app (ex.: #820AD1); padrão coomassie"},
+  "time":{"type":"text","required":true,"max_chars":5},"date":{"type":"text","required":true,"max_words":5},
+  "app_icon":{"type":"image","required":true,"asset":"logo"},"app_name":{"type":"text","required":true,"max_words":2},
+  "notif":{"type":"text","required":true,"max_words":22}}}

@@ -1,0 +1,6 @@
+{"name":"Leque de cartas (uma ferramenta por tarefa)","goal":["comments","reactions"],"hero":"logos","background":"papel",
+ "fits":"3 a 4 ferramentas ou opções, cada uma com logo real, nome e para que serve, em cartas de baralho abertas em leque, com um número gigante ao fundo.",
+ "source":"27/12 15:30 (Você usa a mesma IA pra tudo?)",
+ "slots":{"headline":{"type":"text","required":true,"max_words":7},"em":{"type":"text","required":true,"max_words":3},
+  "giant":{"type":"text","max_chars":3},
+  "cards":{"type":"list","min":3,"max":4,"required":true,"item":{"logo":{"type":"image","required":true,"asset":"logo"},"name":{"type":"text","required":true,"max_words":2},"use":{"type":"text","required":true,"max_words":4}}}}}

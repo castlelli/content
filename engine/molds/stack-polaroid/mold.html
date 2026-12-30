@@ -1,0 +1,30 @@
+<style>
+.hl{position:absolute;left:72px;top:96px;width:620px;font-size:80px;color:var(--papel)}
+.hl em{display:inline-block;margin-top:14px}
+.pol{position:absolute;right:66px;top:96px;width:300px;background:var(--papel);padding:14px 14px 58px;transform:rotate(4deg)}
+.pol img{width:272px;height:330px;object-fit:cover;object-position:50% 20%}
+.pol .cap{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:'Source Serif 4';font-style:italic;font-size:24px;color:var(--tinta)}
+.pol .tape{top:-16px;left:110px;width:90px;height:32px;transform:rotate(-6deg)}
+.logo{position:absolute;left:72px;top:440px;z-index:4;background:var(--papel);padding:14px 22px;border-radius:6px;transform:rotate(-2deg)}
+.logo img{height:34px;max-width:260px;object-fit:contain}
+.stack{position:absolute;left:60px;top:575px;width:960px}
+.card{position:absolute;left:0;width:900px;background:#fff;border-radius:10px;overflow:hidden}
+.card img{width:100%}
+.card:nth-child(1){top:0;left:40px;transform:rotate(-3deg)}
+.card:nth-child(2){top:118px;left:10px;transform:rotate(1.5deg)}
+.card:nth-child(3){top:250px;left:50px;transform:rotate(-1deg)}
+.card:nth-child(4){top:362px;left:0;transform:rotate(2deg)}
+.card:nth-child(5){top:494px;left:30px;transform:rotate(-2deg)}
+.tag{position:absolute;right:28px;top:500px;min-width:250px;height:132px;background:var(--mt);transform:rotate(-12deg);clip-path:polygon(18% 0,100% 0,100% 100%,18% 100%,0 50%);z-index:10;display:flex;align-items:center;justify-content:center;padding:0 30px 0 64px}
+.tag:before{content:'';position:absolute;left:30px;top:56px;width:20px;height:20px;border-radius:50%;background:var(--coo)}
+.tag span{font-family:'Source Serif 4';font-weight:600;font-size:64px;color:var(--tinta);letter-spacing:-1px;white-space:nowrap}
+</style>
+<div class="page blue">
+<h1 class="hl" data-fit="330" data-fit-min="64">{{headline}}<br><em>{{em}}</em></h1>
+<div class="pol shadow"><div class="tape"></div><img src="{{photo}}"><div class="cap">{{photo_caption}}</div></div>
+<div class="logo shadow"><img src="{{logo}}"></div>
+<div class="stack" data-hero>{{#cards}}<div class="card shadow"><img src="{{.}}"></div>{{/cards}}</div>
+<div class="tag"><span>{{tag}}</span></div>
+<div class="fade" data-decor></div>
+<div class="sig">{{SIG}}</div>
+</div>

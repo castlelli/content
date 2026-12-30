@@ -1,0 +1,6 @@
+{"name":"Ingressos numerados (lista de recursos)","goal":["reactions"],"hero":"list","background":"papel",
+ "fits":"Lista de 3 a 4 recursos para usar em sequência (cursos, ferramentas, passos), cada um com logo real, nome, quem faz e um selo (duração, preço).",
+ "source":"27/12 08:00 (Troca a Netflix por 4 cursos de IA)",
+ "slots":{"headline":{"type":"text","required":true,"max_words":6},"em":{"type":"text","required":true,"max_words":5},
+  "stub_label":{"type":"text","required":true,"max_words":1},
+  "items":{"type":"list","min":3,"max":4,"required":true,"item":{"logo":{"type":"image","required":true,"asset":"logo"},"name":{"type":"text","required":true,"max_words":3},"by":{"type":"text","required":true,"max_words":3},"badge":{"type":"text","required":true,"max_chars":6}}}}}

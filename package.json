@@ -1,0 +1,7 @@
+{
+  "name": "castelli-content-engine",
+  "private": true,
+  "type": "module",
+  "scripts": {"selftest": "node engine/render.mjs --selftest"},
+  "dependencies": {"playwright": "^1.57.0"}
+}

@@ -1,0 +1,21 @@
+<style>
+.hl{position:absolute;left:96px;top:92px;width:900px;font-size:88px;letter-spacing:-2.6px}
+.lap{position:absolute;left:118px;top:560px;width:844px;height:584px;padding:18px;background:var(--tinta);border-radius:30px 30px 6px 6px}
+.scr{width:808px;height:548px;background:var(--branco);border-radius:10px;overflow:hidden;position:relative}
+.bar{height:38px;padding:0 18px;display:flex;align-items:center;gap:10px;border-bottom:1.5px solid #CFCBBF;font-size:18px;font-weight:600;color:var(--grafite)}
+.chart{position:absolute;left:-8px;top:38px}
+.base{position:absolute;left:64px;top:1142px;width:952px;height:30px;background:var(--cooc);border-radius:4px 4px 22px 22px}
+.notch{position:absolute;left:470px;top:1142px;width:140px;height:12px;background:#B9C0E6;border-radius:0 0 10px 10px}
+.note{position:absolute;left:676px;top:478px;min-width:330px;white-space:nowrap;padding:34px 26px 20px;background:var(--branco);transform:rotate(4deg);color:var(--tinta)}
+.note .tape{left:112px;top:-16px;width:104px;height:34px;background:rgba(220,224,245,.75);transform:rotate(-5deg)}
+.note .v{font:600 72px/.95 'Source Serif 4';letter-spacing:-2px;color:var(--coo)}
+.note .k{margin-top:12px;font-size:24px;font-weight:600}
+.page .sig{left:96px;bottom:auto;top:1222px;font-size:34px}
+</style>
+<div class="page blue">
+<h1 class="hl" data-fit="440" data-fit-min="66">{{headline}} <em>{{em}}</em></h1>
+<div class="lap" data-hero><div class="scr"><div class="bar">{{screen_label}}</div><div class="chart">{{{chart_svg}}}</div></div></div>
+<div class="base"></div><div class="notch"></div>
+<div class="note shadow"><div class="tape"></div><div class="v">{{note_value}}</div><div class="k">{{note_label}}</div></div>
+<div class="sig">{{SIG}}</div>
+</div>

@@ -1,0 +1,6 @@
+{"name":"Pergunta + duas colunas (antes e agora)","goal":["comments"],"hero":"chart","background":"papel",
+ "fits":"Uma pergunta que divide opinião apoiada em dois números reais do mesmo indicador (antes x agora). Colunas grandes, antes em cinza, agora em coomassie.",
+ "source":"template v5 question-chart (22/12)",
+ "slots":{"headline":{"type":"text","required":true,"max_words":9},"em":{"type":"text","required":true,"max_words":2},
+  "sub":{"type":"text","required":true,"max_words":16},
+  "bars":{"type":"list","min":2,"max":2,"required":true,"item":{"value":{"type":"text","required":true,"max_chars":8},"label":{"type":"text","required":true,"max_chars":10},"pct":{"type":"number","required":true}}}}}

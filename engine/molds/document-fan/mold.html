@@ -1,0 +1,26 @@
+<style>
+.hl{position:absolute;left:88px;right:200px;top:88px;font-size:96px;z-index:3}
+.chips{position:absolute;left:88px;top:470px;display:flex;gap:14px;z-index:3}
+.chip{font:500 26px 'IBM Plex Sans';padding:8px 20px;border-radius:999px;border:2px solid var(--coo);color:var(--coo);background:var(--papel)}
+.chip.hot{background:var(--mt);border-color:var(--mt);color:var(--tinta)}
+.fan{position:absolute;left:120px;top:600px;width:900px;height:900px}
+.pg{position:absolute;width:560px;background:#fff;border:1px solid #E2DED2}
+.pg img{width:100%}
+.pg:nth-child(1){left:330px;top:40px;transform:rotate(9deg)}
+.pg:nth-child(2){left:250px;top:10px;transform:rotate(4deg)}
+.pg:nth-child(3){left:170px;top:0;transform:rotate(-1deg)}
+.pg:nth-child(4){left:90px;top:20px;transform:rotate(-5deg)}
+.pg:nth-child(5){left:20px;top:50px;transform:rotate(-9deg)}
+.card{position:absolute;left:70px;top:1010px;z-index:6;background:#fff;padding:22px 30px;transform:rotate(-2deg);border-left:6px solid var(--coo)}
+.card .k{font:500 22px 'IBM Plex Sans';color:var(--grafite)}
+.card .c{font:600 40px ui-monospace,'DejaVu Sans Mono',monospace;color:var(--tinta);margin-top:6px}
+.card .c b{background:var(--mt);font-weight:600}
+</style>
+<div class="page paper">
+<h1 class="hl" data-fit="350" data-fit-min="66">{{headline}} <em>{{em}}</em></h1>
+<div class="chips">{{#chips}}<span class="chip{{#hot}} hot{{/hot}}">{{text}}</span>{{/chips}}</div>
+<div class="fan" data-hero>{{#pages}}<div class="pg shadow"><img src="{{.}}"></div>{{/pages}}</div>
+<div class="fade p" data-decor></div>
+{{#card}}<div class="card shadow"><div class="k">{{label}}</div><div class="c">{{code}}{{#mark}}<b>{{mark}}</b>{{/mark}}</div></div>{{/card}}
+<div class="sig">{{SIG}}</div>
+</div>

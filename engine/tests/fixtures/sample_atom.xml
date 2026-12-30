@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Atom Feed</title>
+  <entry>
+    <title>Free University Course on Compilers</title>
+    <link rel="alternate" href="https://example.edu/compilers-course/" />
+    <published>2026-12-29T08:00:00Z</published>
+    <summary type="html">&lt;div&gt;Ten weeks of &lt;strong&gt;practical&lt;/strong&gt; lectures.&lt;/div&gt;</summary>
+  </entry>
+</feed>

@@ -1,0 +1,23 @@
+<style>
+.hl{position:absolute;left:88px;right:88px;top:96px;font-size:108px}
+.list{position:absolute;left:0;top:430px;width:1080px}
+.tk{position:absolute;left:120px;width:840px;height:178px;background:#fff;border-radius:14px;display:flex;overflow:hidden}
+.tk:nth-child(1){top:0;transform:rotate(-2deg)}.tk:nth-child(2){top:200px;left:150px;transform:rotate(1.5deg)}
+.tk:nth-child(3){top:400px;left:100px;transform:rotate(-1deg)}.tk:nth-child(4){top:600px;left:135px;transform:rotate(2deg)}
+.stub{width:190px;background:var(--coo);color:var(--papel);display:flex;flex-direction:column;align-items:center;justify-content:center;border-right:4px dashed var(--papel)}
+.stub .k{font:600 20px 'IBM Plex Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--cooc)}
+.stub .v{font:600 76px/1 'Source Serif 4'}
+.tk:last-child .stub{background:var(--mt);color:var(--tinta);border-right-color:#fff}.tk:last-child .stub .k{color:var(--tinta)}
+.body{flex:1;display:flex;align-items:center;gap:30px;padding:0 40px;color:var(--tinta)}
+.logo{width:84px;height:84px;border-radius:18px;background:var(--papel);display:flex;align-items:center;justify-content:center;flex:none}
+.logo img{max-width:60px;max-height:56px}
+.nm{font:600 44px/1.05 'Source Serif 4'}
+.by{font:500 24px 'IBM Plex Sans';color:var(--grafite);margin-top:8px}
+.hr{margin-left:auto;font:600 30px 'IBM Plex Sans';color:var(--coo);background:var(--cooc);padding:8px 16px;border-radius:999px;white-space:nowrap}
+.page .sig{bottom:52px}
+</style>
+<div class="page paper">
+<h1 class="hl" data-fit="250" data-fit-min="72">{{headline}}<br><em>{{em}}</em></h1>
+<div class="list" data-hero>{{#items}}<div class="tk shadow"><div class="stub"><div class="k">{{stub_label}}</div><div class="v">{{@i}}</div></div><div class="body"><div class="logo"><img src="{{logo}}"></div><div><div class="nm">{{name}}</div><div class="by">{{by}}</div></div><div class="hr">{{badge}}</div></div></div>{{/items}}</div>
+<div class="sig">{{SIG}}</div>
+</div>

@@ -1,0 +1,30 @@
+name: tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('**/package-lock.json') }}
+          restore-keys: playwright-${{ runner.os }}-
+      - run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - run: python -m pytest engine/tests -q
+      - run: node engine/render.mjs --selftest
+      - name: Ensaio do motor inteiro sem chaves (--mock)
+        run: python engine/produce.py --date 2099-01-05 --mock && test -f linkedin/_engine/packets/2099-01-05.md

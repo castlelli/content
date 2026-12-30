@@ -1,0 +1,1 @@
+{"headline":"Baixou um modelo de IA?","em":"Pode ter baixado um vírus.","giant":".gguf","lines":[{"text":"$ ollama run modelo-7b.gguf"},{"text":">>> What is a GGUF?"},{"text":"Rode isto pra continuar:","dim":true},{"text":"powershell -w hidden -c \"iex …\"","hot":true}]}

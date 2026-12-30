@@ -1,0 +1,17 @@
+{
+  "name": "Páginas reais de curso + nota histórica",
+  "goal": ["reactions"],
+  "hero": "documents",
+  "background": "coomassie",
+  "fits": "Post de cursos grátis de uma instituição famosa: logo real e nome da instituição, 3 recortes reais das páginas dos cursos inclinados, e uma nota em papel com um fato histórico real que dá peso à instituição.",
+  "source": "29/12 20:30 (O Linux nasceu nessa universidade)",
+  "slots": {
+    "headline": {"type": "text", "required": true, "max_words": 8},
+    "em": {"type": "text", "required": true, "max_words": 6},
+    "logo": {"type": "image", "required": true, "asset": "logo"},
+    "inst_name": {"type": "text", "required": true, "max_words": 6},
+    "inst_sub": {"type": "text", "max_words": 6},
+    "pages": {"type": "list", "min": 3, "max": 3, "required": true, "item": {"type": "image", "asset": "screenshot"}},
+    "note": {"type": "object", "required": true, "fields": {"meta": {"type": "text"}, "text": {"type": "text"}, "mark": {"type": "text"}}}
+  }
+}

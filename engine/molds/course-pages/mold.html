@@ -1,0 +1,21 @@
+<style>
+.hl{position:absolute;left:96px;top:96px;width:888px;font-size:86px;letter-spacing:-.035em;z-index:3}
+.inst{position:absolute;left:96px;top:470px;display:flex;align-items:center;gap:20px;z-index:3}
+.inst img{width:76px;height:76px;object-fit:contain}
+.inst div{font-size:30px;line-height:1.2;font-weight:500}.inst span{font-weight:400;color:var(--cooc)}
+.pg{position:absolute;background:#fff;overflow:hidden}
+.pg img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pg:nth-child(1){left:40px;top:690px;width:560px;height:331px;transform:rotate(-7deg)}
+.pg:nth-child(2){left:500px;top:700px;width:600px;height:207px;transform:rotate(6deg)}
+.pg:nth-child(3){left:280px;top:820px;width:680px;height:365px;transform:rotate(-1.5deg);z-index:2}
+.note{position:absolute;z-index:4;left:600px;top:560px;width:400px;padding:22px 24px 20px;background:var(--papel);color:var(--tinta);transform:rotate(4deg);font-family:ui-monospace,'DejaVu Sans Mono',monospace;font-size:19px;line-height:1.45}
+.note .m{font-size:18px;color:var(--grafite);margin-bottom:10px}
+.note b{font-weight:400;background:var(--mt)}
+</style>
+<div class="page blue">
+<h1 class="hl" data-fit="350" data-fit-min="64">{{headline}}<br><em>{{em}}</em></h1>
+<div class="inst"><img src="{{logo}}"><div>{{inst_name}}{{#inst_sub}}<br><span>{{inst_sub}}</span>{{/inst_sub}}</div></div>
+<div data-hero>{{#pages}}<div class="pg shadow"><img src="{{.}}"></div>{{/pages}}</div>
+{{#note}}<div class="note shadow"><div class="m">{{meta}}</div>{{text}}{{#mark}}<br><br><b>{{mark}}</b>{{/mark}}</div>{{/note}}
+<div class="sig">{{SIG}}</div>
+</div>
