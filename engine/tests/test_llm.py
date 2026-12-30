@@ -20,7 +20,7 @@ def payload(text):
 
 def test_fallback_on_429(monkeypatch):
     monkeypatch.setenv("GEMINI_API_KEY", "g")
-    monkeypatch.setenv("GITHUB_TOKEN", "h")
+    monkeypatch.setenv("MISTRAL_API_KEY", "h")
     monkeypatch.setattr(llm, "_log", lambda *a: None)
     calls = []
     def open_(req, timeout):
@@ -29,19 +29,19 @@ def test_fallback_on_429(monkeypatch):
         return Response(payload("ok"))
     monkeypatch.setattr(llm.urllib.request, "urlopen", open_)
     got = llm.complete("draft", [{"role": "user", "content": "hello"}])
-    assert got["provider"] == "github" and got["text"] == "ok"
+    assert got["provider"] == "gemini" and got["text"] == "ok"
     assert len(calls) == 2
 
 
 def test_skip_missing_key(monkeypatch):
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
-    monkeypatch.setenv("GITHUB_TOKEN", "h")
+    monkeypatch.setenv("MISTRAL_API_KEY", "h")
     monkeypatch.setattr(llm, "_log", lambda *a: None)
     calls = []
     def open_(req, timeout): calls.append(req.full_url); return Response(payload("ok"))
     monkeypatch.setattr(llm.urllib.request, "urlopen", open_)
     llm.complete("draft", [{"role": "user", "content": "hello"}])
-    assert calls[0].startswith(llm.CONFIG["providers"]["github"]["base_url"])
+    assert calls[0].startswith(llm.CONFIG["providers"]["mistral"]["base_url"])
 
 
 def test_json_retry(monkeypatch):

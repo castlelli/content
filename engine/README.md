@@ -22,7 +22,7 @@ Nada aqui publica sozinho. `produce` só escreve rascunhos.
 | `molds/` | 14 moldes refeitos das artes aprovadas (cada um com `mold.html`, `mold.json` e `sample.json`). Cores e fontes só da marca (`_base.css`, `brand-public/`). |
 | `render.mjs` | Preenche um molde, renderiza 1080×1350 e 350 px (celular) e mede os gates de código: fontes carregadas, nada cortado ou fora da página, texto escondido sob outro elemento, contraste WCAG, texto mínimo, manchete (palavras, linhas, uma frase em itálico, sem colisão), assinatura, fundo nunca tinta. `--selftest` roda todos os moldes. |
 | `gates.py` | Gates do texto: lint do Castelli, dobra (LI-03), sem pedido de repost no corpo (LI-09), sem placeholder, tamanho, termos privados, cada número confirmado na página da fonte. |
-| `llm.py` | Roteador dos modelos grátis (Gemini, GitHub Models, Groq, Cerebras), com fallback e trava de privacidade. Papéis em `config.json`. |
+| `llm.py` | Roteador dos modelos grátis (Gemini, Mistral, Groq, Cerebras, OpenRouter), com fallback e trava de privacidade. Papéis em `config.json`. |
 | `critic.py` | Crítico visual (nota 1 a 10, `prompts/critic.md`) e torneio de pares. Referências da semana em `reference-board/`. |
 | `assets.py`, `shot.mjs` | Logos reais (Simple Icons, GitHub), screenshots com marca-texto, fotos do Wikimedia, badges do Credly, páginas de PDF. |
 | `gather.py`, `shoutrr.py`, `review.py` | Coleta, métricas e revisão semanal. |
@@ -35,7 +35,7 @@ Nada aqui publica sozinho. `produce` só escreve rascunhos.
 npm install && npx playwright install chromium && pip install -r requirements.txt
 node engine/render.mjs --selftest                         # todos os moldes
 python engine/produce.py --date 2027-01-05 --mock         # o motor inteiro sem chaves
-GITHUB_TOKEN=$(gh auth token) python engine/produce.py --date 2027-01-05 --slots 12:30
+GEMINI_API_KEY=... python engine/produce.py --date 2027-01-05 --slots 12:30
 ```
 
 ## Novo molde

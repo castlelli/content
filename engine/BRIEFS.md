@@ -31,7 +31,7 @@ Files you own: `engine/llm.py`, `engine/critic.py`, `engine/assets.py`, `engine/
      base64 `image_url` data URIs.
    - Providers are all OpenAI-compatible chat completions; read them from `config.json` `providers`
      (base_url, key_env, models). Gemini: `https://generativelanguage.googleapis.com/v1beta/openai`,
-     GitHub Models: `https://models.github.ai/inference` (key env `GITHUB_TOKEN`), Groq:
+     Mistral: `https://api.mistral.ai/v1` (key env `MISTRAL_API_KEY`; GitHub Models was retired 09-08-2026), Groq:
      `https://api.groq.com/openai/v1`, Cerebras: `https://api.cerebras.ai/v1`.
    - `config.json` `roles` maps role -> ordered list of `provider:model`. Try in order; skip a provider whose key
      env is empty; on HTTP 429/5xx/timeout (45 s) go to the next; on 4xx other than 429 raise. If all fail raise

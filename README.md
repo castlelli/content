@@ -16,5 +16,5 @@ Os agendamentos de produção e comentários param; execuções manuais continua
 
 ## Secrets
 
-Configure `GEMINI_API_KEY`, `GROQ_API_KEY`, `CEREBRAS_API_KEY`, `SHOUTRR_API_KEY`, `LINKEDIN_TOKEN` e `NOGO_TERMS`.
+Configure `GEMINI_API_KEY`, `GROQ_API_KEY`, `CEREBRAS_API_KEY`, `MISTRAL_API_KEY`, `OPENROUTER_API_KEY`, `SHOUTRR_API_KEY`, `LINKEDIN_TOKEN` e `NOGO_TERMS`.
 As variáveis de Actions incluem `ENGINE_ENABLED`, `COMMENTS_ENABLED` e `SHOUTRR_ACCOUNT`.
